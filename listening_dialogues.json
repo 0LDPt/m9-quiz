@@ -1,0 +1,7439 @@
+[
+ {
+  "id": 1001,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "绕机检查 · 轮胎割伤",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I found a cut on the left main landing gear tire."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The cut is two millimeters deep, and the cord is not visible."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then remove the wheel and install a new tire."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: I found a cut on the left main landing gear tire. B: How bad is it? A: The cut is two millimeters deep, and the cord is not visible. B: OK. Then remove the wheel and install a new tire. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：我发现左主起落架轮胎上有一道割伤。\nB：有多严重？\nA：割伤深两毫米，看不到帘线。\nB：好，那就拆下机轮，装一个新轮胎。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a cut on a tire",
+     "a tire with low pressure",
+     "a low oil level"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "remove the wheel and install a new tire",
+     "loosen the bolts and torque them again to the correct value",
+     "drain one quart of oil and do a leak check"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D001.mp3"
+ },
+ {
+  "id": 1002,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "绕机检查 · 轮胎割伤",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The pressure of the right main tire is one hundred and sixty psi."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The limit is two hundred psi, so the tire is under-inflated."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Inflate the tire to two hundred psi and check for leaks."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The pressure of the right main tire is one hundred and sixty psi. B: Give me the details. A: The limit is two hundred psi, so the tire is under-inflated. B: Understood. Inflate the tire to two hundred psi and check for leaks. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：右主轮胎压力只有 160 psi。\nB：说详细情况。\nA：标准是 200 psi，所以轮胎气压不足。\nB：明白，把轮胎充到 200 psi，然后查漏。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a flat spot on a tire",
+     "a tire with low pressure",
+     "the wrong oil grade"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "find the adapter and the correct wrench in the tool room",
+     "inflate the tire to two hundred psi and check for leaks",
+     "check the hydraulic lines and the uplock"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D002.mp3"
+ },
+ {
+  "id": 1003,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "绕机检查 · 轮胎割伤",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I found a flat spot on the nose tire. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The flat spot is thirty millimeters long, so the tire must come off."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the nose tire and do a pressure check."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: I found a flat spot on the nose tire. What do you think? B: Check it again and tell me the value. A: The flat spot is thirty millimeters long, so the tire must come off. B: Good. Replace the nose tire and do a pressure check. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：我发现前轮轮胎上有一块平斑。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：平斑长 30 毫米，轮胎必须拆下。\nB：好，换前轮轮胎并做压力检查。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "an oil overfill",
+     "a wrong torque value",
+     "a flat spot on a tire"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "measure the hydraulic flow and check the restrictor",
+     "send the wrench to the tool room and use a calibrated one",
+     "replace the nose tire and do a pressure check"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D003.mp3"
+ },
+ {
+  "id": 1004,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "系统故障 · 压力低",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The hydraulic system pressure is one thousand eight hundred psi."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The normal value is three thousand psi."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then open the crossfeed valve and do the test again."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The hydraulic system pressure is one thousand eight hundred psi. B: How bad is it? A: The normal value is three thousand psi. B: OK. Then open the crossfeed valve and do the test again. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：液压系统压力只有 1800 psi。\nB：有多严重？\nA：正常值是 3000 psi。\nB：好，那就打开交输活门再做一次测试。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "low hydraulic pressure",
+     "a TCAS test failure",
+     "the APU does not start"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "open the crossfeed valve and do the test again",
+     "open the checklist and do the non-normal procedure",
+     "do the BITE test and record the code"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D004.mp3"
+ },
+ {
+  "id": 1005,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "系统故障 · 压力低",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The left fuel boost pump does not run."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The circuit breaker is closed, so the pump is faulty."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Replace the boost pump and do an operational test."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the FIM."
+   }
+  ],
+  "script": "A: I have to report this: The left fuel boost pump does not run. B: Give me the details. A: The circuit breaker is closed, so the pump is faulty. B: Understood. Replace the boost pump and do an operational test. A: Should I write it in the log? B: Yes. And check the FIM.",
+  "zh": "A：我要报告一下：左燃油增压泵不转。\nB：说详细情况。\nA：断路器是闭合的，所以是泵本身故障。\nB：明白，更换增压泵并做工作测试。\nA：要写进记录本吗？\nB：要，再查一下 FIM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an EGPWS fault",
+     "a fuel boost pump that does not run",
+     "low APU oil pressure"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "check the tank quantity and the fuel pump",
+     "replace the boost pump and do an operational test",
+     "check the fan for imbalance and clean the blades"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D005.mp3"
+ },
+ {
+  "id": 1006,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "系统故障 · 压力低",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The pneumatic pressure is low on the right side. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The gauge shows eighteen psi, and the limit is forty psi."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Check the manifold and the check valve for leaks."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The pneumatic pressure is low on the right side. What do you think? B: Check it again and tell me the value. A: The gauge shows eighteen psi, and the limit is forty psi. B: Good. Check the manifold and the check valve for leaks. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：右侧气源压力低。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：压力表显示 18 psi，最低要求 40 psi。\nB：好，检查总管和单向活门是否漏气。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "an APU control unit fault",
+     "a master caution light",
+     "low pneumatic pressure"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "blend the nicks and record the result",
+     "open the door and lock it again by hand",
+     "check the manifold and the check valve for leaks"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D006.mp3"
+ },
+ {
+  "id": 1007,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "燃油渗漏 · 安全处置",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "There is a fuel leak at the drain mast."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The leak rate is sixty drops per minute."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then defuel the tank and replace the drain valve."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: There is a fuel leak at the drain mast. B: How bad is it? A: The leak rate is sixty drops per minute. B: OK. Then defuel the tank and replace the drain valve. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：排放桅杆处有燃油渗漏。\nB：有多严重？\nA：渗漏率是每分钟 60 滴。\nB：好，那就把油箱放油，更换排放活门。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a fuel leak at the drain mast",
+     "snow on the wing",
+     "a wrong jack point"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "defuel the tank and replace the drain valve",
+     "connect the ground cable before you open the cap",
+     "adjust the jacks and check the level"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D007.mp3"
+ },
+ {
+  "id": 1008,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "燃油渗漏 · 安全处置",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: I found a leak on the fuel hose between the tank and the engine."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The hose is wet, and the clamp is loose."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Tighten the clamp and do a leak check."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: I found a leak on the fuel hose between the tank and the engine. B: Give me the details. A: The hose is wet, and the clamp is loose. B: Understood. Tighten the clamp and do a leak check. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：我发现油箱到发动机之间的燃油软管漏油。\nB：说详细情况。\nA：软管是湿的，卡箍松了。\nB：明白，拧紧卡箍，然后做渗漏检查。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an anti-ice valve fault",
+     "a fuel hose leak",
+     "a missing safety lock"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "add the missing fuel and record the quantity",
+     "tighten the clamp and do a leak check",
+     "check the loop connector and test again"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D008.mp3"
+ },
+ {
+  "id": 1009,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "燃油渗漏 · 安全处置",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The left wing tank leaks near the access panel. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The sealant is damaged, and the area is wet."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Remove the old sealant and apply new sealant."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the SRM."
+   }
+  ],
+  "script": "A: The left wing tank leaks near the access panel. What do you think? B: Check it again and tell me the value. A: The sealant is damaged, and the area is wet. B: Good. Remove the old sealant and apply new sealant. A: Do you want the reference? B: Yes. Use the SRM.",
+  "zh": "A：左机翼油箱在检修盖板附近漏油。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：密封胶损坏，周围是湿的。\nB：好，清除旧密封胶，重新涂密封胶。\nA：要查手册吗？\nB：要，用 SRM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "too much load on one jack",
+     "a missing ground connection",
+     "a leak in the wing tank"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the squib and repeat the test",
+     "stop the fueling and send the truck back",
+     "remove the old sealant and apply new sealant"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D009.mp3"
+ },
+ {
+  "id": 1010,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "排故 · BITE 测试",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The flight management computer shows a BITE fault code."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The code is one two three, and the fault is intermittent."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then read the fault history and replace the line replaceable unit."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the FIM."
+   }
+  ],
+  "script": "A: The flight management computer shows a BITE fault code. B: How bad is it? A: The code is one two three, and the fault is intermittent. B: OK. Then read the fault history and replace the line replaceable unit. A: Which document do I use? B: Open the FIM.",
+  "zh": "A：飞行管理计算机显示一个 BITE 故障代码。\nB：有多严重？\nA：代码是 123，故障是间歇性的。\nB：好，那就读故障历史，更换航线可更换件。\nA：我用哪份手册？\nB：打开 FIM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "an FMC fault code",
+     "low APU oil pressure",
+     "a battery with low charge"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "read the fault history and replace the line replaceable unit",
+     "check the fan for imbalance and clean the blades",
+     "stop the charge and cool the battery before the test"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "FIM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D010.mp3"
+ },
+ {
+  "id": 1011,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "排故 · BITE 测试",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The traffic alert system fails the BITE test."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The test stops at the antenna check."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the antenna connector and run the test again."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the FIM."
+   }
+  ],
+  "script": "A: I have to report this: The traffic alert system fails the BITE test. B: Give me the details. A: The test stops at the antenna check. B: Understood. Check the antenna connector and run the test again. A: Should I write it in the log? B: Yes. And check the FIM.",
+  "zh": "A：我要报告一下：交通告警系统 BITE 测试不通过。\nB：说详细情况。\nA：测试停在天线检查这一步。\nB：明白，检查天线插头，再跑一次测试。\nA：要写进记录本吗？\nB：要，再查一下 FIM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an APU control unit fault",
+     "a TCAS test failure",
+     "a battery charger fault"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "blend the nicks and record the result",
+     "check the antenna connector and run the test again",
+     "remove the pitot tube and check the passage"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "IPC",
+     "FIM",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D011.mp3"
+ },
+ {
+  "id": 1012,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "排故 · BITE 测试",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The ground proximity system shows a fault after the BITE test. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The warning is intermittent during the approach phase."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Open the fault isolation manual and record the results."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the FIM."
+   }
+  ],
+  "script": "A: The ground proximity system shows a fault after the BITE test. What do you think? B: Check it again and tell me the value. A: The warning is intermittent during the approach phase. B: Good. Open the fault isolation manual and record the results. A: Do you want the reference? B: Yes. Use the FIM.",
+  "zh": "A：近地警告系统 BITE 测试后显示故障。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：告警在进近阶段是间歇性的。\nB：好，打开故障隔离手册，记录结果。\nA：要查手册吗？\nB：要，用 FIM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a hot battery",
+     "high engine vibration",
+     "an EGPWS fault"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the circuit breaker and the heater element",
+     "remove the engine and send it to the shop",
+     "open the fault isolation manual and record the results"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D012.mp3"
+ },
+ {
+  "id": 1013,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "施工 · 力矩与工具",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I torqued the bolts to twenty five newton meters."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The manual gives a value of forty newton meters."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then loosen the bolts and torque them again to the correct value."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: I torqued the bolts to twenty five newton meters. B: How bad is it? A: The manual gives a value of forty newton meters. B: OK. Then loosen the bolts and torque them again to the correct value. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：我把螺栓拧到了 25 牛·米。\nB：有多严重？\nA：手册要求 40 牛·米。\nB：好，那就松开螺栓，按正确值重新拧紧。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a wrong torque value",
+     "a brake temperature warning",
+     "a loose cargo net"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "loosen the bolts and torque them again to the correct value",
+     "inflate the tire and check for a leak",
+     "remove the package and tell load control"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D013.mp3"
+ },
+ {
+  "id": 1014,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "施工 · 力矩与工具",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The torque wrench does not fit this bolt."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The bolt is one half inch, and the wrench is three eighths."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Find the adapter and the correct wrench in the tool room."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The torque wrench does not fit this bolt. B: Give me the details. A: The bolt is one half inch, and the wrench is three eighths. B: Understood. Find the adapter and the correct wrench in the tool room. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：这把力矩扳手配不上这个螺栓。\nB：说详细情况。\nA：螺栓是 1/2 英寸，扳手是 3/8 英寸。\nB：明白，去工具间找转接头和合适的扳手。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an anti-skid fault",
+     "a missing adapter",
+     "an overweight load"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "replace the valve core and do a leak check",
+     "find the adapter and the correct wrench in the tool room",
+     "service the strut with nitrogen"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D014.mp3"
+ },
+ {
+  "id": 1015,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "施工 · 力矩与工具",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The torque wrench calibration is out of date. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The calibration label shows last month."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Send the wrench to the tool room and use a calibrated one."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The torque wrench calibration is out of date. What do you think? B: Check it again and tell me the value. A: The calibration label shows last month. B: Good. Send the wrench to the tool room and use a calibrated one. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：这把力矩扳手的校准过期了。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：校准标签是上个月的。\nB：好，把扳手送回工具间，换一把校准合格的。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "damaged dangerous goods",
+     "low tire pressure",
+     "an expired torque wrench"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the seal and service the strut",
+     "use a calibrated gauge and compare again",
+     "send the wrench to the tool room and use a calibrated one"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D015.mp3"
+ },
+ {
+  "id": 1016,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "勤务 · 加滑油",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The engine oil level is below the minimum mark."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The dipstick shows four quarts, and the limit is six."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then add two quarts of oil and run the engine."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The engine oil level is below the minimum mark. B: How bad is it? A: The dipstick shows four quarts, and the limit is six. B: OK. Then add two quarts of oil and run the engine. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：发动机滑油量低于最低标记。\nB：有多严重？\nA：油尺显示 4 夸脱，最低要求 6 夸脱。\nB：好，那就加两夸脱滑油，然后试车。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a low oil level",
+     "a leaking tire valve",
+     "low shock strut pressure"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "add two quarts of oil and run the engine",
+     "tighten the net and check the locks",
+     "check the oil level and the charge pressure"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D016.mp3"
+ },
+ {
+  "id": 1017,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "勤务 · 加滑油",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The oil can shows a different grade from the manual."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The manual asks for twenty weight oil."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Drain the oil and fill it with the correct grade."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The oil can shows a different grade from the manual. B: Give me the details. A: The manual asks for twenty weight oil. B: Understood. Drain the oil and fill it with the correct grade. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：油桶上的牌号和手册要求不一样。\nB：说详细情况。\nA：手册要求 20 号滑油。\nB：明白，把油放掉，加正确牌号的滑油。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a gauge with a wrong reading",
+     "the wrong oil grade",
+     "a leaking strut seal"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "remove the extra load and make a new load sheet",
+     "drain the oil and fill it with the correct grade",
+     "remove the wheel and install a new tire"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D017.mp3"
+ },
+ {
+  "id": 1018,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "勤务 · 加滑油",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The oil quantity is above the maximum mark. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The level is one quart too high."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Drain one quart of oil and do a leak check."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The oil quantity is above the maximum mark. What do you think? B: Check it again and tell me the value. A: The level is one quart too high. B: Good. Drain one quart of oil and do a leak check. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：滑油量高于最高标记。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：液面高出一夸脱。\nB：好，放掉一夸脱，再做渗漏检查。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a strut that is too stiff",
+     "a loose cargo net",
+     "an oil overfill"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "inflate the tire to two hundred psi and check for leaks",
+     "remove the package and tell load control",
+     "drain one quart of oil and do a leak check"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D018.mp3"
+ },
+ {
+  "id": 1019,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "驾驶舱/面板警告",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The master caution light comes on in the cockpit."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The system page shows low hydraulic pressure."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then open the checklist and do the non-normal procedure."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The master caution light comes on in the cockpit. B: How bad is it? A: The system page shows low hydraulic pressure. B: OK. Then open the checklist and do the non-normal procedure. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：驾驶舱主警告灯亮了。\nB：有多严重？\nA：系统页面显示液压压力低。\nB：好，那就打开检查单，执行非正常程序。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a master caution light",
+     "a pitot heater fault",
+     "an oven that does not heat"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "open the checklist and do the non-normal procedure",
+     "replace the lamp unit and test the light",
+     "take a new sample and send it to the lab"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D019.mp3"
+ },
+ {
+  "id": 1020,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "驾驶舱/面板警告",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The low fuel level warning shows on the center tank."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The tank quantity is four hundred kilograms."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the tank quantity and the fuel pump."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The low fuel level warning shows on the center tank. B: Give me the details. A: The tank quantity is four hundred kilograms. B: Understood. Check the tank quantity and the fuel pump. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：中央油箱显示低油量警告。\nB：说详细情况。\nA：油箱油量是 400 公斤。\nB：明白，检查油量和燃油泵。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a blocked static port",
+     "a low fuel level warning",
+     "a coffee maker leak"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "check the connector and tighten the screws",
+     "check the tank quantity and the fuel pump",
+     "replace the filter element and test the system"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D020.mp3"
+ },
+ {
+  "id": 1021,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "驾驶舱/面板警告",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The cargo door warning stays on after the door is closed. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The sensor shows the door is not locked."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Open the door and lock it again by hand."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The cargo door warning stays on after the door is closed. What do you think? B: Check it again and tell me the value. A: The sensor shows the door is not locked. B: Good. Open the door and lock it again by hand. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：货舱门关上后，舱门警告灯还亮着。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：传感器显示门没有锁好。\nB：好，打开舱门，用手重新锁好。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a dirty hydraulic sample",
+     "a landing light that does not come on",
+     "a cargo door warning"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "find the leak and fill the reservoir",
+     "replace the strobe power unit and test",
+     "open the door and lock it again by hand"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D021.mp3"
+ },
+ {
+  "id": 1022,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "查手册 · 不确定时",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I do not know which AMM chapter to use."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The task is the replacement of the hydraulic pump."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then open chapter twenty nine and find the task."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: I do not know which AMM chapter to use. B: How bad is it? A: The task is the replacement of the hydraulic pump. B: OK. Then open chapter twenty nine and find the task. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：我不知道该用 AMM 哪一章。\nB：有多严重？\nA：任务是更换液压泵。\nB：好，那就打开第 29 章，找到这个任务。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "the AMM chapter",
+     "a deferred defect",
+     "a wrong card revision"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "open chapter twenty nine and find the task",
+     "finish the task and sign the card",
+     "open the structural repair manual and find the repair"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D022.mp3"
+ },
+ {
+  "id": 1023,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "查手册 · 不确定时",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: I need the part number of the seal."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The seal is in the landing gear assembly."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Open the parts catalogue and find the number."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the IPC."
+   }
+  ],
+  "script": "A: I have to report this: I need the part number of the seal. B: Give me the details. A: The seal is in the landing gear assembly. B: Understood. Open the parts catalogue and find the number. A: Should I write it in the log? B: Yes. And check the IPC.",
+  "zh": "A：我要报告一下：我需要这个封圈的件号。\nB：说详细情况。\nA：这个封圈在起落架组件里。\nB：明白，打开零件目录，查出件号。\nA：要写进记录本吗？\nB：要，再查一下 IPC。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a changed work card revision",
+     "the part number of a seal",
+     "the AMM chapter"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "find the tool and record it in the log",
+     "open the parts catalogue and find the number",
+     "sign the step and close the task card"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D023.mp3"
+ },
+ {
+  "id": 1024,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "查手册 · 不确定时",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I need the repair method for a skin crack. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The crack is in the fuselage skin between the frames."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Open the structural repair manual and find the repair."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the SRM."
+   }
+  ],
+  "script": "A: I need the repair method for a skin crack. What do you think? B: Check it again and tell me the value. A: The crack is in the fuselage skin between the frames. B: Good. Open the structural repair manual and find the repair. A: Do you want the reference? B: Yes. Use the SRM.",
+  "zh": "A：我需要蒙皮裂纹的修理方法。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：裂纹在框与框之间的机身蒙皮上。\nB：好，打开结构修理手册，找到对应的修理。\nA：要查手册吗？\nB：要，用 SRM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "the part number of a seal",
+     "an open work item",
+     "the repair method for a crack"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "record the deferral and get the release signature",
+     "sign the step and return the card",
+     "open the structural repair manual and find the repair"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "SRM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D024.mp3"
+ },
+ {
+  "id": 1025,
+  "kind": "dialog",
+  "topic": "tool",
+  "scene": "工具管理 · 校准",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The torque wrench calibration is out of date."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The label shows last month."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then send it to the tool room and take a calibrated wrench."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The torque wrench calibration is out of date. B: How bad is it? A: The label shows last month. B: OK. Then send it to the tool room and take a calibrated wrench. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：力矩扳手的校准过期了。\nB：有多严重？\nA：标签是上个月的。\nB：好，那就送回工具间，换一把校准过的。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a torque wrench with expired calibration",
+     "a multimeter that reads zero",
+     "a pressure gauge with an offset"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "send it to the tool room and take a calibrated wrench",
+     "replace the multimeter and check the voltage again",
+     "use a calibrated gauge and record the reading"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D025.mp3"
+ },
+ {
+  "id": 1026,
+  "kind": "dialog",
+  "topic": "tool",
+  "scene": "工具管理 · 校准",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The multimeter shows zero on every range."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The battery is new, so the meter is faulty."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Replace the multimeter and check the voltage again."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The multimeter shows zero on every range. B: Give me the details. A: The battery is new, so the meter is faulty. B: Understood. Replace the multimeter and check the voltage again. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：万用表在每个档位都显示零。\nB：说详细情况。\nA：电池是新的，所以是表坏了。\nB：明白，换一块万用表，重新测电压。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a pressure gauge with an offset",
+     "a multimeter that reads zero",
+     "a torque wrench with expired calibration"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "use a calibrated gauge and record the reading",
+     "replace the multimeter and check the voltage again",
+     "send it to the tool room and take a calibrated wrench"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D026.mp3"
+ },
+ {
+  "id": 1027,
+  "kind": "dialog",
+  "topic": "tool",
+  "scene": "工具管理 · 校准",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The pressure gauge reads two bar when it is disconnected. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The needle does not return to zero."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Use a calibrated gauge and record the reading."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The pressure gauge reads two bar when it is disconnected. What do you think? B: Check it again and tell me the value. A: The needle does not return to zero. B: Good. Use a calibrated gauge and record the reading. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：压力表没接上时读数就是 2 bar。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：指针不回零。\nB：好，换一块校准过的表，记录读数。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a multimeter that reads zero",
+     "a torque wrench with expired calibration",
+     "a pressure gauge with an offset"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the multimeter and check the voltage again",
+     "send it to the tool room and take a calibrated wrench",
+     "use a calibrated gauge and record the reading"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D027.mp3"
+ },
+ {
+  "id": 1028,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构检查 · 裂纹",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I found a crack in the fuselage skin."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The crack is twenty millimeters long near a rivet row."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then stop drilling the crack and report it to engineering."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the SRM."
+   }
+  ],
+  "script": "A: I found a crack in the fuselage skin. B: How bad is it? A: The crack is twenty millimeters long near a rivet row. B: OK. Then stop drilling the crack and report it to engineering. A: Which document do I use? B: Open the SRM.",
+  "zh": "A：我发现机身蒙皮上有一条裂纹。\nB：有多严重？\nA：裂纹长 20 毫米，在铆钉排附近。\nB：好，那就在裂纹尖端打止裂孔，并报告工程部门。\nA：我用哪份手册？\nB：打开 SRM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a crack in the fuselage skin",
+     "a crack at the radome",
+     "damage on the fan leading edge"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "stop drilling the crack and report it to engineering",
+     "do a leak check around the doors and the windows",
+     "inspect the area and record the damage"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "SRM",
+     "MEL",
+     "AMM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D028.mp3"
+ },
+ {
+  "id": 1029,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构检查 · 裂纹",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The stringer has a crack at the frame joint."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The crack is five millimeters long."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Open the structural repair manual and do a temporary repair."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the SRM."
+   }
+  ],
+  "script": "A: I have to report this: The stringer has a crack at the frame joint. B: Give me the details. A: The crack is five millimeters long. B: Understood. Open the structural repair manual and do a temporary repair. A: Should I write it in the log? B: Yes. And check the SRM.",
+  "zh": "A：我要报告一下：长桁在框接头处有裂纹。\nB：说详细情况。\nA：裂纹长 5 毫米。\nB：明白，打开结构修理手册，做临时修理。\nA：要写进记录本吗？\nB：要，再查一下 SRM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a damaged door seal",
+     "a crack in a stringer",
+     "a loose fan blade"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "adjust the lock and test the door",
+     "open the structural repair manual and do a temporary repair",
+     "replace the straps and do a bonding test"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D029.mp3"
+ },
+ {
+  "id": 1030,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构检查 · 裂纹",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The radome has a crack near the lightning diverter. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The crack is dry and does not go through the skin."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Record the finding and apply a protective patch."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the SRM."
+   }
+  ],
+  "script": "A: The radome has a crack near the lightning diverter. What do you think? B: Check it again and tell me the value. A: The crack is dry and does not go through the skin. B: Good. Record the finding and apply a protective patch. A: Do you want the reference? B: Yes. Use the SRM.",
+  "zh": "A：雷达罩在放电条附近有裂纹。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：裂纹是干的，没有穿透。\nB：好，记录缺陷，贴保护性补片。\nA：要查手册吗？\nB：要，用 SRM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a lightning strike",
+     "a pressurization leak",
+     "a crack at the radome"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "inspect the radome and record the damage",
+     "blend the nicks and record the result",
+     "record the finding and apply a protective patch"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D030.mp3"
+ },
+ {
+  "id": 1031,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "勤务 · 氧气瓶",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The crew oxygen pressure is nine hundred psi."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The minimum for dispatch is one thousand psi."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then replace the oxygen cylinder before dispatch."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The crew oxygen pressure is nine hundred psi. B: How bad is it? A: The minimum for dispatch is one thousand psi. B: OK. Then replace the oxygen cylinder before dispatch. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：机组氧气压力是 900 psi。\nB：有多严重？\nA：放行最低要求是 1000 psi。\nB：好，那就放行前更换氧气瓶。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "low oxygen pressure",
+     "a wrong fuel quantity",
+     "a fire loop fault"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "replace the oxygen cylinder before dispatch",
+     "lower the aircraft and move the jack",
+     "replace the slide and record the date"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D031.mp3"
+ },
+ {
+  "id": 1032,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "勤务 · 氧气瓶",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: I can hear a leak at the oxygen regulator."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The pressure drops when the valve is open."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Close the valve and replace the regulator."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: I can hear a leak at the oxygen regulator. B: Give me the details. A: The pressure drops when the valve is open. B: Understood. Close the valve and replace the regulator. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：我听到氧气调节器那里有漏气声。\nB：说详细情况。\nA：打开活门时压力会下降。\nB：明白，关活门，更换调节器。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a wrong fuel type",
+     "an oxygen leak",
+     "a fire extinguisher fault"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "install the safety lock before you work under the aircraft",
+     "close the valve and replace the regulator",
+     "install a new life vest and check the record"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D032.mp3"
+ },
+ {
+  "id": 1033,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "勤务 · 氧气瓶",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The right crew mask does not supply oxygen. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The flow indicator stays black when the mask is pulled."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the mask hose and test the flow."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The right crew mask does not supply oxygen. What do you think? B: Check it again and tell me the value. A: The flow indicator stays black when the mask is pulled. B: Good. Replace the mask hose and test the flow. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：右侧机组氧气面罩不出氧。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：拉下面罩时流量指示器不变成绿色。\nB：好，更换面罩软管，测试流量。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "an expired escape slide",
+     "a wrong jack point",
+     "a mask that does not supply oxygen"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the battery and test the transmitter",
+     "adjust the jacks and check the level",
+     "replace the mask hose and test the flow"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D033.mp3"
+ },
+ {
+  "id": 1034,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "完工 · 放行签字",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The task card has no signature for the last step."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The mechanic finished the work but forgot to sign."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then sign the step and close the task card."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The task card has no signature for the last step. B: How bad is it? A: The mechanic finished the work but forgot to sign. B: OK. Then sign the step and close the task card. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：工卡最后一步没有签字。\nB：有多严重？\nA：机务做完了，但忘了签字。\nB：好，那就补签这一步，关闭工卡。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a missing signature",
+     "a tool not returned",
+     "the repair method for a crack"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "sign the step and close the task card",
+     "get the new card and repeat the steps",
+     "replace the card with the new revision and do the steps again"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D034.mp3"
+ },
+ {
+  "id": 1035,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "完工 · 放行签字",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The defect is deferred to the next check."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The minimum equipment list allows thirty days for this item."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Record the deferral and get the release signature."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the MEL."
+   }
+  ],
+  "script": "A: I have to report this: The defect is deferred to the next check. B: Give me the details. A: The minimum equipment list allows thirty days for this item. B: Understood. Record the deferral and get the release signature. A: Should I write it in the log? B: Yes. And check the MEL.",
+  "zh": "A：我要报告一下：这个缺陷推迟到下次定检处理。\nB：说详细情况。\nA：最低设备清单允许这个项目保留 30 天。\nB：明白，记录保留项目，取得放行签字。\nA：要写进记录本吗？\nB：要，再查一下 MEL。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an unsigned step",
+     "a deferred defect",
+     "a missing signature"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "open chapter twenty nine and find the task",
+     "record the deferral and get the release signature",
+     "finish the task and sign the card"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "MEL",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D035.mp3"
+ },
+ {
+  "id": 1036,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "完工 · 放行签字",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The work card revision is not the latest one. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The planning department issued revision three today."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the card with the new revision and do the steps again."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The work card revision is not the latest one. What do you think? B: Check it again and tell me the value. A: The planning department issued revision three today. B: Good. Replace the card with the new revision and do the steps again. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：工卡版本不是最新的。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：计划部门今天发了第 3 版。\nB：好，换用新版本工卡，重新做这些步骤。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a deferred defect",
+     "a wrong card revision",
+     "a changed work card revision"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "find the tool and record it in the log",
+     "open the parts catalogue and find the number",
+     "replace the card with the new revision and do the steps again"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "FIM",
+     "MEL",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D036.mp3"
+ },
+ {
+  "id": 1037,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "功能测试 · 收放",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The landing gear does not retract during the test."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The green light stays on after the handle is up."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then check the hydraulic lines and the uplock."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The landing gear does not retract during the test. B: How bad is it? A: The green light stays on after the handle is up. B: OK. Then check the hydraulic lines and the uplock. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：测试时起落架收不上。\nB：有多严重？\nA：手柄收起后绿灯还亮着。\nB：好，那就检查液压管路和上锁机构。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "the landing gear does not retract",
+     "an anti-skid fault",
+     "an overweight load"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "check the hydraulic lines and the uplock",
+     "replace the valve core and do a leak check",
+     "service the strut with nitrogen"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D037.mp3"
+ },
+ {
+  "id": 1038,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "功能测试 · 收放",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The flap moves slowly during the test."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The retraction takes forty seconds instead of twenty."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Measure the hydraulic flow and check the restrictor."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The flap moves slowly during the test. B: Give me the details. A: The retraction takes forty seconds instead of twenty. B: Understood. Measure the hydraulic flow and check the restrictor. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：测试时襟翼动作很慢。\nB：说详细情况。\nA：收起用了 40 秒，正常是 20 秒。\nB：明白，测量液压流量，检查限流器。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "low tire pressure",
+     "the flap moves slowly",
+     "damaged dangerous goods"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "use a calibrated gauge and compare again",
+     "measure the hydraulic flow and check the restrictor",
+     "replace the seal and service the strut"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D038.mp3"
+ },
+ {
+  "id": 1039,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "功能测试 · 收放",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The spoiler does not deploy during the ground test. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The pressure is normal, so the actuator is suspect."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the spoiler actuator and test again."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The spoiler does not deploy during the ground test. What do you think? B: Check it again and tell me the value. A: The pressure is normal, so the actuator is suspect. B: Good. Replace the spoiler actuator and test again. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：地面测试时扰流板不放出。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：压力正常，所以怀疑作动筒。\nB：好，更换扰流板作动筒，再测试。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "low shock strut pressure",
+     "a leaking tire valve",
+     "the spoiler does not deploy"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the oil level and the charge pressure",
+     "tighten the net and check the locks",
+     "replace the spoiler actuator and test again"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D039.mp3"
+ },
+ {
+  "id": 1040,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "APU · 启动失败",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The APU does not start in the automatic mode."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The start light goes off after ten seconds."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then check the APU fuel valve and the inlet door."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The APU does not start in the automatic mode. B: How bad is it? A: The start light goes off after ten seconds. B: OK. Then check the APU fuel valve and the inlet door. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：APU 在自动模式下启动不了。\nB：有多严重？\nA：启动灯十秒后就灭了。\nB：好，那就检查 APU 燃油活门和进气门。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "the APU does not start",
+     "low pneumatic pressure",
+     "a low fuel level warning"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "check the APU fuel valve and the inlet door",
+     "check the antenna connector and run the test again",
+     "check the oil level and the oil filter"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D040.mp3"
+ },
+ {
+  "id": 1041,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "APU · 启动失败",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The APU oil pressure is low during the start."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The pressure is fifteen psi, and the limit is thirty."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the oil level and the oil filter."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The APU oil pressure is low during the start. B: Give me the details. A: The pressure is fifteen psi, and the limit is thirty. B: Understood. Check the oil level and the oil filter. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：启动过程中 APU 滑油压力低。\nB：说详细情况。\nA：压力 15 psi，最低要求 30 psi。\nB：明白，检查滑油量和滑油滤。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an FMC fault code",
+     "low APU oil pressure",
+     "a cargo door warning"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "open the fault isolation manual and record the results",
+     "check the oil level and the oil filter",
+     "do the BITE test and record the code"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D041.mp3"
+ },
+ {
+  "id": 1042,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "APU · 启动失败",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The APU electronic control unit shows a fault. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The fault code is logged after the second start attempt."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Do the BITE test and record the code."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the FIM."
+   }
+  ],
+  "script": "A: The APU electronic control unit shows a fault. What do you think? B: Check it again and tell me the value. A: The fault code is logged after the second start attempt. B: Good. Do the BITE test and record the code. A: Do you want the reference? B: Yes. Use the FIM.",
+  "zh": "A：APU 电子控制组件显示故障。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：第二次启动尝试后记录了故障代码。\nB：好，做 BITE 测试，记录代码。\nA：要查手册吗？\nB：要，用 FIM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "the APU does not start",
+     "a TCAS test failure",
+     "an APU control unit fault"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the fan for imbalance and clean the blades",
+     "open the checklist and do the non-normal procedure",
+     "do the BITE test and record the code"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "FIM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D042.mp3"
+ },
+ {
+  "id": 1043,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "发动机 · 振动高",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The engine vibration is high at the cruise setting."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The value is three point five units, and the limit is two."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then check the fan for imbalance and clean the blades."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The engine vibration is high at the cruise setting. B: How bad is it? A: The value is three point five units, and the limit is two. B: OK. Then check the fan for imbalance and clean the blades. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：巡航推力时发动机振动值偏高。\nB：有多严重？\nA：振动值是 3.5，限制是 2.0。\nB：好，那就检查风扇是否不平衡，清洁叶片。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "high engine vibration",
+     "an EGPWS fault",
+     "low APU oil pressure"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "check the fan for imbalance and clean the blades",
+     "check the tank quantity and the fuel pump",
+     "blend the nicks and record the result"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D043.mp3"
+ },
+ {
+  "id": 1044,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "发动机 · 振动高",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: I found foreign object damage on the fan blades."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "Three blades have small nicks at the leading edge."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Blend the nicks and record the result."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: I found foreign object damage on the fan blades. B: Give me the details. A: Three blades have small nicks at the leading edge. B: Understood. Blend the nicks and record the result. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：我发现风扇叶片有外物损伤。\nB：说详细情况。\nA：三片叶片前缘有小缺口。\nB：明白，打磨缺口，记录结果。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a master caution light",
+     "foreign object damage",
+     "an APU control unit fault"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "open the door and lock it again by hand",
+     "blend the nicks and record the result",
+     "remove the engine and send it to the shop"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D044.mp3"
+ },
+ {
+  "id": 1045,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "发动机 · 振动高",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The engine makes a noise from the rear bearing. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The noise is loud when the engine runs down."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Remove the engine and send it to the shop."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The engine makes a noise from the rear bearing. What do you think? B: Check it again and tell me the value. A: The noise is loud when the engine runs down. B: Good. Remove the engine and send it to the shop. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：发动机后轴承处有异响。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：发动机减速时声音很大。\nB：好，拆下发动机送修。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "high engine vibration",
+     "a low fuel level warning",
+     "a bearing noise"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "charge the battery and check the voltage again",
+     "check the APU fuel valve and the inlet door",
+     "remove the engine and send it to the shop"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D045.mp3"
+ },
+ {
+  "id": 1046,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "冬季运行 · 除冰",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The deicing fluid type is not correct for the weather."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The fluid is type one, and the holdover time is too short."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then apply type four fluid and record the time."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The deicing fluid type is not correct for the weather. B: How bad is it? A: The fluid is type one, and the holdover time is too short. B: OK. Then apply type four fluid and record the time. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：除冰液牌号和天气条件不匹配。\nB：有多严重？\nA：用的是 I 型液，保持时间太短。\nB：好，那就改用 IV 型液，记录保持时间。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "the wrong deicing fluid",
+     "low oxygen pressure",
+     "a missing ground connection"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "apply type four fluid and record the time",
+     "replace the mask hose and test the flow",
+     "stop the fueling and send the truck back"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D046.mp3"
+ },
+ {
+  "id": 1047,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "冬季运行 · 除冰",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: There is snow on the upper wing before departure."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The snow layer is five millimeters thick."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Apply deicing fluid until the wing is clean."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: There is snow on the upper wing before departure. B: Give me the details. A: The snow layer is five millimeters thick. B: Understood. Apply deicing fluid until the wing is clean. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：起飞前上翼面有积雪。\nB：说详细情况。\nA：积雪厚 5 毫米。\nB：明白，喷洒除冰液直到翼面干净。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an oxygen leak",
+     "snow on the wing",
+     "a wrong fuel quantity"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "apply type four fluid and record the time",
+     "apply deicing fluid until the wing is clean",
+     "lower the aircraft and move the jack"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "IPC",
+     "AMM",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D047.mp3"
+ },
+ {
+  "id": 1048,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "冬季运行 · 除冰",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The wing anti-ice valve does not open. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The valve light stays amber after the test."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Check the valve and the control circuit."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the FIM."
+   }
+  ],
+  "script": "A: The wing anti-ice valve does not open. What do you think? B: Check it again and tell me the value. A: The valve light stays amber after the test. B: Good. Check the valve and the control circuit. A: Do you want the reference? B: Yes. Use the FIM.",
+  "zh": "A：机翼防冰活门打不开。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：测试后活门指示灯一直橙色。\nB：好，检查活门和控制电路。\nA：要查手册吗？\nB：要，用 FIM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a wrong fuel type",
+     "a mask that does not supply oxygen",
+     "an anti-ice valve fault"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "install the safety lock before you work under the aircraft",
+     "apply deicing fluid until the wing is clean",
+     "check the valve and the control circuit"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D048.mp3"
+ },
+ {
+  "id": 1049,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "舱门 · 封严损坏",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The passenger door seal is damaged."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "There is a cut ten centimeters long on the lower side."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then replace the seal and do a pressurization test."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The passenger door seal is damaged. B: How bad is it? A: There is a cut ten centimeters long on the lower side. B: OK. Then replace the seal and do a pressurization test. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：客舱门封严损坏。\nB：有多严重？\nA：下侧有一道 10 厘米长的割口。\nB：好，那就更换封严，做增压测试。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a damaged door seal",
+     "damaged bonding straps",
+     "a crack in a stringer"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "replace the seal and do a pressurization test",
+     "check the slat and the skin for cracks",
+     "do a leak check around the doors and the windows"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D049.mp3"
+ },
+ {
+  "id": 1050,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "舱门 · 封严损坏",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The cabin pressure does not hold during the test."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The pressure drops one psi per minute."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Do a leak check around the doors and the windows."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The cabin pressure does not hold during the test. B: Give me the details. A: The pressure drops one psi per minute. B: Understood. Do a leak check around the doors and the windows. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：增压测试时座舱压力保持不住。\nB：说详细情况。\nA：压力每分钟下降 1 psi。\nB：明白，对舱门和窗户周围做渗漏检查。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a bird strike on the radome",
+     "a pressurization leak",
+     "a crack at the radome"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "clean the inlet and check the blades",
+     "do a leak check around the doors and the windows",
+     "adjust the lock and test the door"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D050.mp3"
+ },
+ {
+  "id": 1051,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "舱门 · 封严损坏",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The forward cargo door does not lock in the closed position. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The handle moves, but the lock pin does not engage."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Adjust the lock and test the door."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The forward cargo door does not lock in the closed position. What do you think? B: Check it again and tell me the value. A: The handle moves, but the lock pin does not engage. B: Good. Adjust the lock and test the door. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：前货舱门关到位后锁不上。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：手柄能动，但锁销进不去。\nB：好，调整锁机构，测试舱门。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a damaged door seal",
+     "a bird strike on the leading edge",
+     "a cargo door that does not lock"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "blend the nicks and record the result",
+     "stop drilling the crack and report it to engineering",
+     "adjust the lock and test the door"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D051.mp3"
+ },
+ {
+  "id": 1052,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "电源 · 电瓶充电",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The main battery voltage is twenty three volts."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The minimum for a good charge is twenty four volts."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then charge the battery and check the voltage again."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The main battery voltage is twenty three volts. B: How bad is it? A: The minimum for a good charge is twenty four volts. B: OK. Then charge the battery and check the voltage again. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：主电瓶电压只有 23 伏。\nB：有多严重？\nA：满电最低要求 24 伏。\nB：好，那就给电瓶充电，再测电压。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a battery with low charge",
+     "a bearing noise",
+     "a blocked static port"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "charge the battery and check the voltage again",
+     "stop the charge and cool the battery before the test",
+     "check the connector and tighten the screws"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D052.mp3"
+ },
+ {
+  "id": 1053,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "电源 · 电瓶充电",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The battery charger shows a fault during the charge."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The current stays at zero after two hours."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Replace the charger and start the charge again."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The battery charger shows a fault during the charge. B: Give me the details. A: The current stays at zero after two hours. B: Understood. Replace the charger and start the charge again. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：充电时充电机报故障。\nB：说详细情况。\nA：两小时后电流还是零。\nB：明白，更换充电机，重新充电。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a battery with low charge",
+     "a battery charger fault",
+     "a landing light that does not come on"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "remove the pitot tube and check the passage",
+     "replace the charger and start the charge again",
+     "replace the strobe power unit and test"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D053.mp3"
+ },
+ {
+  "id": 1054,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "电源 · 电瓶充电",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The battery is hot after the charge. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The temperature is fifty degrees, and the limit is forty five."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Stop the charge and cool the battery before the test."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The battery is hot after the charge. What do you think? B: Check it again and tell me the value. A: The temperature is fifty degrees, and the limit is forty five. B: Good. Stop the charge and cool the battery before the test. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：充电后电瓶发烫。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：温度 50 度，限制是 45 度。\nB：好，停止充电，等电瓶冷却后再测试。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a cabin light that flickers",
+     "a battery charger fault",
+     "a hot battery"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the power supply and replace the oven",
+     "check the circuit breaker and the heater element",
+     "stop the charge and cool the battery before the test"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D054.mp3"
+ },
+ {
+  "id": 1055,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "机轮 · 刹车磨损",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The brake wear pin is not visible."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The brake is worn to the limit."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then replace the brake unit and do a brake test."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The brake wear pin is not visible. B: How bad is it? A: The brake is worn to the limit. B: OK. Then replace the brake unit and do a brake test. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：刹车磨损指示销已经看不到。\nB：有多严重？\nA：刹车已经磨到极限。\nB：好，那就更换刹车组件，做刹车测试。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a worn brake",
+     "an oil overfill",
+     "an anti-skid fault"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "replace the brake unit and do a brake test",
+     "measure the hydraulic flow and check the restrictor",
+     "replace the valve core and do a leak check"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D055.mp3"
+ },
+ {
+  "id": 1056,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "机轮 · 刹车磨损",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The brake temperature warning comes on after landing."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The temperature is five hundred degrees, and the limit is four hundred."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Let the brake cool and check the fan."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The brake temperature warning comes on after landing. B: Give me the details. A: The temperature is five hundred degrees, and the limit is four hundred. B: Understood. Let the brake cool and check the fan. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：落地后刹车温度警告灯亮。\nB：说详细情况。\nA：温度 500 度，限制是 400 度。\nB：明白，让刹车冷却，检查散热风扇。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "the landing gear does not retract",
+     "a brake temperature warning",
+     "low tire pressure"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "replace the spoiler actuator and test again",
+     "let the brake cool and check the fan",
+     "use a calibrated gauge and compare again"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D056.mp3"
+ },
+ {
+  "id": 1057,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "机轮 · 刹车磨损",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The anti-skid system shows a fault. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The test fails on the left wheel speed sensor."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the sensor and do the anti-skid test."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the FIM."
+   }
+  ],
+  "script": "A: The anti-skid system shows a fault. What do you think? B: Check it again and tell me the value. A: The test fails on the left wheel speed sensor. B: Good. Replace the sensor and do the anti-skid test. A: Do you want the reference? B: Yes. Use the FIM.",
+  "zh": "A：防滞系统显示故障。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：测试在左轮速传感器这一步失败。\nB：好，更换传感器，做防滞测试。\nA：要查手册吗？\nB：要，用 FIM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a leaking tire valve",
+     "the flap moves slowly",
+     "an anti-skid fault"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "tighten the net and check the locks",
+     "replace the brake unit and do a brake test",
+     "replace the sensor and do the anti-skid test"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D057.mp3"
+ },
+ {
+  "id": 1058,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "勤务 · 轮胎气压",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The left main tire pressure is one hundred and seventy psi."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The nominal value is two hundred psi."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then inflate the tire and check for a leak."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The left main tire pressure is one hundred and seventy psi. B: How bad is it? A: The nominal value is two hundred psi. B: OK. Then inflate the tire and check for a leak. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：左主轮胎压力是 170 psi。\nB：有多严重？\nA：标准值是 200 psi。\nB：好，那就给轮胎充气，然后查漏。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "low tire pressure",
+     "the spoiler does not deploy",
+     "a gauge with a wrong reading"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "inflate the tire and check for a leak",
+     "let the brake cool and check the fan",
+     "remove the extra load and make a new load sheet"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D058.mp3"
+ },
+ {
+  "id": 1059,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "勤务 · 轮胎气压",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The tire valve leaks when I put soap water on it."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "Bubbles appear around the valve core."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Replace the valve core and do a leak check."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The tire valve leaks when I put soap water on it. B: Give me the details. A: Bubbles appear around the valve core. B: Understood. Replace the valve core and do a leak check. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：涂肥皂水时轮胎气门嘴漏气。\nB：说详细情况。\nA：气门芯周围冒泡。\nB：明白，更换气门芯，做渗漏检查。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a worn brake",
+     "a leaking tire valve",
+     "a loose cargo net"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "replace the sensor and do the anti-skid test",
+     "replace the valve core and do a leak check",
+     "remove the package and tell load control"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "IPC",
+     "AMM",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D059.mp3"
+ },
+ {
+  "id": 1060,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "勤务 · 轮胎气压",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The gauge shows a different pressure from the panel value. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The two gauges differ by thirty psi."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Use a calibrated gauge and compare again."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The gauge shows a different pressure from the panel value. What do you think? B: Check it again and tell me the value. A: The two gauges differ by thirty psi. B: Good. Use a calibrated gauge and compare again. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：压力表读数和面板显示值不一致。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：两块表相差 30 psi。\nB：好，换校准过的表，重新比对。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "an overweight load",
+     "a brake temperature warning",
+     "a gauge with a wrong reading"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "service the strut with nitrogen",
+     "inflate the tire and check for a leak",
+     "use a calibrated gauge and compare again"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "FIM",
+     "MEL",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D060.mp3"
+ },
+ {
+  "id": 1061,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "大气数据 · 空速管",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The airspeed does not change after the pitot cover is removed."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The heater is on, but the airspeed stays at zero."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then remove the pitot tube and check the passage."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The airspeed does not change after the pitot cover is removed. B: How bad is it? A: The heater is on, but the airspeed stays at zero. B: OK. Then remove the pitot tube and check the passage. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：取下空速管套后，空速指示没有变化。\nB：有多严重？\nA：加温已开，空速仍然指零。\nB：好，那就拆下空速管，检查管路是否通畅。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a blocked pitot tube",
+     "an oven that does not heat",
+     "high oil consumption"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "remove the pitot tube and check the passage",
+     "take a new sample and send it to the lab",
+     "check the cable and the ground power unit"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D061.mp3"
+ },
+ {
+  "id": 1062,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "大气数据 · 空速管",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The pitot heater does not get warm."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The current is zero when the heater is switched on."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the circuit breaker and the heater element."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the FIM."
+   }
+  ],
+  "script": "A: I have to report this: The pitot heater does not get warm. B: Give me the details. A: The current is zero when the heater is switched on. B: Understood. Check the circuit breaker and the heater element. A: Should I write it in the log? B: Yes. And check the FIM.",
+  "zh": "A：我要报告一下：空速管加温不热。\nB：说详细情况。\nA：打开加温时电流是零。\nB：明白，检查断路器、加热元件。\nA：要写进记录本吗？\nB：要，再查一下 FIM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a coffee maker leak",
+     "a pitot heater fault",
+     "an oil leak at the drain"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "replace the filter element and test the system",
+     "check the circuit breaker and the heater element",
+     "replace the cable before you connect it"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D062.mp3"
+ },
+ {
+  "id": 1063,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "大气数据 · 空速管",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The altimeter does not change when the static port is tested. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The pressure stays the same during the test."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Clean the static port and do a leak test."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The altimeter does not change when the static port is tested. What do you think? B: Check it again and tell me the value. A: The pressure stays the same during the test. B: Good. Clean the static port and do a leak test. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：测试时高度表随静压孔没有变化。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：测试过程中压力保持不变。\nB：好，清洁静压孔，做气密测试。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a low ground power voltage",
+     "a dirty hydraulic sample",
+     "a blocked static port"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the pack valve and the sensor",
+     "find the leak and fill the reservoir",
+     "clean the static port and do a leak test"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D063.mp3"
+ },
+ {
+  "id": 1064,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "电气 · 灯光故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The left landing light does not come on."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The voltage at the connector is twenty eight volts."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then replace the lamp unit and test the light."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The left landing light does not come on. B: How bad is it? A: The voltage at the connector is twenty eight volts. B: OK. Then replace the lamp unit and test the light. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：左着陆灯不亮。\nB：有多严重？\nA：插头处电压是 28 伏。\nB：好，那就更换灯组件，测试灯光。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a landing light that does not come on",
+     "a clogged hydraulic filter",
+     "a damaged power cable"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "replace the lamp unit and test the light",
+     "check the oil lines and the seals for leaks",
+     "check the pack controller and the trim valve"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D064.mp3"
+ },
+ {
+  "id": 1065,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "电气 · 灯光故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The cabin light in row twelve flickers."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The flicker stops when the panel is touched."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the connector and tighten the screws."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The cabin light in row twelve flickers. B: Give me the details. A: The flicker stops when the panel is touched. B: Understood. Check the connector and tighten the screws. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：12 排的客舱灯闪烁。\nB：说详细情况。\nA：一碰面板就不闪。\nB：明白，检查插头，拧紧螺钉。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a low hydraulic reservoir level",
+     "a cabin light that flickers",
+     "a pack fault"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "clean the area and run the engine to find the leak",
+     "check the connector and tighten the screws",
+     "replace the valve and test the pack"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D065.mp3"
+ },
+ {
+  "id": 1066,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "电气 · 灯光故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The right wing strobe light does not flash. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The power unit clicks, but there is no flash."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the strobe power unit and test."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The right wing strobe light does not flash. What do you think? B: Check it again and tell me the value. A: The power unit clicks, but there is no flash. B: Good. Replace the strobe power unit and test. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：右翼频闪灯不闪。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：电源组件有咔哒声，但不闪光。\nB：好，更换频闪电源组件，测试。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a cabin temperature that is too high",
+     "high oil consumption",
+     "a strobe light failure"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the valve connector and test again",
+     "check the cable and the ground power unit",
+     "replace the strobe power unit and test"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D066.mp3"
+ },
+ {
+  "id": 1067,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "客舱 · 厨房设备",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The forward galley oven does not heat."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The light is on, but the temperature stays low."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then check the power supply and replace the oven."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The forward galley oven does not heat. B: How bad is it? A: The light is on, but the temperature stays low. B: OK. Then check the power supply and replace the oven. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：前厨房烤箱不加热。\nB：有多严重？\nA：灯亮，但温度上不去。\nB：好，那就检查供电，更换烤箱。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "an oven that does not heat",
+     "an oil leak at the drain",
+     "a pack valve that does not open"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "check the power supply and replace the oven",
+     "replace the cable before you connect it",
+     "tighten the clamp and test the system"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D067.mp3"
+ },
+ {
+  "id": 1068,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "客舱 · 厨房设备",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The galley coffee maker leaks water."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The water comes from the lower connection."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Tighten the connection and test the unit."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The galley coffee maker leaks water. B: Give me the details. A: The water comes from the lower connection. B: Understood. Tighten the connection and test the unit. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：厨房咖啡机漏水。\nB：说详细情况。\nA：水从下部接头处漏出。\nB：明白，拧紧接头，测试设备。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a low ground power voltage",
+     "a coffee maker leak",
+     "an anti-ice valve fault"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "check the pack valve and the sensor",
+     "tighten the connection and test the unit",
+     "open the crossfeed valve and do the test again"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D068.mp3"
+ },
+ {
+  "id": 1069,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "货运 · 装载检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The cargo net is not tight on the pallet. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The net can move ten centimeters."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Tighten the net and check the locks."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The cargo net is not tight on the pallet. What do you think? B: Check it again and tell me the value. A: The net can move ten centimeters. B: Good. Tighten the net and check the locks. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：货板上的货网没有拉紧。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：货网能晃动 10 厘米。\nB：好，拉紧货网，检查锁扣。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a missing adapter",
+     "a strut that is too stiff",
+     "a loose cargo net"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "add two quarts of oil and run the engine",
+     "inflate the tire to two hundred psi and check for leaks",
+     "tighten the net and check the locks"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D069.mp3"
+ },
+ {
+  "id": 1070,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "货运 · 装载检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The load is heavier than the load sheet."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The scale shows one hundred kilograms more."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then remove the extra load and make a new load sheet."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The load is heavier than the load sheet. B: How bad is it? A: The scale shows one hundred kilograms more. B: OK. Then remove the extra load and make a new load sheet. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：实际重量比装机单上的重。\nB：有多严重？\nA：秤上多出 100 公斤。\nB：好，那就卸下多出的货物，重做装机单。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "an overweight load",
+     "a cut on a tire",
+     "an expired torque wrench"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "remove the extra load and make a new load sheet",
+     "replace the nose tire and do a pressure check",
+     "drain the oil and fill it with the correct grade"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D070.mp3"
+ },
+ {
+  "id": 1071,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "货运 · 装载检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: A dangerous goods package is damaged."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The outer package has a tear, and the label is missing."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Remove the package and tell load control."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: A dangerous goods package is damaged. B: Give me the details. A: The outer package has a tear, and the label is missing. B: Understood. Remove the package and tell load control. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：一件危险品包装破损。\nB：说详细情况。\nA：外包装有裂口，标签也丢了。\nB：明白，把包装卸下，通知载重部门。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a tire with low pressure",
+     "damaged dangerous goods",
+     "a low oil level"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "loosen the bolts and torque them again to the correct value",
+     "remove the package and tell load control",
+     "drain one quart of oil and do a leak check"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "IPC",
+     "AMM",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D071.mp3"
+ },
+ {
+  "id": 1072,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "勤务 · 加油",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The ground cable is not connected to the aircraft. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The fuel truck is already at the wing."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Connect the ground cable before you open the cap."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The ground cable is not connected to the aircraft. What do you think? B: Check it again and tell me the value. A: The fuel truck is already at the wing. B: Good. Connect the ground cable before you open the cap. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：搭地线没有接到飞机上。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：加油车已经停到机翼下面了。\nB：好，打开油箱盖之前先接好搭地线。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "too much load on one jack",
+     "an anti-ice valve fault",
+     "a missing ground connection"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the squib and repeat the test",
+     "stop the fueling and send the truck back",
+     "connect the ground cable before you open the cap"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "FIM",
+     "MEL",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D072.mp3"
+ },
+ {
+  "id": 1073,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "勤务 · 加油",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The fuel quantity is five hundred kilograms less than ordered."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The totalizer shows the same value."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then add the missing fuel and record the quantity."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The fuel quantity is five hundred kilograms less than ordered. B: How bad is it? A: The totalizer shows the same value. B: OK. Then add the missing fuel and record the quantity. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：油量比要求的少 500 公斤。\nB：有多严重？\nA：流量计显示同样的数值。\nB：好，那就补加缺少的燃油，记录油量。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a wrong fuel quantity",
+     "a missing ground connection",
+     "a fire loop fault"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "add the missing fuel and record the quantity",
+     "lower the aircraft and move the jack",
+     "replace the slide and record the date"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D073.mp3"
+ },
+ {
+  "id": 1074,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "勤务 · 加油",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The fuel truck has the wrong fuel type."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The truck is jet A, and the aircraft needs jet A one."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Stop the fueling and send the truck back."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The fuel truck has the wrong fuel type. B: Give me the details. A: The truck is jet A, and the aircraft needs jet A one. B: Understood. Stop the fueling and send the truck back. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：加油车装的燃油牌号不对。\nB：说详细情况。\nA：车上装的是 Jet A，飞机要 Jet A-1。\nB：明白，停止加油，把车退回去。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a wrong fuel quantity",
+     "a wrong fuel type",
+     "a fire extinguisher fault"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "install the safety lock before you work under the aircraft",
+     "stop the fueling and send the truck back",
+     "install a new life vest and check the record"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D074.mp3"
+ },
+ {
+  "id": 1075,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "液压 · 油液污染",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The hydraulic sample is dirty. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "There are particles on the filter patch."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Take a new sample and send it to the lab."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The hydraulic sample is dirty. What do you think? B: Check it again and tell me the value. A: There are particles on the filter patch. B: Good. Take a new sample and send it to the lab. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：液压油取样样品很脏。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：滤纸上能看到颗粒。\nB：好，重新取样，送实验室化验。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "an EGPWS fault",
+     "low hydraulic pressure",
+     "a dirty hydraulic sample"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the tank quantity and the fuel pump",
+     "check the manifold and the check valve for leaks",
+     "take a new sample and send it to the lab"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D075.mp3"
+ },
+ {
+  "id": 1076,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "液压 · 油液污染",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The hydraulic filter bypass light is on."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The filter differential pressure is high."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then replace the filter element and test the system."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The hydraulic filter bypass light is on. B: How bad is it? A: The filter differential pressure is high. B: OK. Then replace the filter element and test the system. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：液压滤旁通灯亮了。\nB：有多严重？\nA：滤子压差过高。\nB：好，那就更换滤芯，测试系统。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a clogged hydraulic filter",
+     "a fuel boost pump that does not run",
+     "a master caution light"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "replace the filter element and test the system",
+     "read the fault history and replace the line replaceable unit",
+     "open the door and lock it again by hand"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D076.mp3"
+ },
+ {
+  "id": 1077,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "液压 · 油液污染",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The hydraulic reservoir level is low."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The sight glass shows the level below the minimum."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Find the leak and fill the reservoir."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The hydraulic reservoir level is low. B: Give me the details. A: The sight glass shows the level below the minimum. B: Understood. Find the leak and fill the reservoir. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：液压油箱液位低。\nB：说详细情况。\nA：观察窗显示液面低于最低线。\nB：明白，查找渗漏点，补充液压油。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "low pneumatic pressure",
+     "a low hydraulic reservoir level",
+     "a low fuel level warning"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "check the antenna connector and run the test again",
+     "find the leak and fill the reservoir",
+     "check the APU fuel valve and the inlet door"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D077.mp3"
+ },
+ {
+  "id": 1078,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "发动机 · 滑油消耗",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The engine oil consumption is high. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The engine uses one quart per hour."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Check the oil lines and the seals for leaks."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The engine oil consumption is high. What do you think? B: Check it again and tell me the value. A: The engine uses one quart per hour. B: Good. Check the oil lines and the seals for leaks. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：发动机滑油消耗偏高。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：每小时消耗一夸脱。\nB：好，检查滑油管路和封严是否渗漏。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a cargo door warning",
+     "an FMC fault code",
+     "high oil consumption"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "check the oil level and the oil filter",
+     "open the fault isolation manual and record the results",
+     "check the oil lines and the seals for leaks"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D078.mp3"
+ },
+ {
+  "id": 1079,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "发动机 · 滑油消耗",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "There is oil at the engine drain mast."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The oil is clean, and the leak is small."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then clean the area and run the engine to find the leak."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: There is oil at the engine drain mast. B: How bad is it? A: The oil is clean, and the leak is small. B: OK. Then clean the area and run the engine to find the leak. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：发动机排放桅杆处有油。\nB：有多严重？\nA：油是干净的，渗漏量很小。\nB：好，那就清理干净，试车找渗漏点。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "an oil leak at the drain",
+     "a TCAS test failure",
+     "the APU does not start"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "clean the area and run the engine to find the leak",
+     "open the checklist and do the non-normal procedure",
+     "do the BITE test and record the code"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D079.mp3"
+ },
+ {
+  "id": 1080,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "发动机 · 风扇叶片",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: I found small nicks on the fan blades."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The nicks are one millimeter deep."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Blend the nicks and record the result."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: I found small nicks on the fan blades. B: Give me the details. A: The nicks are one millimeter deep. B: Understood. Blend the nicks and record the result. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：我发现风扇叶片上有小缺口。\nB：说详细情况。\nA：缺口深 1 毫米。\nB：明白，打磨缺口，记录结果。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a crack in a stringer",
+     "small nicks on the fan blades",
+     "damage on the fan leading edge"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "replace the seal and do a pressurization test",
+     "blend the nicks and record the result",
+     "inspect the area and record the damage"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D080.mp3"
+ },
+ {
+  "id": 1081,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "发动机 · 风扇叶片",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The fan leading edge has a dent. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The dent is four millimeters wide."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the blade and check the balance."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The fan leading edge has a dent. What do you think? B: Check it again and tell me the value. A: The dent is four millimeters wide. B: Good. Replace the blade and check the balance. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：风扇前缘有一处凹坑。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：凹坑宽 4 毫米。\nB：好，更换叶片，检查平衡。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a loose fan blade",
+     "a crack at the radome",
+     "damage on the fan leading edge"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the straps and do a bonding test",
+     "do a leak check around the doors and the windows",
+     "replace the blade and check the balance"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D081.mp3"
+ },
+ {
+  "id": 1082,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "发动机 · 风扇叶片",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "One fan blade feels loose in the root."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "There is movement when the blade is moved by hand."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then remove the blade and inspect the root."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: One fan blade feels loose in the root. B: How bad is it? A: There is movement when the blade is moved by hand. B: OK. Then remove the blade and inspect the root. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：有一片风扇叶片在根部感觉松动。\nB：有多严重？\nA：用手晃动叶片时有间隙。\nB：好，那就拆下叶片，检查叶根。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a loose fan blade",
+     "a damaged door seal",
+     "a lightning strike"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "remove the blade and inspect the root",
+     "adjust the lock and test the door",
+     "inspect the radome and record the damage"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D082.mp3"
+ },
+ {
+  "id": 1083,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构 · 雷击检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: I found a lightning strike on the radome."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The entry point is a small hole."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Inspect the area and record the damage."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the SRM."
+   }
+  ],
+  "script": "A: I have to report this: I found a lightning strike on the radome. B: Give me the details. A: The entry point is a small hole. B: Understood. Inspect the area and record the damage. A: Should I write it in the log? B: Yes. And check the SRM.",
+  "zh": "A：我要报告一下：我发现雷达罩上有雷击点。\nB：说详细情况。\nA：入点是—个小孔。\nB：明白，检查周围区域，记录损伤。\nA：要写进记录本吗？\nB：要，再查一下 SRM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a pressurization leak",
+     "a lightning strike",
+     "damaged bonding straps"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "blend the nicks and record the result",
+     "inspect the area and record the damage",
+     "check the slat and the skin for cracks"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D083.mp3"
+ },
+ {
+  "id": 1084,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构 · 雷击检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The bonding straps near the strike are damaged. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "Two straps are burned."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the straps and do a bonding test."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the SRM."
+   }
+  ],
+  "script": "A: The bonding straps near the strike are damaged. What do you think? B: Check it again and tell me the value. A: Two straps are burned. B: Good. Replace the straps and do a bonding test. A: Do you want the reference? B: Yes. Use the SRM.",
+  "zh": "A：雷击点附近的搭接带损坏。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：两根搭接带烧蚀。\nB：好，更换搭接带，做搭接电阻测试。\nA：要查手册吗？\nB：要，用 SRM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a bird strike on the radome",
+     "a cargo door that does not lock",
+     "damaged bonding straps"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "clean the inlet and check the blades",
+     "replace the blade and check the balance",
+     "replace the straps and do a bonding test"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "SRM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D084.mp3"
+ },
+ {
+  "id": 1085,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构 · 鸟击检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I found a bird strike on the radome."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "There is a mark, and the paint is cracked."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then inspect the radome and record the damage."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the SRM."
+   }
+  ],
+  "script": "A: I found a bird strike on the radome. B: How bad is it? A: There is a mark, and the paint is cracked. B: OK. Then inspect the radome and record the damage. A: Which document do I use? B: Open the SRM.",
+  "zh": "A：我发现雷达罩上有鸟击痕迹。\nB：有多严重？\nA：有一处痕迹，漆层开裂。\nB：好，那就检查雷达罩，记录损伤。\nA：我用哪份手册？\nB：打开 SRM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a bird strike on the radome",
+     "small nicks on the fan blades",
+     "a bird strike on the leading edge"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "inspect the radome and record the damage",
+     "remove the blade and inspect the root",
+     "stop drilling the crack and report it to engineering"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D085.mp3"
+ },
+ {
+  "id": 1086,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构 · 鸟击检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The wing leading edge has a bird strike mark."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The mark is twenty centimeters wide."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the slat and the skin for cracks."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the SRM."
+   }
+  ],
+  "script": "A: I have to report this: The wing leading edge has a bird strike mark. B: Give me the details. A: The mark is twenty centimeters wide. B: Understood. Check the slat and the skin for cracks. A: Should I write it in the log? B: Yes. And check the SRM.",
+  "zh": "A：我要报告一下：机翼前缘有鸟击痕迹。\nB：说详细情况。\nA：痕迹宽 20 厘米。\nB：明白，检查缝翼和蒙皮是否有裂纹。\nA：要写进记录本吗？\nB：要，再查一下 SRM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "damage on the fan leading edge",
+     "a bird strike on the leading edge",
+     "a bird strike on the engine"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "inspect the area and record the damage",
+     "check the slat and the skin for cracks",
+     "open the structural repair manual and do a temporary repair"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D086.mp3"
+ },
+ {
+  "id": 1087,
+  "kind": "dialog",
+  "topic": "structure",
+  "scene": "结构 · 鸟击检查",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The engine inlet has bird remains. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The fan blades are dirty but not damaged."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Clean the inlet and check the blades."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The engine inlet has bird remains. What do you think? B: Check it again and tell me the value. A: The fan blades are dirty but not damaged. B: Good. Clean the inlet and check the blades. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：发动机进气道里有鸟类残留物。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：风扇叶片脏了，但没有损伤。\nB：好，清洁进气道，检查叶片。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a crack in the fuselage skin",
+     "a loose fan blade",
+     "a bird strike on the engine"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "record the finding and apply a protective patch",
+     "replace the straps and do a bonding test",
+     "clean the inlet and check the blades"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D087.mp3"
+ },
+ {
+  "id": 1088,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "起落架 · 减震支柱勤务",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The right main shock strut pressure is low."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The gauge shows eighty psi, and the limit is one hundred."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then service the strut with nitrogen."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The right main shock strut pressure is low. B: How bad is it? A: The gauge shows eighty psi, and the limit is one hundred. B: OK. Then service the strut with nitrogen. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：右主减震支柱压力低。\nB：有多严重？\nA：表压 80 psi，要求 100 psi。\nB：好，那就用氮气给支柱充气。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "low shock strut pressure",
+     "a loose cargo net",
+     "a cut on a tire"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "service the strut with nitrogen",
+     "remove the package and tell load control",
+     "replace the nose tire and do a pressure check"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D088.mp3"
+ },
+ {
+  "id": 1089,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "起落架 · 减震支柱勤务",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The shock strut leaks oil at the seal."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "There is oil on the chrome surface."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Replace the seal and service the strut."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The shock strut leaks oil at the seal. B: Give me the details. A: There is oil on the chrome surface. B: Understood. Replace the seal and service the strut. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：减震支柱封严处漏油。\nB：说详细情况。\nA：镀铬面上有油迹。\nB：明白，更换封严，给支柱勤务。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an overweight load",
+     "a leaking strut seal",
+     "a tire with low pressure"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "service the strut with nitrogen",
+     "replace the seal and service the strut",
+     "loosen the bolts and torque them again to the correct value"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D089.mp3"
+ },
+ {
+  "id": 1090,
+  "kind": "dialog",
+  "topic": "procedure",
+  "scene": "起落架 · 减震支柱勤务",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The nose strut is too stiff during the taxi test. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The strut does not move when the nose is pushed."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Check the oil level and the charge pressure."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The nose strut is too stiff during the taxi test. What do you think? B: Check it again and tell me the value. A: The strut does not move when the nose is pushed. B: Good. Check the oil level and the charge pressure. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：滑行测试时前起落架支柱太硬。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：压机头时支柱不动。\nB：好，检查油量和充气压力。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a flat spot on a tire",
+     "damaged dangerous goods",
+     "a strut that is too stiff"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "find the adapter and the correct wrench in the tool room",
+     "replace the seal and service the strut",
+     "check the oil level and the charge pressure"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D090.mp3"
+ },
+ {
+  "id": 1091,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "安全 · 顶升作业",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The jack is not under the correct point."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The manual gives a different jacking point."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then lower the aircraft and move the jack."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The jack is not under the correct point. B: How bad is it? A: The manual gives a different jacking point. B: OK. Then lower the aircraft and move the jack. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：千斤顶没有顶在规定的顶升点上。\nB：有多严重？\nA：手册规定的顶升点在别处。\nB：好，那就放下飞机，移动千斤顶。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a wrong jack point",
+     "the wrong deicing fluid",
+     "a wrong fuel type"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "lower the aircraft and move the jack",
+     "check the valve and the control circuit",
+     "adjust the jacks and check the level"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D091.mp3"
+ },
+ {
+  "id": 1092,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "安全 · 顶升作业",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The safety lock is not installed on the jack."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The aircraft is already lifted."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Install the safety lock before you work under the aircraft."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The safety lock is not installed on the jack. B: Give me the details. A: The aircraft is already lifted. B: Understood. Install the safety lock before you work under the aircraft. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：千斤顶上的保险锁没有装。\nB：说详细情况。\nA：飞机已经顶起来了。\nB：明白，钻到机腹工作前先装好保险锁。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "snow on the wing",
+     "a missing safety lock",
+     "a wrong jack point"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "connect the ground cable before you open the cap",
+     "install the safety lock before you work under the aircraft",
+     "check the loop connector and test again"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D092.mp3"
+ },
+ {
+  "id": 1093,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "安全 · 顶升作业",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "One jack carries more load than the others. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The gauge shows more than the limit."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Adjust the jacks and check the level."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: One jack carries more load than the others. What do you think? B: Check it again and tell me the value. A: The gauge shows more than the limit. B: Good. Adjust the jacks and check the level. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：一个千斤顶承受的载荷比其他大。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：表压超过限制值。\nB：好，调整千斤顶，检查水平。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a missing safety lock",
+     "an anti-ice valve fault",
+     "too much load on one jack"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the squib and repeat the test",
+     "add the missing fuel and record the quantity",
+     "adjust the jacks and check the level"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D093.mp3"
+ },
+ {
+  "id": 1094,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "驾驶舱 · 火警测试",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The engine fire loop test fails."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The test shows an open loop on the left side."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then check the loop connector and test again."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the FIM."
+   }
+  ],
+  "script": "A: The engine fire loop test fails. B: How bad is it? A: The test shows an open loop on the left side. B: OK. Then check the loop connector and test again. A: Which document do I use? B: Open the FIM.",
+  "zh": "A：发动机火警环路测试不通过。\nB：有多严重？\nA：测试显示左侧环路开路。\nB：好，那就检查环路插头，再测试。\nA：我用哪份手册？\nB：打开 FIM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a fire loop fault",
+     "a missing ground connection",
+     "too much load on one jack"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "check the loop connector and test again",
+     "stop the fueling and send the truck back",
+     "replace the slide and record the date"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "FIM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D094.mp3"
+ },
+ {
+  "id": 1095,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "驾驶舱 · 火警测试",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The fire extinguisher squib shows a fault."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The test light stays off."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Replace the squib and repeat the test."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The fire extinguisher squib shows a fault. B: Give me the details. A: The test light stays off. B: Understood. Replace the squib and repeat the test. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：灭火瓶引爆管显示故障。\nB：说详细情况。\nA：测试灯不亮。\nB：明白，更换引爆管，重做测试。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a wrong fuel quantity",
+     "a fire extinguisher fault",
+     "a fire loop fault"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "lower the aircraft and move the jack",
+     "replace the squib and repeat the test",
+     "install a new life vest and check the record"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "IPC",
+     "AMM",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D095.mp3"
+ },
+ {
+  "id": 1096,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "客舱 · 应急设备",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The escape slide is out of date. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The date on the pack is last month."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Replace the slide and record the date."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The escape slide is out of date. What do you think? B: Check it again and tell me the value. A: The date on the pack is last month. B: Good. Replace the slide and record the date. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：应急滑梯超过有效期。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：包装上的日期是上个月。\nB：好，更换滑梯，记录日期。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a fire extinguisher fault",
+     "a wrong fuel type",
+     "an expired escape slide"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "replace the battery and test the transmitter",
+     "install the safety lock before you work under the aircraft",
+     "replace the slide and record the date"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "FIM",
+     "MEL",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D096.mp3"
+ },
+ {
+  "id": 1097,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "客舱 · 应急设备",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "One life vest is missing in row twenty."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The seat pocket is empty."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then install a new life vest and check the record."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: One life vest is missing in row twenty. B: How bad is it? A: The seat pocket is empty. B: OK. Then install a new life vest and check the record. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：20 排少了一件救生衣。\nB：有多严重？\nA：座椅口袋是空的。\nB：好，那就补装救生衣，核对记录。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a missing life vest",
+     "a wrong jack point",
+     "an expired escape slide"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "install a new life vest and check the record",
+     "adjust the jacks and check the level",
+     "stop the towing and connect the tow bar again"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D097.mp3"
+ },
+ {
+  "id": 1098,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "客舱 · 应急设备",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The emergency locator transmitter does not pass the self test."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The test light does not flash."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Replace the battery and test the transmitter."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The emergency locator transmitter does not pass the self test. B: Give me the details. A: The test light does not flash. B: Understood. Replace the battery and test the transmitter. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：应急定位发射机自检不通过。\nB：说详细情况。\nA：测试灯不闪。\nB：明白，更换电池，测试发射机。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a missing safety lock",
+     "an ELT that does not test",
+     "a missing life vest"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "check the loop connector and test again",
+     "replace the battery and test the transmitter",
+     "stop the tow and wait for the wing walker"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "AMM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D098.mp3"
+ },
+ {
+  "id": 1099,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "交接班 · 工作状态",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "One work item is still open from the last shift. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The task card is not signed."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Finish the task and sign the card."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: One work item is still open from the last shift. What do you think? B: Check it again and tell me the value. A: The task card is not signed. B: Good. Finish the task and sign the card. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：上一班还有一个工作项目没完成。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：工卡还没有签字。\nB：好，完成工作并签署工卡。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a deferred defect",
+     "a wrong card revision",
+     "an open work item"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "find the tool and record it in the log",
+     "open the parts catalogue and find the number",
+     "finish the task and sign the card"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D099.mp3"
+ },
+ {
+  "id": 1100,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "交接班 · 工作状态",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "One tool is missing from the tool box."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The tool is a torque wrench."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then find the tool and record it in the log."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: One tool is missing from the tool box. B: How bad is it? A: The tool is a torque wrench. B: OK. Then find the tool and record it in the log. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：工具箱里少了一件工具。\nB：有多严重？\nA：少的是一把力矩扳手。\nB：好，那就找回工具，登记在工具记录本上。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a tool not returned",
+     "the AMM chapter",
+     "a changed work card revision"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "find the tool and record it in the log",
+     "open the structural repair manual and find the repair",
+     "sign the step and return the card"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "MEL",
+     "FIM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D100.mp3"
+ },
+ {
+  "id": 1101,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "记录 · 工卡签署",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The last step of the task card is not signed."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The work is complete, but the box is empty."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Sign the step and return the card."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: The last step of the task card is not signed. B: Give me the details. A: The work is complete, but the box is empty. B: Understood. Sign the step and return the card. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：工卡最后一步没有签。\nB：说详细情况。\nA：工作做完了，签字栏是空的。\nB：明白，签字后把工卡交回。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "the part number of a seal",
+     "an unsigned step",
+     "an open work item"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "sign the step and close the task card",
+     "sign the step and return the card",
+     "get the new card and repeat the steps"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "FIM",
+     "AMM",
+     "SRM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D101.mp3"
+ },
+ {
+  "id": 1102,
+  "kind": "dialog",
+  "topic": "document",
+  "scene": "记录 · 工卡签署",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The task card has an old revision number. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "Planning has a new revision."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Get the new card and repeat the steps."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The task card has an old revision number. What do you think? B: Check it again and tell me the value. A: Planning has a new revision. B: Good. Get the new card and repeat the steps. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：工卡版本号是旧的。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：计划部门有新版本。\nB：好，领取新工卡，重新做这些步骤。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a tool not returned",
+     "the repair method for a crack",
+     "a wrong card revision"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "open chapter twenty nine and find the task",
+     "record the deferral and get the release signature",
+     "get the new card and repeat the steps"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "IPC",
+     "SRM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D102.mp3"
+ },
+ {
+  "id": 1103,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "地面 · 牵引作业",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The tow bar is not locked on the nose gear."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The lock pin does not go in."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then stop the towing and connect the tow bar again."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The tow bar is not locked on the nose gear. B: How bad is it? A: The lock pin does not go in. B: OK. Then stop the towing and connect the tow bar again. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：拖车杆没有锁在前起落架上。\nB：有多严重？\nA：锁定销插不进去。\nB：好，那就停止牵引，重新连接拖车杆。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a tow bar that is not connected",
+     "a missing life vest",
+     "a leak in the wing tank"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "stop the towing and connect the tow bar again",
+     "stop the tow and wait for the wing walker",
+     "close the valve and replace the regulator"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "IPC",
+     "MEL"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D103.mp3"
+ },
+ {
+  "id": 1104,
+  "kind": "dialog",
+  "topic": "safety",
+  "scene": "地面 · 牵引作业",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: There is no wing walker during the tow."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The wing tip is close to the hangar door."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Stop the tow and wait for the wing walker."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the AMM."
+   }
+  ],
+  "script": "A: I have to report this: There is no wing walker during the tow. B: Give me the details. A: The wing tip is close to the hangar door. B: Understood. Stop the tow and wait for the wing walker. A: Should I write it in the log? B: Yes. And check the AMM.",
+  "zh": "A：我要报告一下：牵引时没有翼尖监护员。\nB：说详细情况。\nA：翼尖离机库门很近。\nB：明白，停止牵引，等监护员到位。\nA：要写进记录本吗？\nB：要，再查一下 AMM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "an ELT that does not test",
+     "no wing walker",
+     "low oxygen pressure"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "defuel the tank and replace the drain valve",
+     "stop the tow and wait for the wing walker",
+     "replace the mask hose and test the flow"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "MEL",
+     "AMM",
+     "FIM"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D104.mp3"
+ },
+ {
+  "id": 1105,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "地面 · 外部电源",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The ground power voltage is one hundred and ten volts. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The aircraft needs one hundred and fifteen volts."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Check the cable and the ground power unit."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The ground power voltage is one hundred and ten volts. What do you think? B: Check it again and tell me the value. A: The aircraft needs one hundred and fifteen volts. B: Good. Check the cable and the ground power unit. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：地面电源电压只有 110 伏。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：飞机需要 115 伏。\nB：好，检查电缆和地面电源车。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "an anti-ice valve fault",
+     "an oil leak at the drain",
+     "a low ground power voltage"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "open the crossfeed valve and do the test again",
+     "check the pack valve and the sensor",
+     "check the cable and the ground power unit"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D105.mp3"
+ },
+ {
+  "id": 1106,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "地面 · 外部电源",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The ground power cable has damaged insulation."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "The copper is visible near the plug."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then replace the cable before you connect it."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The ground power cable has damaged insulation. B: How bad is it? A: The copper is visible near the plug. B: OK. Then replace the cable before you connect it. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：地面电源电缆绝缘层破损。\nB：有多严重？\nA：插头附近能看到铜丝。\nB：好，那就连接之前先换电缆。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a damaged power cable",
+     "a low ground power voltage",
+     "a cowl anti-ice leak"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "replace the cable before you connect it",
+     "check the pack controller and the trim valve",
+     "replace the boost pump and do an operational test"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "SRM",
+     "IPC"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D106.mp3"
+ },
+ {
+  "id": 1107,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "空调 · 组件故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The air conditioning pack shows a fault."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The pack outlet temperature is high."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the pack valve and the sensor."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the FIM."
+   }
+  ],
+  "script": "A: I have to report this: The air conditioning pack shows a fault. B: Give me the details. A: The pack outlet temperature is high. B: Understood. Check the pack valve and the sensor. A: Should I write it in the log? B: Yes. And check the FIM.",
+  "zh": "A：我要报告一下：空调组件显示故障。\nB：说详细情况。\nA：组件出口温度过高。\nB：明白，检查组件活门和传感器。\nA：要写进记录本吗？\nB：要，再查一下 FIM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a damaged power cable",
+     "a pack fault",
+     "low hydraulic pressure"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "replace the valve and test the pack",
+     "check the pack valve and the sensor",
+     "check the manifold and the check valve for leaks"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "IPC",
+     "FIM",
+     "MEL"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D107.mp3"
+ },
+ {
+  "id": 1108,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "空调 · 组件故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The cabin temperature is thirty degrees. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "The selected temperature is twenty two."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Check the pack controller and the trim valve."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The cabin temperature is thirty degrees. What do you think? B: Check it again and tell me the value. A: The selected temperature is twenty two. B: Good. Check the pack controller and the trim valve. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：客舱温度 30 度。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：设定温度是 22 度。\nB：好，检查组件控制器和配平活门。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a fuel boost pump that does not run",
+     "a pack fault",
+     "a cabin temperature that is too high"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "read the fault history and replace the line replaceable unit",
+     "check the valve connector and test again",
+     "check the pack controller and the trim valve"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "FIM",
+     "MEL",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D108.mp3"
+ },
+ {
+  "id": 1109,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "空调 · 组件故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The pack valve does not open after the switch is on."
+   },
+   {
+    "sp": "B",
+    "t": "How bad is it?"
+   },
+   {
+    "sp": "A",
+    "t": "There is no airflow from the pack."
+   },
+   {
+    "sp": "B",
+    "t": "OK. Then replace the valve and test the pack."
+   },
+   {
+    "sp": "A",
+    "t": "Which document do I use?"
+   },
+   {
+    "sp": "B",
+    "t": "Open the AMM."
+   }
+  ],
+  "script": "A: The pack valve does not open after the switch is on. B: How bad is it? A: There is no airflow from the pack. B: OK. Then replace the valve and test the pack. A: Which document do I use? B: Open the AMM.",
+  "zh": "A：开关打开后组件活门不开。\nB：有多严重？\nA：组件没有气流出来。\nB：好，那就更换活门，测试组件。\nA：我用哪份手册？\nB：打开 AMM。",
+  "qs": [
+   {
+    "q": "What is the problem?",
+    "opts": [
+     "a pack valve that does not open",
+     "a cabin temperature that is too high",
+     "low pneumatic pressure"
+    ],
+    "ans": 0,
+    "zhq": "问题是什么？"
+   },
+   {
+    "q": "What will the mechanic do?",
+    "opts": [
+     "replace the valve and test the pack",
+     "tighten the clamp and test the system",
+     "check the antenna connector and run the test again"
+    ],
+    "ans": 0,
+    "zhq": "机务接下来做什么？"
+   },
+   {
+    "q": "Which document is used?",
+    "opts": [
+     "AMM",
+     "FIM",
+     "SRM"
+    ],
+    "ans": 0,
+    "zhq": "用哪份手册？"
+   }
+  ],
+  "audio": "audio/D109.mp3"
+ },
+ {
+  "id": 1110,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "防冰 · 活门故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "I have to report this: The wing anti-ice valve does not open."
+   },
+   {
+    "sp": "B",
+    "t": "Give me the details."
+   },
+   {
+    "sp": "A",
+    "t": "The valve light stays amber."
+   },
+   {
+    "sp": "B",
+    "t": "Understood. Check the valve connector and test again."
+   },
+   {
+    "sp": "A",
+    "t": "Should I write it in the log?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. And check the FIM."
+   }
+  ],
+  "script": "A: I have to report this: The wing anti-ice valve does not open. B: Give me the details. A: The valve light stays amber. B: Understood. Check the valve connector and test again. A: Should I write it in the log? B: Yes. And check the FIM.",
+  "zh": "A：我要报告一下：机翼防冰活门打不开。\nB：说详细情况。\nA：活门指示灯一直橙色。\nB：明白，检查活门插头，再测试。\nA：要写进记录本吗？\nB：要，再查一下 FIM。",
+  "qs": [
+   {
+    "q": "What did the mechanic find?",
+    "opts": [
+     "a pack valve that does not open",
+     "an anti-ice valve fault",
+     "an FMC fault code"
+    ],
+    "ans": 1,
+    "zhq": "机务发现了什么？"
+   },
+   {
+    "q": "What is the next action?",
+    "opts": [
+     "open the crossfeed valve and do the test again",
+     "check the valve connector and test again",
+     "open the fault isolation manual and record the results"
+    ],
+    "ans": 1,
+    "zhq": "下一步做什么？"
+   },
+   {
+    "q": "Which document is mentioned?",
+    "opts": [
+     "SRM",
+     "FIM",
+     "IPC"
+    ],
+    "ans": 1,
+    "zhq": "提到哪份手册？"
+   }
+  ],
+  "audio": "audio/D110.mp3"
+ },
+ {
+  "id": 1111,
+  "kind": "dialog",
+  "topic": "system",
+  "scene": "防冰 · 活门故障",
+  "lines": [
+   {
+    "sp": "A",
+    "t": "The engine cowl anti-ice duct leaks. What do you think?"
+   },
+   {
+    "sp": "B",
+    "t": "Check it again and tell me the value."
+   },
+   {
+    "sp": "A",
+    "t": "Hot air comes out near the clamp."
+   },
+   {
+    "sp": "B",
+    "t": "Good. Tighten the clamp and test the system."
+   },
+   {
+    "sp": "A",
+    "t": "Do you want the reference?"
+   },
+   {
+    "sp": "B",
+    "t": "Yes. Use the AMM."
+   }
+  ],
+  "script": "A: The engine cowl anti-ice duct leaks. What do you think? B: Check it again and tell me the value. A: Hot air comes out near the clamp. B: Good. Tighten the clamp and test the system. A: Do you want the reference? B: Yes. Use the AMM.",
+  "zh": "A：发动机整流罩防冰管路漏气。你觉得呢？\nB：再确认一下，把数值告诉我。\nA：卡箍附近漏热空气。\nB：好，拧紧卡箍，测试系统。\nA：要查手册吗？\nB：要，用 AMM。",
+  "qs": [
+   {
+    "q": "What is reported?",
+    "opts": [
+     "a TCAS test failure",
+     "an anti-ice valve fault",
+     "a cowl anti-ice leak"
+    ],
+    "ans": 2,
+    "zhq": "报告的是什么问题？"
+   },
+   {
+    "q": "What does the supervisor ask the mechanic to do?",
+    "opts": [
+     "open the checklist and do the non-normal procedure",
+     "replace the boost pump and do an operational test",
+     "tighten the clamp and test the system"
+    ],
+    "ans": 2,
+    "zhq": "主管让机务做什么？"
+   },
+   {
+    "q": "Where is the reference?",
+    "opts": [
+     "MEL",
+     "IPC",
+     "AMM"
+    ],
+    "ans": 2,
+    "zhq": "参考资料在哪份手册？"
+   }
+  ],
+  "audio": "audio/D111.mp3"
+ }
+]

@@ -1,0 +1,6167 @@
+[
+ {
+  "topic": "system",
+  "script": "The crew found that the static inverter overheats. The crew wrote it up on arrival. Isolate the circuit and check the cooling air. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Loose mountings",
+   "Overheating",
+   "A blockage"
+  ],
+  "zh": "机组发现静变流机过热。机组落地后填写了报告。隔离该电路并检查冷却空气，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 1,
+  "audio": "audio/L001.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump has low pressure. The crew reported it after the last flight. Service the system and do a pressure check.",
+  "q": "What is the problem?",
+  "opts": [
+   "Low pressure",
+   "A crack",
+   "An open circuit"
+  ],
+  "zh": "液压泵压力低。机组在上一班后报告。补加并做压力检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 2,
+  "audio": "audio/L002.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The windshield wiper is worn beyond limits, and the crew found it late. It happened during the pressurization test. Replace the worn part and record the part number. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the worn part and record the part number.",
+   "Reconnect it and do a security check.",
+   "Let it cool down and check the cooling path."
+  ],
+  "zh": "风挡雨刷磨损超限，机组发现得较晚。增压测试时发生。更换磨损件并记录件号，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 3,
+  "audio": "audio/L003.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The battery shows corrosion, and the crew found it late. The item was rejected in the workshop. Clean the area and do a corrosion inspection. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Loosen the mountings and align it again.",
+   "Find the source of the noise before the next flight.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "电瓶有腐蚀，机组发现得较晚。该件在车间被拒收。清洁该区域并做腐蚀检查，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 4,
+  "audio": "audio/L004.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel boost pump has no output, and the crew found it late. It was found after the replacement of the unit. Check the power supply and the connector pins.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the leak and repair the connection.",
+   "Service the system and do a pressure check.",
+   "Check the power supply and the connector pins."
+  ],
+  "zh": "燃油增压泵无输出，机组发现得较晚。更换该部件后被发现。检查供电与插头插钉。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 5,
+  "audio": "audio/L005.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The avionics fan is worn beyond limits, and the crew found it late. The crew wrote it up on arrival. Replace the worn part and record the part number. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Do a wiggle test on the harness and the connector.",
+   "Replace it and do a dimensional check.",
+   "Replace the worn part and record the part number."
+  ],
+  "zh": "电子设备风扇磨损超限，机组发现得较晚。机组落地后填写了报告。更换磨损件并记录件号，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 6,
+  "audio": "audio/L006.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The battery operates intermittently. The fault was found during the A check. Do a wiggle test on the harness and the connector. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "Intermittent operation",
+   "High temperature",
+   "A short circuit"
+  ],
+  "zh": "电瓶工作时断时续。A 检时发现。对线束与插头做摆动测试，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 7,
+  "audio": "audio/L007.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The outflow valve binds during travel, and the crew found it late. It was found during the overnight check. Lubricate the linkage and check the travel.",
+  "q": "What is the problem?",
+  "opts": [
+   "Low fluid level",
+   "An open circuit",
+   "Binding"
+  ],
+  "zh": "外流活门运动卡滞，机组发现得较晚。过夜检查时发现。润滑连杆并检查行程。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 8,
+  "audio": "audio/L008.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump is seized. The system failed the operational check. Remove it and replace it with a serviceable unit. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the balance and the attachment bolts.",
+   "Remove it and replace it with a serviceable unit.",
+   "Clean it and replace the filter."
+  ],
+  "zh": "发动机驱动泵卡死。系统未通过操作检查。拆下并换上可用件，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 9,
+  "audio": "audio/L009.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil pressure sensor is out of calibration, and the crew found it late. It happened during the pressurization test. Remove it and send it to the shop for calibration. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "An abnormal noise",
+   "A calibration error",
+   "Damaged insulation"
+  ],
+  "zh": "滑油压力传感器校准失效，机组发现得较晚。增压测试时发生。拆下送车间校准，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 10,
+  "audio": "audio/L010.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the thrust reverser responds too slowly. The mechanic found it during the walk-around. Check the actuator and the control valve.",
+  "q": "What is the problem?",
+  "opts": [
+   "A slow response",
+   "Misalignment",
+   "Worn parts"
+  ],
+  "zh": "机组发现反推装置响应过慢。机务绕机检查时发现。检查作动筒与控制活门。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 11,
+  "audio": "audio/L011.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The accessory gearbox is worn beyond limits, and the crew found it late. The reading was outside the limit in the test. Replace the worn part and record the part number. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the worn part and record the part number.",
+   "Replace it and do a dimensional check.",
+   "Check the sensor wiring and do a calibration test."
+  ],
+  "zh": "附件齿轮箱磨损超限，机组发现得较晚。测试中读数超出限制。更换磨损件并记录件号，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 12,
+  "audio": "audio/L012.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the bus bar overheats. The defect was recorded in the technical log. Isolate the circuit and check the cooling air.",
+  "q": "What is the problem?",
+  "opts": [
+   "A calibration error",
+   "An internal leak",
+   "Overheating"
+  ],
+  "zh": "机组发现汇流条过热。缺陷记录在技术记录本上。隔离该电路并检查冷却空气。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 13,
+  "audio": "audio/L013.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump on the right side overheats. The reading was outside the limit in the test. Isolate the circuit and check the cooling air. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An external leak",
+   "Low fluid level",
+   "Overheating"
+  ],
+  "zh": "右侧液压泵过热。测试中读数超出限制。隔离该电路并检查冷却空气，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 14,
+  "audio": "audio/L014.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the anti-ice valve responds too slowly. The crew reported it after the last flight. Check the actuator and the control valve. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Dirt",
+   "A slow response",
+   "High pressure"
+  ],
+  "zh": "机组发现防冰活门响应过慢。机组在上一班后报告。检查作动筒与控制活门，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 15,
+  "audio": "audio/L015.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The transformer rectifier has a short circuit. It happened during the pressurization test. Isolate the circuit and test the insulation. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "Corrosion",
+   "A seized part",
+   "A short circuit"
+  ],
+  "zh": "变压整流器短路。增压测试时发生。隔离电路并测试绝缘，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 16,
+  "audio": "audio/L016.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The air conditioning pack makes an abnormal noise. The fault was found during the transit check. Find the source of the noise before the next flight.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the source of the noise before the next flight.",
+   "Isolate the circuit and test the insulation.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "空调组件有异常噪音。过站检查时发现。下次飞行前找出噪音源。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 17,
+  "audio": "audio/L017.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The static inverter has no output, and the crew found it late. It was found after the replacement of the unit. Check the power supply and the connector pins. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the power supply and the connector pins.",
+   "Let it cool down and check the cooling path.",
+   "Check the balance and the attachment bolts."
+  ],
+  "zh": "静变流机无输出，机组发现得较晚。更换该部件后被发现。检查供电与插头插钉，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 18,
+  "audio": "audio/L018.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine fan blade makes an abnormal noise. It was found after the replacement of the unit. Find the source of the noise before the next flight. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Lubricate the linkage and check the travel.",
+   "Find the leak and repair the connection.",
+   "Find the source of the noise before the next flight."
+  ],
+  "zh": "发动机风扇叶片有异常噪音。更换该部件后被发现。下次飞行前找出噪音源，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 19,
+  "audio": "audio/L019.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The transponder is out of calibration, and the crew found it late. The system failed the operational check. Remove it and send it to the shop for calibration.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the damaged wire and do an insulation test.",
+   "Remove it and send it to the shop for calibration.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "应答机校准失效，机组发现得较晚。系统未通过操作检查。拆下送车间校准。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 20,
+  "audio": "audio/L020.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine oil pump is seized. The reading was outside the limit in the test. Remove it and replace it with a serviceable unit. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A seized part",
+   "A slow response",
+   "An internal leak"
+  ],
+  "zh": "发动机滑油泵卡死。测试中读数超出限制。拆下并换上可用件，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 21,
+  "audio": "audio/L021.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the air conditioning pack has an external leak. The item was rejected in the workshop. Find the leak and repair the connection. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An external leak",
+   "A blockage",
+   "Excessive vibration"
+  ],
+  "zh": "机组发现空调组件外部渗漏。该件在车间被拒收。找到渗漏并修理接头，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 22,
+  "audio": "audio/L022.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel quantity indicator shows a wrong level indication, and the crew found it late. It was found during the daily inspection. Check the sensor wiring and do a calibration test. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A wrong indication",
+   "Corrosion",
+   "Intermittent operation"
+  ],
+  "zh": "燃油量指示器液位指示错误，机组发现得较晚。每日检查时发现。检查传感器线路并做校准测试，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 23,
+  "audio": "audio/L023.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The compressor blade shows corrosion, and the crew found it late. The problem appeared during the engine run. Clean the area and do a corrosion inspection. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Take a fluid sample and send it to the laboratory.",
+   "Remove it and send it to the shop for calibration.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "压气机叶片有腐蚀，机组发现得较晚。试车时出现问题。清洁该区域并做腐蚀检查，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 24,
+  "audio": "audio/L024.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine fan blade is worn beyond limits, and the crew found it late. The crew reported it after the last flight. Replace the worn part and record the part number.",
+  "q": "What is the problem?",
+  "opts": [
+   "Worn parts",
+   "High pressure",
+   "Binding"
+  ],
+  "zh": "发动机风扇叶片磨损超限，机组发现得较晚。机组在上一班后报告。更换磨损件并记录件号。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 25,
+  "audio": "audio/L025.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The air conditioning pack is too hot. It was found after the replacement of the unit. Let it cool down and check the cooling path.",
+  "q": "What is the problem?",
+  "opts": [
+   "High temperature",
+   "High pressure",
+   "Excessive vibration"
+  ],
+  "zh": "空调组件温度过高。更换该部件后被发现。冷却后检查散热路径。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 26,
+  "audio": "audio/L026.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The cabin pressure controller shows a wrong level indication, and the crew found it late. It was found during the daily inspection. Check the sensor wiring and do a calibration test. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A wrong indication",
+   "Loose mountings",
+   "An open circuit"
+  ],
+  "zh": "座舱压力控制器液位指示错误，机组发现得较晚。每日检查时发现。检查传感器线路并做校准测试，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 27,
+  "audio": "audio/L027.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The outflow valve has no output, and the crew found it late. The crew wrote it up on arrival. Check the power supply and the connector pins. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the sensor wiring and do a calibration test.",
+   "Remove it and replace it with a serviceable unit.",
+   "Check the power supply and the connector pins."
+  ],
+  "zh": "外流活门无输出，机组发现得较晚。机组落地后填写了报告。检查供电与插头插钉，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 28,
+  "audio": "audio/L028.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine fan blade has a crack. The defect was recorded in the technical log. Stop the aircraft and replace the damaged part. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Stop the aircraft and replace the damaged part.",
+   "Clean it and replace the filter.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "发动机风扇叶片有裂纹。缺陷记录在技术记录本上。停场并更换损伤件，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 29,
+  "audio": "audio/L029.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the refuel valve has an external leak. The reading was outside the limit in the test. Find the leak and repair the connection. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Take a fluid sample and send it to the laboratory.",
+   "Check continuity across the connector.",
+   "Find the leak and repair the connection."
+  ],
+  "zh": "机组发现加油活门外部渗漏。测试中读数超出限制。找到渗漏并修理接头，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 30,
+  "audio": "audio/L030.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The battery has low pressure. The fault was found during the transit check. Service the system and do a pressure check. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and check the cooling air.",
+   "Service the system and do a pressure check.",
+   "Open the bypass valve and check the relief valve."
+  ],
+  "zh": "电瓶压力低。过站检查时发现。补加并做压力检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 31,
+  "audio": "audio/L031.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The circuit breaker has a short circuit. The fault was found during the A check. Isolate the circuit and test the insulation. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A short circuit",
+   "Excessive vibration",
+   "An external leak"
+  ],
+  "zh": "断路器短路。A 检时发现。隔离电路并测试绝缘，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 32,
+  "audio": "audio/L032.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the bus bar has a loose connector. The mechanic found it during the walk-around. Reconnect it and do a security check. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Reconnect it and do a security check.",
+   "Clean the area and do a corrosion inspection.",
+   "Torque the mountings to the manual value."
+  ],
+  "zh": "机组发现汇流条插头松动。机务绕机检查时发现。重新插好并做牢固检查，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 33,
+  "audio": "audio/L033.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the turbine blade overheats. The reading was outside the limit in the test. Isolate the circuit and check the cooling air.",
+  "q": "What is the problem?",
+  "opts": [
+   "Overheating",
+   "Contamination",
+   "Dirt"
+  ],
+  "zh": "机组发现涡轮叶片过热。测试中读数超出限制。隔离该电路并检查冷却空气。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 34,
+  "audio": "audio/L034.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The refuel valve is stuck open, and the crew found it late. It was found during the daily inspection. Close it manually and replace the unit. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "Loose mountings",
+   "A valve stuck open",
+   "An abnormal noise"
+  ],
+  "zh": "加油活门卡在开位，机组发现得较晚。每日检查时发现。手动关断并更换该件，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 35,
+  "audio": "audio/L035.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump is seized. It was found after the replacement of the unit. Remove it and replace it with a serviceable unit. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "A seized part",
+   "Overheating"
+  ],
+  "zh": "液压泵卡死。更换该部件后被发现。拆下并换上可用件，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 36,
+  "audio": "audio/L036.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The electric hydraulic pump has no output, and the crew found it late. The reading was outside the limit in the test. Check the power supply and the connector pins. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the power supply and the connector pins.",
+   "Find the leak and repair the connection.",
+   "Do a wiggle test on the harness and the connector."
+  ],
+  "zh": "电动液压泵无输出，机组发现得较晚。测试中读数超出限制。检查供电与插头插钉，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 37,
+  "audio": "audio/L037.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic filter is blocked. The crew reported it after the last flight. Replace the filter element and do a flow check. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Do a wiggle test on the harness and the connector.",
+   "Replace the filter element and do a flow check.",
+   "Check continuity across the connector."
+  ],
+  "zh": "液压滤堵塞。机组在上一班后报告。更换滤芯并做流量检查，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 38,
+  "audio": "audio/L038.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the hydraulic reservoir has an external leak. The defect was recorded in the technical log. Find the leak and repair the connection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Torque the mountings to the manual value.",
+   "Remove it and send it to the shop for calibration.",
+   "Find the leak and repair the connection."
+  ],
+  "zh": "机组发现液压油箱外部渗漏。缺陷记录在技术记录本上。找到渗漏并修理接头，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 39,
+  "audio": "audio/L039.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump on the No. 2 side is contaminated. It was found after the replacement of the unit. Take a fluid sample and send it to the laboratory. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A seized part",
+   "Contamination",
+   "Corrosion"
+  ],
+  "zh": "2 号侧液压泵污染。更换该部件后被发现。取流体样本送实验室，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 40,
+  "audio": "audio/L040.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump on the left side overheats. It was found during the overnight check. Isolate the circuit and check the cooling air. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and test the insulation.",
+   "Clean the area and do a corrosion inspection.",
+   "Isolate the circuit and check the cooling air."
+  ],
+  "zh": "左侧发动机驱动泵过热。过夜检查时发现。隔离该电路并检查冷却空气，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 41,
+  "audio": "audio/L041.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The anti-ice valve is stuck open, and the crew found it late. It was found after the replacement of the unit. Close it manually and replace the unit.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Reconnect it and do a security check.",
+   "Find the source of the noise before the next flight.",
+   "Close it manually and replace the unit."
+  ],
+  "zh": "防冰活门卡在开位，机组发现得较晚。更换该部件后被发现。手动关断并更换该件。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 42,
+  "audio": "audio/L042.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel nozzle is blocked. It was found during the daily inspection. Replace the filter element and do a flow check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Close it manually and replace the unit.",
+   "Find the leak and repair the connection.",
+   "Replace the filter element and do a flow check."
+  ],
+  "zh": "燃油喷嘴堵塞。每日检查时发现。更换滤芯并做流量检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 43,
+  "audio": "audio/L043.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil pressure sensor has no output, and the crew found it late. The item was rejected in the workshop. Check the power supply and the connector pins. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A slow response",
+   "No output",
+   "Worn parts"
+  ],
+  "zh": "滑油压力传感器无输出，机组发现得较晚。该件在车间被拒收。检查供电与插头插钉，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 44,
+  "audio": "audio/L044.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The electric hydraulic pump has a short circuit. The problem appeared during the engine run. Isolate the circuit and test the insulation.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the power supply and the connector pins.",
+   "Isolate the circuit and test the insulation.",
+   "Fill the reservoir to the correct level and check for leaks."
+  ],
+  "zh": "电动液压泵短路。试车时出现问题。隔离电路并测试绝缘。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 45,
+  "audio": "audio/L045.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel boost pump has low pressure. It was found during the daily inspection. Service the system and do a pressure check. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Corrosion",
+   "Low pressure",
+   "Damaged insulation"
+  ],
+  "zh": "燃油增压泵压力低。每日检查时发现。补加并做压力检查，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 46,
+  "audio": "audio/L046.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil pressure sensor shows a wrong level indication, and the crew found it late. The problem appeared during the engine run. Check the sensor wiring and do a calibration test. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "An internal leak",
+   "Low fluid level",
+   "A wrong indication"
+  ],
+  "zh": "滑油压力传感器液位指示错误，机组发现得较晚。试车时出现问题。检查传感器线路并做校准测试，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 47,
+  "audio": "audio/L047.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The transponder has a short circuit. The mechanic found it during the walk-around. Isolate the circuit and test the insulation.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Open the bypass valve and check the relief valve.",
+   "Check continuity across the connector.",
+   "Isolate the circuit and test the insulation."
+  ],
+  "zh": "应答机短路。机务绕机检查时发现。隔离电路并测试绝缘。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 48,
+  "audio": "audio/L048.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the transponder has an open circuit. The fault was found during the A check. Check continuity across the connector. Refer to the WDM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A loose connector",
+   "An open circuit",
+   "A crack"
+  ],
+  "zh": "机组发现应答机断路。A 检时发现。检查插头两端导通性，程序见 WDM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 49,
+  "audio": "audio/L049.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump makes an abnormal noise. The problem appeared during the engine run. Find the source of the noise before the next flight. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A blockage",
+   "An abnormal noise",
+   "High temperature"
+  ],
+  "zh": "发动机驱动泵有异常噪音。试车时出现问题。下次飞行前找出噪音源，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 50,
+  "audio": "audio/L050.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The thrust reverser binds during travel, and the crew found it late. The crew reported it after the last flight. Lubricate the linkage and check the travel.",
+  "q": "What is the problem?",
+  "opts": [
+   "A slow response",
+   "A loose connector",
+   "Binding"
+  ],
+  "zh": "反推装置运动卡滞，机组发现得较晚。机组在上一班后报告。润滑连杆并检查行程。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 51,
+  "audio": "audio/L051.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The bus bar shows corrosion, and the crew found it late. The fault was found during the transit check. Clean the area and do a corrosion inspection.",
+  "q": "What is the problem?",
+  "opts": [
+   "High pressure",
+   "Corrosion",
+   "An abnormal noise"
+  ],
+  "zh": "汇流条有腐蚀，机组发现得较晚。过站检查时发现。清洁该区域并做腐蚀检查。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 52,
+  "audio": "audio/L052.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil filter is very dirty. The reading was outside the limit in the test. Clean it and replace the filter. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Fill the reservoir to the correct level and check for leaks.",
+   "Lubricate the linkage and check the travel.",
+   "Clean it and replace the filter."
+  ],
+  "zh": "滑油滤很脏。测试中读数超出限制。清洁并更换滤芯，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 53,
+  "audio": "audio/L053.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump makes an abnormal noise. The defect was recorded in the technical log. Find the source of the noise before the next flight. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the power supply and the connector pins.",
+   "Check the sensor wiring and do a calibration test.",
+   "Find the source of the noise before the next flight."
+  ],
+  "zh": "液压泵有异常噪音。缺陷记录在技术记录本上。下次飞行前找出噪音源，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 54,
+  "audio": "audio/L054.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine mount has a crack. The problem appeared during the engine run. Stop the aircraft and replace the damaged part. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "An internal leak",
+   "A seized part"
+  ],
+  "zh": "发动机安装座有裂纹。试车时出现问题。停场并更换损伤件，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 55,
+  "audio": "audio/L055.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump on the No. 2 side has an external leak. The crew wrote it up on arrival. Find the leak and repair the connection. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the filter element and do a flow check.",
+   "Fill the reservoir to the correct level and check for leaks.",
+   "Find the leak and repair the connection."
+  ],
+  "zh": "2 号侧发动机驱动泵外部渗漏。机组落地后填写了报告。找到渗漏并修理接头，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 56,
+  "audio": "audio/L056.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the engine mount has loose mountings. It was found after the replacement of the unit. Torque the mountings to the manual value. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Loose mountings",
+   "High pressure",
+   "A slow response"
+  ],
+  "zh": "机组发现发动机安装座固定松动。更换该部件后被发现。按手册力矩值重新拧紧，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 57,
+  "audio": "audio/L057.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The avionics fan makes an abnormal noise. The mechanic found it during the walk-around. Find the source of the noise before the next flight. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "An open circuit",
+   "An abnormal noise"
+  ],
+  "zh": "电子设备风扇有异常噪音。机务绕机检查时发现。下次飞行前找出噪音源，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 58,
+  "audio": "audio/L058.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the anti-ice valve has an external leak. It was found during the daily inspection. Find the leak and repair the connection. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A blockage",
+   "Overheating",
+   "An external leak"
+  ],
+  "zh": "机组发现防冰活门外部渗漏。每日检查时发现。找到渗漏并修理接头，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 59,
+  "audio": "audio/L059.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The transformer rectifier has no output, and the crew found it late. It was found during the overnight check. Check the power supply and the connector pins. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Loose mountings",
+   "No output",
+   "A slow response"
+  ],
+  "zh": "变压整流器无输出，机组发现得较晚。过夜检查时发现。检查供电与插头插钉，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 60,
+  "audio": "audio/L060.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel boost pump is blocked. The mechanic found it during the walk-around. Replace the filter element and do a flow check. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the filter element and do a flow check.",
+   "Service the system and do a pressure check.",
+   "Check the power supply and the connector pins."
+  ],
+  "zh": "燃油增压泵堵塞。机务绕机检查时发现。更换滤芯并做流量检查，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 61,
+  "audio": "audio/L061.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The anti-ice valve has no output, and the crew found it late. The fault was found during the A check. Check the power supply and the connector pins.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the power supply and the connector pins.",
+   "Reconnect it and do a security check.",
+   "Stop the aircraft and replace the damaged part."
+  ],
+  "zh": "防冰活门无输出，机组发现得较晚。A 检时发现。检查供电与插头插钉。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 62,
+  "audio": "audio/L062.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the accessory gearbox overheats. It was found during the overnight check. Isolate the circuit and check the cooling air. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and check the cooling air.",
+   "Remove it and replace it with a serviceable unit.",
+   "Loosen the mountings and align it again."
+  ],
+  "zh": "机组发现附件齿轮箱过热。过夜检查时发现。隔离该电路并检查冷却空气，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 63,
+  "audio": "audio/L063.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil filter is blocked. The crew wrote it up on arrival. Replace the filter element and do a flow check. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "Damaged insulation",
+   "A blockage"
+  ],
+  "zh": "滑油滤堵塞。机组落地后填写了报告。更换滤芯并做流量检查，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 64,
+  "audio": "audio/L064.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the accessory gearbox has an external leak. The crew wrote it up on arrival. Find the leak and repair the connection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the leak and repair the connection.",
+   "Let it cool down and check the cooling path.",
+   "Torque the mountings to the manual value."
+  ],
+  "zh": "机组发现附件齿轮箱外部渗漏。机组落地后填写了报告。找到渗漏并修理接头，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 65,
+  "audio": "audio/L065.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The avionics fan is seized. The item was rejected in the workshop. Remove it and replace it with a serviceable unit. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Lubricate the linkage and check the travel.",
+   "Service the system and do a pressure check.",
+   "Remove it and replace it with a serviceable unit."
+  ],
+  "zh": "电子设备风扇卡死。该件在车间被拒收。拆下并换上可用件，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 66,
+  "audio": "audio/L066.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The integrated drive generator on the left side has excessive vibration. It was found during the daily inspection. Check the balance and the attachment bolts.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the source of the noise before the next flight.",
+   "Check the balance and the attachment bolts.",
+   "Replace the filter element and do a flow check."
+  ],
+  "zh": "左侧整体驱动发电机振动过大。每日检查时发现。检查动平衡与固定螺栓。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 67,
+  "audio": "audio/L067.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the fuel filter is contaminated. The crew reported it after the last flight. Take a fluid sample and send it to the laboratory. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Let it cool down and check the cooling path.",
+   "Replace it and do a dimensional check.",
+   "Take a fluid sample and send it to the laboratory."
+  ],
+  "zh": "机组发现燃油滤污染。机组在上一班后报告。取流体样本送实验室，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 68,
+  "audio": "audio/L068.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine oil pump has low pressure. The problem appeared during the engine run. Service the system and do a pressure check.",
+  "q": "What is the problem?",
+  "opts": [
+   "An abnormal noise",
+   "Corrosion",
+   "Low pressure"
+  ],
+  "zh": "发动机滑油泵压力低。试车时出现问题。补加并做压力检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 69,
+  "audio": "audio/L069.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The electric hydraulic pump operates intermittently. The crew reported it after the last flight. Do a wiggle test on the harness and the connector.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and test the insulation.",
+   "Check continuity across the connector.",
+   "Do a wiggle test on the harness and the connector."
+  ],
+  "zh": "电动液压泵工作时断时续。机组在上一班后报告。对线束与插头做摆动测试。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 70,
+  "audio": "audio/L070.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic reservoir is very dirty. It was found after the replacement of the unit. Clean it and replace the filter. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean it and replace the filter.",
+   "Find the leak and repair the connection.",
+   "Check the power supply and the connector pins."
+  ],
+  "zh": "液压油箱很脏。更换该部件后被发现。清洁并更换滤芯，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 71,
+  "audio": "audio/L071.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The bus bar has a short circuit. The problem appeared during the engine run. Isolate the circuit and test the insulation. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and test the insulation.",
+   "Close it manually and replace the unit.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "汇流条短路。试车时出现问题。隔离电路并测试绝缘，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 72,
+  "audio": "audio/L072.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump on the left side has an external leak. It was found during the overnight check. Find the leak and repair the connection.",
+  "q": "What is the problem?",
+  "opts": [
+   "Worn parts",
+   "Loose mountings",
+   "An external leak"
+  ],
+  "zh": "左侧液压泵外部渗漏。过夜检查时发现。找到渗漏并修理接头。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 73,
+  "audio": "audio/L073.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The integrated drive generator operates intermittently. The problem appeared during the engine run. Do a wiggle test on the harness and the connector.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Do a wiggle test on the harness and the connector.",
+   "Loosen the mountings and align it again.",
+   "Let it cool down and check the cooling path."
+  ],
+  "zh": "整体驱动发电机工作时断时续。试车时出现问题。对线束与插头做摆动测试。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 74,
+  "audio": "audio/L074.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic filter has an internal leak, and the crew found it late. The reading was outside the limit in the test. Do a return flow test and replace the seals.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Loosen the mountings and align it again.",
+   "Replace it and do a dimensional check.",
+   "Do a return flow test and replace the seals."
+  ],
+  "zh": "液压滤内漏，机组发现得较晚。测试中读数超出限制。做回油流量测试并更换封圈。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 75,
+  "audio": "audio/L075.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel shutoff valve has no output, and the crew found it late. The crew wrote it up on arrival. Check the power supply and the connector pins.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Do a wiggle test on the harness and the connector.",
+   "Check the power supply and the connector pins.",
+   "Remove it and send it to the shop for calibration."
+  ],
+  "zh": "燃油关断活门无输出，机组发现得较晚。机组落地后填写了报告。检查供电与插头插钉。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 76,
+  "audio": "audio/L076.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The accessory gearbox makes an abnormal noise. The problem appeared during the engine run. Find the source of the noise before the next flight. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A blockage",
+   "An abnormal noise",
+   "An external leak"
+  ],
+  "zh": "附件齿轮箱有异常噪音。试车时出现问题。下次飞行前找出噪音源，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 77,
+  "audio": "audio/L077.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The windshield wiper is seized. It was found during the daily inspection. Remove it and replace it with a serviceable unit. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the actuator and the control valve.",
+   "Remove it and replace it with a serviceable unit.",
+   "Check the power supply and the connector pins."
+  ],
+  "zh": "风挡雨刷卡死。每日检查时发现。拆下并换上可用件，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 78,
+  "audio": "audio/L078.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel boost pump on the No. 1 side has an external leak. The crew reported it after the last flight. Find the leak and repair the connection. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A blockage",
+   "Corrosion",
+   "An external leak"
+  ],
+  "zh": "1 号侧燃油增压泵外部渗漏。机组在上一班后报告。找到渗漏并修理接头，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 79,
+  "audio": "audio/L079.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The compressor blade has a crack. The system failed the operational check. Stop the aircraft and replace the damaged part. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "Overheating",
+   "Worn parts"
+  ],
+  "zh": "压气机叶片有裂纹。系统未通过操作检查。停场并更换损伤件，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 80,
+  "audio": "audio/L080.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The outflow valve on the left side has an external leak. The mechanic found it during the walk-around. Find the leak and repair the connection.",
+  "q": "What is the problem?",
+  "opts": [
+   "A blockage",
+   "Intermittent operation",
+   "An external leak"
+  ],
+  "zh": "左侧外流活门外部渗漏。机务绕机检查时发现。找到渗漏并修理接头。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 81,
+  "audio": "audio/L081.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the thrust reverser has an external leak. The system failed the operational check. Find the leak and repair the connection.",
+  "q": "What is the problem?",
+  "opts": [
+   "An external leak",
+   "Overheating",
+   "Dirt"
+  ],
+  "zh": "机组发现反推装置外部渗漏。系统未通过操作检查。找到渗漏并修理接头。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 82,
+  "audio": "audio/L082.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the fuel nozzle has an external leak. The item was rejected in the workshop. Find the leak and repair the connection.",
+  "q": "What is the problem?",
+  "opts": [
+   "Loose mountings",
+   "An external leak",
+   "An open circuit"
+  ],
+  "zh": "机组发现燃油喷嘴外部渗漏。该件在车间被拒收。找到渗漏并修理接头。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 83,
+  "audio": "audio/L083.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the fuel nozzle is contaminated. It happened during the pressurization test. Take a fluid sample and send it to the laboratory. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Contamination",
+   "A blockage",
+   "Low fluid level"
+  ],
+  "zh": "机组发现燃油喷嘴污染。增压测试时发生。取流体样本送实验室，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 84,
+  "audio": "audio/L084.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The bleed valve has no output, and the crew found it late. The problem appeared during the engine run. Check the power supply and the connector pins. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A calibration error",
+   "No output",
+   "Excessive vibration"
+  ],
+  "zh": "引气活门无输出，机组发现得较晚。试车时出现问题。检查供电与插头插钉，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 85,
+  "audio": "audio/L085.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel nozzle is very dirty. The crew reported it after the last flight. Clean it and replace the filter.",
+  "q": "What is the problem?",
+  "opts": [
+   "Low fluid level",
+   "Dirt",
+   "Deformation"
+  ],
+  "zh": "燃油喷嘴很脏。机组在上一班后报告。清洁并更换滤芯。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 86,
+  "audio": "audio/L086.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The electric hydraulic pump has low pressure. The mechanic found it during the walk-around. Service the system and do a pressure check.",
+  "q": "What is the problem?",
+  "opts": [
+   "High temperature",
+   "Contamination",
+   "Low pressure"
+  ],
+  "zh": "电动液压泵压力低。机务绕机检查时发现。补加并做压力检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 87,
+  "audio": "audio/L087.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel shutoff valve is stuck open, and the crew found it late. The reading was outside the limit in the test. Close it manually and replace the unit.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Reconnect it and do a security check.",
+   "Lubricate the linkage and check the travel.",
+   "Close it manually and replace the unit."
+  ],
+  "zh": "燃油关断活门卡在开位，机组发现得较晚。测试中读数超出限制。手动关断并更换该件。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 88,
+  "audio": "audio/L088.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump has an internal leak, and the crew found it late. The fault was found during the transit check. Do a return flow test and replace the seals. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Close it manually and replace the unit.",
+   "Do a return flow test and replace the seals.",
+   "Lubricate the linkage and check the travel."
+  ],
+  "zh": "液压泵内漏，机组发现得较晚。过站检查时发现。做回油流量测试并更换封圈，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 89,
+  "audio": "audio/L089.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The windshield wiper binds during travel, and the crew found it late. The crew wrote it up on arrival. Lubricate the linkage and check the travel. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the actuator and the control valve.",
+   "Isolate the circuit and check the cooling air.",
+   "Lubricate the linkage and check the travel."
+  ],
+  "zh": "风挡雨刷运动卡滞，机组发现得较晚。机组落地后填写了报告。润滑连杆并检查行程，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 90,
+  "audio": "audio/L090.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The air conditioning pack is blocked. It was found during the daily inspection. Replace the filter element and do a flow check. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the balance and the attachment bolts.",
+   "Check the actuator and the control valve.",
+   "Replace the filter element and do a flow check."
+  ],
+  "zh": "空调组件堵塞。每日检查时发现。更换滤芯并做流量检查，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 91,
+  "audio": "audio/L091.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil cooler is too hot. The fault was found during the A check. Let it cool down and check the cooling path.",
+  "q": "What is the problem?",
+  "opts": [
+   "A blockage",
+   "Misalignment",
+   "High temperature"
+  ],
+  "zh": "滑油冷却器温度过高。A 检时发现。冷却后检查散热路径。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 92,
+  "audio": "audio/L092.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The integrated drive generator has a short circuit. The system failed the operational check. Isolate the circuit and test the insulation.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Close it manually and replace the unit.",
+   "Stop the aircraft and replace the damaged part.",
+   "Isolate the circuit and test the insulation."
+  ],
+  "zh": "整体驱动发电机短路。系统未通过操作检查。隔离电路并测试绝缘。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 93,
+  "audio": "audio/L093.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the air conditioning pack overheats. The fault was found during the A check. Isolate the circuit and check the cooling air.",
+  "q": "What is the problem?",
+  "opts": [
+   "Overheating",
+   "Contamination",
+   "Damaged insulation"
+  ],
+  "zh": "机组发现空调组件过热。A 检时发现。隔离该电路并检查冷却空气。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 94,
+  "audio": "audio/L094.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel filter is blocked. The reading was outside the limit in the test. Replace the filter element and do a flow check. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Binding",
+   "A blockage",
+   "Low fluid level"
+  ],
+  "zh": "燃油滤堵塞。测试中读数超出限制。更换滤芯并做流量检查，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 95,
+  "audio": "audio/L095.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel shutoff valve has an internal leak, and the crew found it late. The fault was found during the A check. Do a return flow test and replace the seals.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the damaged wire and do an insulation test.",
+   "Do a return flow test and replace the seals.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "燃油关断活门内漏，机组发现得较晚。A 检时发现。做回油流量测试并更换封圈。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 96,
+  "audio": "audio/L096.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The pressurization sensor operates intermittently. The defect was recorded in the technical log. Do a wiggle test on the harness and the connector. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "Intermittent operation",
+   "An open circuit"
+  ],
+  "zh": "增压传感器工作时断时续。缺陷记录在技术记录本上。对线束与插头做摆动测试，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 97,
+  "audio": "audio/L097.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the transformer rectifier overheats. The problem appeared during the engine run. Isolate the circuit and check the cooling air. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and check the cooling air.",
+   "Check continuity across the connector.",
+   "Do a wiggle test on the harness and the connector."
+  ],
+  "zh": "机组发现变压整流器过热。试车时出现问题。隔离该电路并检查冷却空气，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 98,
+  "audio": "audio/L098.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel boost pump is very dirty. The problem appeared during the engine run. Clean it and replace the filter. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An abnormal noise",
+   "Dirt",
+   "Misalignment"
+  ],
+  "zh": "燃油增压泵很脏。试车时出现问题。清洁并更换滤芯，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 99,
+  "audio": "audio/L099.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump is worn beyond limits, and the crew found it late. The reading was outside the limit in the test. Replace the worn part and record the part number. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Torque the mountings to the manual value.",
+   "Remove it and replace it with a serviceable unit.",
+   "Replace the worn part and record the part number."
+  ],
+  "zh": "发动机驱动泵磨损超限，机组发现得较晚。测试中读数超出限制。更换磨损件并记录件号，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 100,
+  "audio": "audio/L100.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The bleed valve on the No. 2 side responds too slowly. The fault was found during the A check. Check the actuator and the control valve. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the actuator and the control valve.",
+   "Replace the worn part and record the part number.",
+   "Isolate the circuit and check the cooling air."
+  ],
+  "zh": "2 号侧引气活门响应过慢。A 检时发现。检查作动筒与控制活门，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 101,
+  "audio": "audio/L101.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The compressor blade is worn beyond limits, and the crew found it late. It happened during the pressurization test. Replace the worn part and record the part number. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Loosen the mountings and align it again.",
+   "Check the sensor wiring and do a calibration test.",
+   "Replace the worn part and record the part number."
+  ],
+  "zh": "压气机叶片磨损超限，机组发现得较晚。增压测试时发生。更换磨损件并记录件号，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 102,
+  "audio": "audio/L102.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump is worn beyond limits, and the crew found it late. The item was rejected in the workshop. Replace the worn part and record the part number.",
+  "q": "What is the problem?",
+  "opts": [
+   "Worn parts",
+   "Misalignment",
+   "A loose connector"
+  ],
+  "zh": "液压泵磨损超限，机组发现得较晚。该件在车间被拒收。更换磨损件并记录件号。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 103,
+  "audio": "audio/L103.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The turbine blade has a crack. The crew wrote it up on arrival. Stop the aircraft and replace the damaged part.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Lubricate the linkage and check the travel.",
+   "Stop the aircraft and replace the damaged part.",
+   "Remove it and replace it with a serviceable unit."
+  ],
+  "zh": "涡轮叶片有裂纹。机组落地后填写了报告。停场并更换损伤件。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 104,
+  "audio": "audio/L104.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil cooler is blocked. The problem appeared during the engine run. Replace the filter element and do a flow check. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Torque the mountings to the manual value.",
+   "Replace the filter element and do a flow check.",
+   "Do a wiggle test on the harness and the connector."
+  ],
+  "zh": "滑油冷却器堵塞。试车时出现问题。更换滤芯并做流量检查，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 105,
+  "audio": "audio/L105.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump has an internal leak, and the crew found it late. It was found during the daily inspection. Do a return flow test and replace the seals. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "An internal leak",
+   "Worn parts",
+   "A blockage"
+  ],
+  "zh": "发动机驱动泵内漏，机组发现得较晚。每日检查时发现。做回油流量测试并更换封圈，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 106,
+  "audio": "audio/L106.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the fuel shutoff valve responds too slowly. The problem appeared during the engine run. Check the actuator and the control valve. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A seized part",
+   "A short circuit",
+   "A slow response"
+  ],
+  "zh": "机组发现燃油关断活门响应过慢。试车时出现问题。检查作动筒与控制活门，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 107,
+  "audio": "audio/L107.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The static inverter has a short circuit. The crew reported it after the last flight. Isolate the circuit and test the insulation.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and test the insulation.",
+   "Do a return flow test and replace the seals.",
+   "Replace the filter element and do a flow check."
+  ],
+  "zh": "静变流机短路。机组在上一班后报告。隔离电路并测试绝缘。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 108,
+  "audio": "audio/L108.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The compressor blade is deformed, and the crew found it late. The defect was recorded in the technical log. Replace it and do a dimensional check. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace it and do a dimensional check.",
+   "Replace the filter element and do a flow check.",
+   "Find the leak and repair the connection."
+  ],
+  "zh": "压气机叶片变形，机组发现得较晚。缺陷记录在技术记录本上。更换并做尺寸检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 109,
+  "audio": "audio/L109.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine fan blade on the left side has excessive vibration. The item was rejected in the workshop. Check the balance and the attachment bolts.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the balance and the attachment bolts.",
+   "Check continuity across the connector.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "左侧发动机风扇叶片振动过大。该件在车间被拒收。检查动平衡与固定螺栓。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 110,
+  "audio": "audio/L110.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The bleed valve binds during travel, and the crew found it late. The defect was recorded in the technical log. Lubricate the linkage and check the travel. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean it and replace the filter.",
+   "Check the sensor wiring and do a calibration test.",
+   "Lubricate the linkage and check the travel."
+  ],
+  "zh": "引气活门运动卡滞，机组发现得较晚。缺陷记录在技术记录本上。润滑连杆并检查行程，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 111,
+  "audio": "audio/L111.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel quantity indicator has no output, and the crew found it late. The system failed the operational check. Check the power supply and the connector pins. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Corrosion",
+   "No output",
+   "A crack"
+  ],
+  "zh": "燃油量指示器无输出，机组发现得较晚。系统未通过操作检查。检查供电与插头插钉，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 112,
+  "audio": "audio/L112.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The avionics fan on the No. 2 side has excessive vibration. The fault was found during the A check. Check the balance and the attachment bolts. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Excessive vibration",
+   "Loose mountings",
+   "An abnormal noise"
+  ],
+  "zh": "2 号侧电子设备风扇振动过大。A 检时发现。检查动平衡与固定螺栓，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 113,
+  "audio": "audio/L113.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The static inverter operates intermittently. The item was rejected in the workshop. Do a wiggle test on the harness and the connector.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Open the bypass valve and check the relief valve.",
+   "Let it cool down and check the cooling path.",
+   "Do a wiggle test on the harness and the connector."
+  ],
+  "zh": "静变流机工作时断时续。该件在车间被拒收。对线束与插头做摆动测试。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 114,
+  "audio": "audio/L114.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The refuel valve is blocked. The defect was recorded in the technical log. Replace the filter element and do a flow check. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A blockage",
+   "Dirt",
+   "A slow response"
+  ],
+  "zh": "加油活门堵塞。缺陷记录在技术记录本上。更换滤芯并做流量检查，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 115,
+  "audio": "audio/L115.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel nozzle is worn beyond limits, and the crew found it late. The system failed the operational check. Replace the worn part and record the part number.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "Worn parts",
+   "A short circuit"
+  ],
+  "zh": "燃油喷嘴磨损超限，机组发现得较晚。系统未通过操作检查。更换磨损件并记录件号。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 116,
+  "audio": "audio/L116.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The integrated drive generator on the right side overheats. It was found after the replacement of the unit. Isolate the circuit and check the cooling air. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Overheating",
+   "Low fluid level",
+   "Low pressure"
+  ],
+  "zh": "右侧整体驱动发电机过热。更换该部件后被发现。隔离该电路并检查冷却空气，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 117,
+  "audio": "audio/L117.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the circuit breaker has a loose connector. The reading was outside the limit in the test. Reconnect it and do a security check. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A loose connector",
+   "Contamination",
+   "High pressure"
+  ],
+  "zh": "机组发现断路器插头松动。测试中读数超出限制。重新插好并做牢固检查，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 118,
+  "audio": "audio/L118.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the hydraulic filter is contaminated. The defect was recorded in the technical log. Take a fluid sample and send it to the laboratory.",
+  "q": "What is the problem?",
+  "opts": [
+   "High pressure",
+   "Contamination",
+   "Misalignment"
+  ],
+  "zh": "机组发现液压滤污染。缺陷记录在技术记录本上。取流体样本送实验室。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 119,
+  "audio": "audio/L119.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic filter is very dirty. It was found during the overnight check. Clean it and replace the filter. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Intermittent operation",
+   "Dirt",
+   "Deformation"
+  ],
+  "zh": "液压滤很脏。过夜检查时发现。清洁并更换滤芯，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 120,
+  "audio": "audio/L120.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The circuit breaker has no output, and the crew found it late. It was found during the daily inspection. Check the power supply and the connector pins. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A slow response",
+   "No output",
+   "Corrosion"
+  ],
+  "zh": "断路器无输出，机组发现得较晚。每日检查时发现。检查供电与插头插钉，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 121,
+  "audio": "audio/L121.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The bus bar has no output, and the crew found it late. The reading was outside the limit in the test. Check the power supply and the connector pins.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the power supply and the connector pins.",
+   "Reconnect it and do a security check.",
+   "Isolate the circuit and check the cooling air."
+  ],
+  "zh": "汇流条无输出，机组发现得较晚。测试中读数超出限制。检查供电与插头插钉。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 122,
+  "audio": "audio/L122.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The thrust reverser is stuck open, and the crew found it late. The crew wrote it up on arrival. Close it manually and replace the unit. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean the area and do a corrosion inspection.",
+   "Find the source of the noise before the next flight.",
+   "Close it manually and replace the unit."
+  ],
+  "zh": "反推装置卡在开位，机组发现得较晚。机组落地后填写了报告。手动关断并更换该件，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 123,
+  "audio": "audio/L123.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The air conditioning pack has no output, and the crew found it late. The defect was recorded in the technical log. Check the power supply and the connector pins.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Remove it and send it to the shop for calibration.",
+   "Check the power supply and the connector pins.",
+   "Fill the reservoir to the correct level and check for leaks."
+  ],
+  "zh": "空调组件无输出，机组发现得较晚。缺陷记录在技术记录本上。检查供电与插头插钉。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 124,
+  "audio": "audio/L124.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump has low pressure. The fault was found during the transit check. Service the system and do a pressure check. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Service the system and do a pressure check.",
+   "Clean the area and do a corrosion inspection.",
+   "Clean it and replace the filter."
+  ],
+  "zh": "发动机驱动泵压力低。过站检查时发现。补加并做压力检查，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 125,
+  "audio": "audio/L125.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine fan blade is deformed, and the crew found it late. It was found during the overnight check. Replace it and do a dimensional check.",
+  "q": "What is the problem?",
+  "opts": [
+   "Deformation",
+   "Excessive vibration",
+   "Low fluid level"
+  ],
+  "zh": "发动机风扇叶片变形，机组发现得较晚。过夜检查时发现。更换并做尺寸检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 126,
+  "audio": "audio/L126.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine-driven pump on the No. 2 side has excessive vibration. It was found after the replacement of the unit. Check the balance and the attachment bolts. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "High temperature",
+   "An external leak",
+   "Excessive vibration"
+  ],
+  "zh": "2 号侧发动机驱动泵振动过大。更换该部件后被发现。检查动平衡与固定螺栓，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 127,
+  "audio": "audio/L127.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The oil pressure sensor operates intermittently. The crew wrote it up on arrival. Do a wiggle test on the harness and the connector. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "High pressure",
+   "Intermittent operation",
+   "High temperature"
+  ],
+  "zh": "滑油压力传感器工作时断时续。机组落地后填写了报告。对线束与插头做摆动测试，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 128,
+  "audio": "audio/L128.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The turbine blade is worn beyond limits, and the crew found it late. The item was rejected in the workshop. Replace the worn part and record the part number. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Deformation",
+   "No output",
+   "Worn parts"
+  ],
+  "zh": "涡轮叶片磨损超限，机组发现得较晚。该件在车间被拒收。更换磨损件并记录件号，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 129,
+  "audio": "audio/L129.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the hydraulic reservoir is contaminated. It was found during the overnight check. Take a fluid sample and send it to the laboratory. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the actuator and the control valve.",
+   "Clean the area and do a corrosion inspection.",
+   "Take a fluid sample and send it to the laboratory."
+  ],
+  "zh": "机组发现液压油箱污染。过夜检查时发现。取流体样本送实验室，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 130,
+  "audio": "audio/L130.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The integrated drive generator makes an abnormal noise. The crew wrote it up on arrival. Find the source of the noise before the next flight. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the source of the noise before the next flight.",
+   "Take a fluid sample and send it to the laboratory.",
+   "Loosen the mountings and align it again."
+  ],
+  "zh": "整体驱动发电机有异常噪音。机组落地后填写了报告。下次飞行前找出噪音源，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 131,
+  "audio": "audio/L131.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the engine oil pump has an external leak. It was found during the daily inspection. Find the leak and repair the connection.",
+  "q": "What is the problem?",
+  "opts": [
+   "Intermittent operation",
+   "Damaged insulation",
+   "An external leak"
+  ],
+  "zh": "机组发现发动机滑油泵外部渗漏。每日检查时发现。找到渗漏并修理接头。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 132,
+  "audio": "audio/L132.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel boost pump makes an abnormal noise. It happened during the pressurization test. Find the source of the noise before the next flight.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the power supply and the connector pins.",
+   "Replace the filter element and do a flow check.",
+   "Find the source of the noise before the next flight."
+  ],
+  "zh": "燃油增压泵有异常噪音。增压测试时发生。下次飞行前找出噪音源。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 133,
+  "audio": "audio/L133.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The integrated drive generator has no output, and the crew found it late. The fault was found during the transit check. Check the power supply and the connector pins. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Do a wiggle test on the harness and the connector.",
+   "Replace the damaged wire and do an insulation test.",
+   "Check the power supply and the connector pins."
+  ],
+  "zh": "整体驱动发电机无输出，机组发现得较晚。过站检查时发现。检查供电与插头插钉，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 134,
+  "audio": "audio/L134.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The crew found that the oil cooler is contaminated. It was found after the replacement of the unit. Take a fluid sample and send it to the laboratory.",
+  "q": "What is the problem?",
+  "opts": [
+   "Contamination",
+   "A wrong indication",
+   "Damaged insulation"
+  ],
+  "zh": "机组发现滑油冷却器污染。更换该部件后被发现。取流体样本送实验室。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 135,
+  "audio": "audio/L135.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine fan blade shows corrosion, and the crew found it late. The crew wrote it up on arrival. Clean the area and do a corrosion inspection. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Corrosion",
+   "A seized part",
+   "An internal leak"
+  ],
+  "zh": "发动机风扇叶片有腐蚀，机组发现得较晚。机组落地后填写了报告。清洁该区域并做腐蚀检查，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 136,
+  "audio": "audio/L136.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine oil pump has an internal leak, and the crew found it late. It happened during the pressurization test. Do a return flow test and replace the seals. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean it and replace the filter.",
+   "Find the leak and repair the connection.",
+   "Do a return flow test and replace the seals."
+  ],
+  "zh": "发动机滑油泵内漏，机组发现得较晚。增压测试时发生。做回油流量测试并更换封圈，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 137,
+  "audio": "audio/L137.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic reservoir shows a wrong level indication, and the crew found it late. The problem appeared during the engine run. Check the sensor wiring and do a calibration test. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "An external leak",
+   "A wrong indication",
+   "Intermittent operation"
+  ],
+  "zh": "液压油箱液位指示错误，机组发现得较晚。试车时出现问题。检查传感器线路并做校准测试，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 138,
+  "audio": "audio/L138.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic reservoir has a low fluid level, and the crew found it late. The reading was outside the limit in the test. Fill the reservoir to the correct level and check for leaks. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the leak and repair the connection.",
+   "Replace the filter element and do a flow check.",
+   "Fill the reservoir to the correct level and check for leaks."
+  ],
+  "zh": "液压油箱液位低，机组发现得较晚。测试中读数超出限制。加至正确液位并检查渗漏，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 139,
+  "audio": "audio/L139.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The integrated drive generator is worn beyond limits, and the crew found it late. The mechanic found it during the walk-around. Replace the worn part and record the part number.",
+  "q": "What is the problem?",
+  "opts": [
+   "Worn parts",
+   "Contamination",
+   "High temperature"
+  ],
+  "zh": "整体驱动发电机磨损超限，机组发现得较晚。机务绕机检查时发现。更换磨损件并记录件号。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 140,
+  "audio": "audio/L140.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The transponder operates intermittently. It was found during the daily inspection. Do a wiggle test on the harness and the connector.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace it and do a dimensional check.",
+   "Remove it and send it to the shop for calibration.",
+   "Do a wiggle test on the harness and the connector."
+  ],
+  "zh": "应答机工作时断时续。每日检查时发现。对线束与插头做摆动测试。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 141,
+  "audio": "audio/L141.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The windshield wiper has no output, and the crew found it late. The crew reported it after the last flight. Check the power supply and the connector pins. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "No output",
+   "Contamination",
+   "Overheating"
+  ],
+  "zh": "风挡雨刷无输出，机组发现得较晚。机组在上一班后报告。检查供电与插头插钉，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 142,
+  "audio": "audio/L142.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The circuit breaker operates intermittently. It happened during the pressurization test. Do a wiggle test on the harness and the connector. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Contamination",
+   "Dirt",
+   "Intermittent operation"
+  ],
+  "zh": "断路器工作时断时续。增压测试时发生。对线束与插头做摆动测试，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 143,
+  "audio": "audio/L143.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The turbine blade is deformed, and the crew found it late. The system failed the operational check. Replace it and do a dimensional check. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An internal leak",
+   "An open circuit",
+   "Deformation"
+  ],
+  "zh": "涡轮叶片变形，机组发现得较晚。系统未通过操作检查。更换并做尺寸检查，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 144,
+  "audio": "audio/L144.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The fuel filter is very dirty. The fault was found during the A check. Clean it and replace the filter. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean it and replace the filter.",
+   "Torque the mountings to the manual value.",
+   "Lubricate the linkage and check the travel."
+  ],
+  "zh": "燃油滤很脏。A 检时发现。清洁并更换滤芯，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 145,
+  "audio": "audio/L145.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The bleed valve on the right side has an external leak. The reading was outside the limit in the test. Find the leak and repair the connection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the leak and repair the connection.",
+   "Open the bypass valve and check the relief valve.",
+   "Check the sensor wiring and do a calibration test."
+  ],
+  "zh": "右侧引气活门外部渗漏。测试中读数超出限制。找到渗漏并修理接头，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 146,
+  "audio": "audio/L146.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The cabin pressure controller operates intermittently. The reading was outside the limit in the test. Do a wiggle test on the harness and the connector. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Intermittent operation",
+   "Contamination",
+   "A short circuit"
+  ],
+  "zh": "座舱压力控制器工作时断时续。测试中读数超出限制。对线束与插头做摆动测试，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 147,
+  "audio": "audio/L147.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The hydraulic pump on the left side has excessive vibration. The mechanic found it during the walk-around. Check the balance and the attachment bolts.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the balance and the attachment bolts.",
+   "Close it manually and replace the unit.",
+   "Remove it and replace it with a serviceable unit."
+  ],
+  "zh": "左侧液压泵振动过大。机务绕机检查时发现。检查动平衡与固定螺栓。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 148,
+  "audio": "audio/L148.mp3"
+ },
+ {
+  "topic": "system",
+  "script": "The engine mount shows corrosion, and the crew found it late. The crew reported it after the last flight. Clean the area and do a corrosion inspection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the balance and the attachment bolts.",
+   "Torque the mountings to the manual value.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "发动机安装座有腐蚀，机组发现得较晚。机组在上一班后报告。清洁该区域并做腐蚀检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 149,
+  "audio": "audio/L149.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The cargo door seal is worn beyond limits, and the crew found it late. The defect was recorded in the technical log. Replace the worn part and record the part number. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and test the insulation.",
+   "Replace the filter element and do a flow check.",
+   "Replace the worn part and record the part number."
+  ],
+  "zh": "货舱门封严磨损超限，机组发现得较晚。缺陷记录在技术记录本上。更换磨损件并记录件号，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 150,
+  "audio": "audio/L150.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The fuselage skin shows corrosion, and the crew found it late. The system failed the operational check. Clean the area and do a corrosion inspection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the worn part and record the part number.",
+   "Check continuity across the connector.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "机身蒙皮有腐蚀，机组发现得较晚。系统未通过操作检查。清洁该区域并做腐蚀检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 151,
+  "audio": "audio/L151.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The landing gear actuator on the No. 1 side responds too slowly. The item was rejected in the workshop. Check the actuator and the control valve.",
+  "q": "What is the problem?",
+  "opts": [
+   "A slow response",
+   "Misalignment",
+   "A wrong indication"
+  ],
+  "zh": "1 号侧起落架作动筒响应过慢。该件在车间被拒收。检查作动筒与控制活门。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 152,
+  "audio": "audio/L152.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The fuselage skin is deformed, and the crew found it late. It was found after the replacement of the unit. Replace it and do a dimensional check. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace it and do a dimensional check.",
+   "Check the sensor wiring and do a calibration test.",
+   "Isolate the circuit and check the cooling air."
+  ],
+  "zh": "机身蒙皮变形，机组发现得较晚。更换该部件后被发现。更换并做尺寸检查，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 153,
+  "audio": "audio/L153.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The brake unit is worn beyond limits, and the crew found it late. The fault was found during the transit check. Replace the worn part and record the part number. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Check the balance and the attachment bolts.",
+   "Replace the worn part and record the part number.",
+   "Remove it and send it to the shop for calibration."
+  ],
+  "zh": "刹车组件磨损超限，机组发现得较晚。过站检查时发现。更换磨损件并记录件号，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 154,
+  "audio": "audio/L154.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the potable water tank is contaminated. The reading was outside the limit in the test. Take a fluid sample and send it to the laboratory.",
+  "q": "What is the problem?",
+  "opts": [
+   "Dirt",
+   "Contamination",
+   "Overheating"
+  ],
+  "zh": "机组发现饮用水箱污染。测试中读数超出限制。取流体样本送实验室。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 155,
+  "audio": "audio/L155.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the aileron is misaligned. The system failed the operational check. Loosen the mountings and align it again. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean the area and do a corrosion inspection.",
+   "Loosen the mountings and align it again.",
+   "Replace the filter element and do a flow check."
+  ],
+  "zh": "机组发现副翼对不正。系统未通过操作检查。松开固定并重新对正，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 156,
+  "audio": "audio/L156.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The elevator control cable shows corrosion, and the crew found it late. It was found during the daily inspection. Clean the area and do a corrosion inspection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the filter element and do a flow check.",
+   "Check the sensor wiring and do a calibration test.",
+   "Clean the area and do a corrosion inspection."
+  ],
+  "zh": "升降舵操纵钢索有腐蚀，机组发现得较晚。每日检查时发现。清洁该区域并做腐蚀检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 157,
+  "audio": "audio/L157.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The flap actuator binds during travel, and the crew found it late. The fault was found during the transit check. Lubricate the linkage and check the travel. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean the area and do a corrosion inspection.",
+   "Replace it and do a dimensional check.",
+   "Lubricate the linkage and check the travel."
+  ],
+  "zh": "襟翼作动筒运动卡滞，机组发现得较晚。过站检查时发现。润滑连杆并检查行程，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 158,
+  "audio": "audio/L158.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The brake unit has a crack. The problem appeared during the engine run. Stop the aircraft and replace the damaged part. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A short circuit",
+   "A crack",
+   "A seized part"
+  ],
+  "zh": "刹车组件有裂纹。试车时出现问题。停场并更换损伤件，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 159,
+  "audio": "audio/L159.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The flap actuator on the right side has an external leak. The fault was found during the A check. Find the leak and repair the connection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Isolate the circuit and test the insulation.",
+   "Find the leak and repair the connection.",
+   "Remove it and replace it with a serviceable unit."
+  ],
+  "zh": "右侧襟翼作动筒外部渗漏。A 检时发现。找到渗漏并修理接头，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 160,
+  "audio": "audio/L160.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the cargo door seal has an external leak. It happened during the pressurization test. Find the leak and repair the connection. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the leak and repair the connection.",
+   "Let it cool down and check the cooling path.",
+   "Close it manually and replace the unit."
+  ],
+  "zh": "机组发现货舱门封严外部渗漏。增压测试时发生。找到渗漏并修理接头，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 161,
+  "audio": "audio/L161.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The brake unit on the No. 1 side overheats. It was found during the daily inspection. Isolate the circuit and check the cooling air. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Close it manually and replace the unit.",
+   "Isolate the circuit and test the insulation.",
+   "Isolate the circuit and check the cooling air."
+  ],
+  "zh": "1 号侧刹车组件过热。每日检查时发现。隔离该电路并检查冷却空气，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 162,
+  "audio": "audio/L162.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The passenger door is worn beyond limits, and the crew found it late. The system failed the operational check. Replace the worn part and record the part number. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "No output",
+   "Worn parts",
+   "A blockage"
+  ],
+  "zh": "客舱门磨损超限，机组发现得较晚。系统未通过操作检查。更换磨损件并记录件号，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 163,
+  "audio": "audio/L163.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The wing spar shows corrosion, and the crew found it late. The defect was recorded in the technical log. Clean the area and do a corrosion inspection.",
+  "q": "What is the problem?",
+  "opts": [
+   "Corrosion",
+   "Misalignment",
+   "A crack"
+  ],
+  "zh": "机翼大梁有腐蚀，机组发现得较晚。缺陷记录在技术记录本上。清洁该区域并做腐蚀检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 164,
+  "audio": "audio/L164.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The potable water tank has a crack. The defect was recorded in the technical log. Stop the aircraft and replace the damaged part.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the source of the noise before the next flight.",
+   "Stop the aircraft and replace the damaged part.",
+   "Fill the reservoir to the correct level and check for leaks."
+  ],
+  "zh": "饮用水箱有裂纹。缺陷记录在技术记录本上。停场并更换损伤件。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 165,
+  "audio": "audio/L165.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The shock strut on the right side is misaligned. The reading was outside the limit in the test. Loosen the mountings and align it again. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Misalignment",
+   "No output",
+   "Dirt"
+  ],
+  "zh": "右侧减震支柱对不正。测试中读数超出限制。松开固定并重新对正，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 166,
+  "audio": "audio/L166.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The flap actuator on the No. 2 side responds too slowly. It was found after the replacement of the unit. Check the actuator and the control valve. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Find the leak and repair the connection.",
+   "Do a return flow test and replace the seals.",
+   "Check the actuator and the control valve."
+  ],
+  "zh": "2 号侧襟翼作动筒响应过慢。更换该部件后被发现。检查作动筒与控制活门，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 167,
+  "audio": "audio/L167.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The elevator control cable makes an abnormal noise. The item was rejected in the workshop. Find the source of the noise before the next flight. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "Contamination",
+   "Excessive vibration",
+   "An abnormal noise"
+  ],
+  "zh": "升降舵操纵钢索有异常噪音。该件在车间被拒收。下次飞行前找出噪音源，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 168,
+  "audio": "audio/L168.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The cargo restraint net is deformed, and the crew found it late. It was found after the replacement of the unit. Replace it and do a dimensional check. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace it and do a dimensional check.",
+   "Service the system and do a pressure check.",
+   "Clean it and replace the filter."
+  ],
+  "zh": "货舱固定网变形，机组发现得较晚。更换该部件后被发现。更换并做尺寸检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 169,
+  "audio": "audio/L169.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The brake unit on the right side has excessive vibration. The reading was outside the limit in the test. Check the balance and the attachment bolts. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "An open circuit",
+   "Excessive vibration",
+   "Worn parts"
+  ],
+  "zh": "右侧刹车组件振动过大。测试中读数超出限制。检查动平衡与固定螺栓，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 170,
+  "audio": "audio/L170.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the passenger door is misaligned. The defect was recorded in the technical log. Loosen the mountings and align it again.",
+  "q": "What is the problem?",
+  "opts": [
+   "An abnormal noise",
+   "Misalignment",
+   "No output"
+  ],
+  "zh": "机组发现客舱门对不正。缺陷记录在技术记录本上。松开固定并重新对正。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 171,
+  "audio": "audio/L171.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The shock strut is deformed, and the crew found it late. The crew reported it after the last flight. Replace it and do a dimensional check.",
+  "q": "What is the problem?",
+  "opts": [
+   "An open circuit",
+   "High pressure",
+   "Deformation"
+  ],
+  "zh": "减震支柱变形，机组发现得较晚。机组在上一班后报告。更换并做尺寸检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 172,
+  "audio": "audio/L172.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The cargo restraint net has a crack. It was found during the overnight check. Stop the aircraft and replace the damaged part. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A short circuit",
+   "An external leak",
+   "A crack"
+  ],
+  "zh": "货舱固定网有裂纹。过夜检查时发现。停场并更换损伤件，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 173,
+  "audio": "audio/L173.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The elevator control cable binds during travel, and the crew found it late. The reading was outside the limit in the test. Lubricate the linkage and check the travel. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Do a wiggle test on the harness and the connector.",
+   "Find the source of the noise before the next flight.",
+   "Lubricate the linkage and check the travel."
+  ],
+  "zh": "升降舵操纵钢索运动卡滞，机组发现得较晚。测试中读数超出限制。润滑连杆并检查行程，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 174,
+  "audio": "audio/L174.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The nose wheel steering servo binds during travel, and the crew found it late. The crew reported it after the last flight. Lubricate the linkage and check the travel. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An internal leak",
+   "An abnormal noise",
+   "Binding"
+  ],
+  "zh": "前轮转弯伺服运动卡滞，机组发现得较晚。机组在上一班后报告。润滑连杆并检查行程，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 175,
+  "audio": "audio/L175.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The brake unit is seized. It was found during the overnight check. Remove it and replace it with a serviceable unit. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Remove it and replace it with a serviceable unit.",
+   "Open the bypass valve and check the relief valve.",
+   "Replace the filter element and do a flow check."
+  ],
+  "zh": "刹车组件卡死。过夜检查时发现。拆下并换上可用件，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 176,
+  "audio": "audio/L176.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the nose wheel steering servo has an external leak. The system failed the operational check. Find the leak and repair the connection. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An external leak",
+   "High pressure",
+   "A calibration error"
+  ],
+  "zh": "机组发现前轮转弯伺服外部渗漏。系统未通过操作检查。找到渗漏并修理接头，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 177,
+  "audio": "audio/L177.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The shock strut is worn beyond limits, and the crew found it late. It was found during the daily inspection. Replace the worn part and record the part number.",
+  "q": "What is the problem?",
+  "opts": [
+   "Worn parts",
+   "An abnormal noise",
+   "Low pressure"
+  ],
+  "zh": "减震支柱磨损超限，机组发现得较晚。每日检查时发现。更换磨损件并记录件号。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 178,
+  "audio": "audio/L178.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The fuselage skin has a crack. It was found during the overnight check. Stop the aircraft and replace the damaged part. Then do a leak check.",
+  "q": "What is the problem?",
+  "opts": [
+   "A crack",
+   "Deformation",
+   "No output"
+  ],
+  "zh": "机身蒙皮有裂纹。过夜检查时发现。停场并更换损伤件，然后做渗漏检查。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 179,
+  "audio": "audio/L179.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The aileron is deformed, and the crew found it late. The reading was outside the limit in the test. Replace it and do a dimensional check. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Remove it and replace it with a serviceable unit.",
+   "Replace it and do a dimensional check.",
+   "Isolate the circuit and check the cooling air."
+  ],
+  "zh": "副翼变形，机组发现得较晚。测试中读数超出限制。更换并做尺寸检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 180,
+  "audio": "audio/L180.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The shock strut has a crack. It happened during the pressurization test. Stop the aircraft and replace the damaged part. Refer to the AMM for the procedure.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Stop the aircraft and replace the damaged part.",
+   "Lubricate the linkage and check the travel.",
+   "Torque the mountings to the manual value."
+  ],
+  "zh": "减震支柱有裂纹。增压测试时发生。停场并更换损伤件，程序见 AMM。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 181,
+  "audio": "audio/L181.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The landing gear actuator binds during travel, and the crew found it late. The problem appeared during the engine run. Lubricate the linkage and check the travel.",
+  "q": "What is the problem?",
+  "opts": [
+   "Low fluid level",
+   "A valve stuck open",
+   "Binding"
+  ],
+  "zh": "起落架作动筒运动卡滞，机组发现得较晚。试车时出现问题。润滑连杆并检查行程。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 182,
+  "audio": "audio/L182.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the rudder pedal is misaligned. The defect was recorded in the technical log. Loosen the mountings and align it again. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A slow response",
+   "Misalignment",
+   "Low fluid level"
+  ],
+  "zh": "机组发现方向舵脚蹬对不正。缺陷记录在技术记录本上。松开固定并重新对正，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 183,
+  "audio": "audio/L183.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The spoiler actuator binds during travel, and the crew found it late. The mechanic found it during the walk-around. Lubricate the linkage and check the travel. Refer to the SRM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Binding",
+   "High pressure",
+   "A wrong indication"
+  ],
+  "zh": "扰流板作动筒运动卡滞，机组发现得较晚。机务绕机检查时发现。润滑连杆并检查行程，程序见 SRM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 184,
+  "audio": "audio/L184.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the nose wheel steering servo responds too slowly. The mechanic found it during the walk-around. Check the actuator and the control valve. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "A slow response",
+   "High pressure",
+   "High temperature"
+  ],
+  "zh": "机组发现前轮转弯伺服响应过慢。机务绕机检查时发现。检查作动筒与控制活门，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 185,
+  "audio": "audio/L185.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The nose wheel steering servo is seized. The defect was recorded in the technical log. Remove it and replace it with a serviceable unit.",
+  "q": "What is the problem?",
+  "opts": [
+   "A seized part",
+   "A slow response",
+   "Misalignment"
+  ],
+  "zh": "前轮转弯伺服卡死。缺陷记录在技术记录本上。拆下并换上可用件。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 186,
+  "audio": "audio/L186.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The flap actuator is seized. The problem appeared during the engine run. Remove it and replace it with a serviceable unit. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Service the system and do a pressure check.",
+   "Remove it and replace it with a serviceable unit.",
+   "Check the actuator and the control valve."
+  ],
+  "zh": "襟翼作动筒卡死。试车时出现问题。拆下并换上可用件，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 187,
+  "audio": "audio/L187.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The crew found that the rudder pedal has loose mountings. The crew reported it after the last flight. Torque the mountings to the manual value.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Let it cool down and check the cooling path.",
+   "Check the actuator and the control valve.",
+   "Torque the mountings to the manual value."
+  ],
+  "zh": "机组发现方向舵脚蹬固定松动。机组在上一班后报告。按手册力矩值重新拧紧。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 188,
+  "audio": "audio/L188.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The spoiler actuator on the left side responds too slowly. It was found during the overnight check. Check the actuator and the control valve. Refer to the SRM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An external leak",
+   "An open circuit",
+   "A slow response"
+  ],
+  "zh": "左侧扰流板作动筒响应过慢。过夜检查时发现。检查作动筒与控制活门，程序见 SRM。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 189,
+  "audio": "audio/L189.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The elevator control cable is worn beyond limits, and the crew found it late. The defect was recorded in the technical log. Replace the worn part and record the part number. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the worn part and record the part number.",
+   "Clean the area and do a corrosion inspection.",
+   "Stop the aircraft and replace the damaged part."
+  ],
+  "zh": "升降舵操纵钢索磨损超限，机组发现得较晚。缺陷记录在技术记录本上。更换磨损件并记录件号，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 190,
+  "audio": "audio/L190.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The wing spar has a crack. It was found after the replacement of the unit. Stop the aircraft and replace the damaged part.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Let it cool down and check the cooling path.",
+   "Replace the filter element and do a flow check.",
+   "Stop the aircraft and replace the damaged part."
+  ],
+  "zh": "机翼大梁有裂纹。更换该部件后被发现。停场并更换损伤件。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 191,
+  "audio": "audio/L191.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The flap actuator makes an abnormal noise. The crew reported it after the last flight. Find the source of the noise before the next flight. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "An abnormal noise",
+   "High temperature",
+   "Dirt"
+  ],
+  "zh": "襟翼作动筒有异常噪音。机组在上一班后报告。下次飞行前找出噪音源，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 192,
+  "audio": "audio/L192.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The cargo door seal has a crack. The mechanic found it during the walk-around. Stop the aircraft and replace the damaged part. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "Loose mountings",
+   "Low fluid level",
+   "A crack"
+  ],
+  "zh": "货舱门封严有裂纹。机务绕机检查时发现。停场并更换损伤件，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 193,
+  "audio": "audio/L193.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The wing spar is deformed, and the crew found it late. It was found during the daily inspection. Replace it and do a dimensional check. Refer to the SRM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Deformation",
+   "Loose mountings",
+   "A loose connector"
+  ],
+  "zh": "机翼大梁变形，机组发现得较晚。每日检查时发现。更换并做尺寸检查，程序见 SRM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 194,
+  "audio": "audio/L194.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The main landing gear tire is deformed, and the crew found it late. The fault was found during the A check. Replace it and do a dimensional check. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Open the bypass valve and check the relief valve.",
+   "Clean the area and do a corrosion inspection.",
+   "Replace it and do a dimensional check."
+  ],
+  "zh": "主起落架轮胎变形，机组发现得较晚。A 检时发现。更换并做尺寸检查，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 2,
+  "id": 195,
+  "audio": "audio/L195.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The spoiler actuator is seized. The fault was found during the A check. Remove it and replace it with a serviceable unit.",
+  "q": "What is the problem?",
+  "opts": [
+   "Excessive vibration",
+   "A seized part",
+   "Low fluid level"
+  ],
+  "zh": "扰流板作动筒卡死。A 检时发现。拆下并换上可用件。",
+  "zhq": "问题是什么？",
+  "ans": 1,
+  "id": 196,
+  "audio": "audio/L196.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The cargo door seal is deformed, and the crew found it late. The fault was found during the transit check. Replace it and do a dimensional check. Then do a leak check.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the damaged wire and do an insulation test.",
+   "Replace it and do a dimensional check.",
+   "Replace the worn part and record the part number."
+  ],
+  "zh": "货舱门封严变形，机组发现得较晚。过站检查时发现。更换并做尺寸检查，然后做渗漏检查。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 197,
+  "audio": "audio/L197.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The shock strut has a low fluid level, and the crew found it late. It was found during the overnight check. Fill the reservoir to the correct level and check for leaks.",
+  "q": "What is the problem?",
+  "opts": [
+   "Low fluid level",
+   "A short circuit",
+   "Damaged insulation"
+  ],
+  "zh": "减震支柱液位低，机组发现得较晚。过夜检查时发现。加至正确液位并检查渗漏。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 198,
+  "audio": "audio/L198.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The shock strut on the left side has an external leak. The problem appeared during the engine run. Find the leak and repair the connection.",
+  "q": "What is the problem?",
+  "opts": [
+   "A valve stuck open",
+   "Loose mountings",
+   "An external leak"
+  ],
+  "zh": "左侧减震支柱外部渗漏。试车时出现问题。找到渗漏并修理接头。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 199,
+  "audio": "audio/L199.mp3"
+ },
+ {
+  "topic": "structure",
+  "script": "The passenger door has a crack. The reading was outside the limit in the test. Stop the aircraft and replace the damaged part.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Replace the worn part and record the part number.",
+   "Stop the aircraft and replace the damaged part.",
+   "Open the bypass valve and check the relief valve."
+  ],
+  "zh": "客舱门有裂纹。测试中读数超出限制。停场并更换损伤件。",
+  "zhq": "机务应该怎么做？",
+  "ans": 1,
+  "id": 200,
+  "audio": "audio/L200.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the wheel and tire every transit.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every transit.",
+   "Every 24 hours.",
+   "Every 50 flight hours."
+  ],
+  "zh": "每个过站检查机轮轮胎。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 0,
+  "id": 201,
+  "audio": "audio/L201.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the oxygen pressure every preflight.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 50 flight hours.",
+   "Every preflight.",
+   "Every transit."
+  ],
+  "zh": "每个航前检查氧气压力。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 1,
+  "id": 202,
+  "audio": "audio/L202.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The brake wear pin length is 0.72 mm. The limit is 1.2 mm. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is within the limit.",
+   "It is above the limit.",
+   "It is below the limit."
+  ],
+  "zh": "刹车磨损销长度为 0.72 mm，限制值 1.2 mm。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 2,
+  "id": 203,
+  "audio": "audio/L203.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The hydraulic pump outlet pressure is 3875.0 psi. The limit is 3100 psi. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is within the limit.",
+   "It is above the limit.",
+   "It is below the limit."
+  ],
+  "zh": "液压泵出口压力为 3875.0 psi，限制值 3100 psi。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 1,
+  "id": 204,
+  "audio": "audio/L204.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The windshield heating resistance is 15.0 ohms. The limit is 12 ohms. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is within the limit.",
+   "It is above the limit.",
+   "It is below the limit."
+  ],
+  "zh": "风挡加热电阻为 15.0 ohms，限制值 12 ohms。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 1,
+  "id": 205,
+  "audio": "audio/L205.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you do the engine wash, cover the electrical connectors.",
+  "q": "What do you do first?",
+  "opts": [
+   "Do both at the same time.",
+   "Do the engine wash.",
+   "Cover the electrical connectors."
+  ],
+  "zh": "洗发动机之前，先保护插头。",
+  "zhq": "先做什么？",
+  "ans": 2,
+  "id": 206,
+  "audio": "audio/L206.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you install the new seal, clean the mating surface.",
+  "q": "What do you do first?",
+  "opts": [
+   "Clean the mating surface.",
+   "Do both at the same time.",
+   "Install the new seal."
+  ],
+  "zh": "装新封圈之前，先清洁配合面。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 207,
+  "audio": "audio/L207.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the engine oil level every 24 hours.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 50 flight hours.",
+   "Every 24 hours.",
+   "Every transit."
+  ],
+  "zh": "每 24 小时检查发动机滑油液位。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 1,
+  "id": 208,
+  "audio": "audio/L208.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you dispatch the aircraft, clear all the open defects.",
+  "q": "What do you do first?",
+  "opts": [
+   "Clear all the open defects.",
+   "Do both at the same time.",
+   "Dispatch the aircraft."
+  ],
+  "zh": "放行飞机之前，先关闭所有未决缺陷。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 209,
+  "audio": "audio/L209.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the propeller spinner every transit.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every transit.",
+   "Every 500 flight hours.",
+   "Every 12 months."
+  ],
+  "zh": "每个过站检查螺旋桨整流罩。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 0,
+  "id": 210,
+  "audio": "audio/L210.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The tire groove depth is 1.5 mm. The limit is 2.5 mm. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is within the limit.",
+   "It is below the limit.",
+   "It is above the limit."
+  ],
+  "zh": "轮胎沟槽深度为 1.5 mm，限制值 2.5 mm。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 1,
+  "id": 211,
+  "audio": "audio/L211.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you operate the gear, remove the ground lock.",
+  "q": "What do you do first?",
+  "opts": [
+   "Do both at the same time.",
+   "Operate the gear.",
+   "Remove the ground lock."
+  ],
+  "zh": "收放起落架之前，先取地面锁。",
+  "zhq": "先做什么？",
+  "ans": 2,
+  "id": 212,
+  "audio": "audio/L212.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the fuel sump drain every daily check.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 12 months.",
+   "Every 500 flight hours.",
+   "Every daily check."
+  ],
+  "zh": "每个日检检查燃油沉淀槽。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 213,
+  "audio": "audio/L213.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you close the cowling, check the wiring routing.",
+  "q": "What do you do first?",
+  "opts": [
+   "Check the wiring routing.",
+   "Do both at the same time.",
+   "Close the cowling."
+  ],
+  "zh": "关整流罩之前，先检查线束走向。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 214,
+  "audio": "audio/L214.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the wheel brake temperature every transit.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 12 months.",
+   "Every 500 flight hours.",
+   "Every transit."
+  ],
+  "zh": "每个过站检查机轮刹车温度。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 215,
+  "audio": "audio/L215.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The turbine blade clearance is 2.4 mm. The limit is 4 mm. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is below the limit.",
+   "It is within the limit.",
+   "It is above the limit."
+  ],
+  "zh": "涡轮叶片间隙为 2.4 mm，限制值 4 mm。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 0,
+  "id": 216,
+  "audio": "audio/L216.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you rotate the tire, mark the tread.",
+  "q": "What do you do first?",
+  "opts": [
+   "Mark the tread.",
+   "Rotate the tire.",
+   "Do both at the same time."
+  ],
+  "zh": "倒胎之前，先标记胎面。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 217,
+  "audio": "audio/L217.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the crew oxygen mask every 100 hours.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 500 flight hours.",
+   "Every 12 months.",
+   "Every 100 hours."
+  ],
+  "zh": "每 100 小时检查机组氧气面罩。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 218,
+  "audio": "audio/L218.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you test the Mach warning, check the pitot heat.",
+  "q": "What do you do first?",
+  "opts": [
+   "Test the mach warning.",
+   "Do both at the same time.",
+   "Check the pitot heat."
+  ],
+  "zh": "测试马赫警告之前，先检查皮托管加热。",
+  "zhq": "先做什么？",
+  "ans": 2,
+  "id": 219,
+  "audio": "audio/L219.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The engine exhaust temperature is 390.0 degrees C. The limit is 650 degrees C. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is within the limit.",
+   "It is below the limit.",
+   "It is above the limit."
+  ],
+  "zh": "发动机排气温度为 390.0 degrees C，限制值 650 degrees C。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 1,
+  "id": 220,
+  "audio": "audio/L220.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the hydraulic fluid level every daily check.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every transit.",
+   "Every daily check.",
+   "Every 50 flight hours."
+  ],
+  "zh": "每个日检检查液压油液位。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 1,
+  "id": 221,
+  "audio": "audio/L221.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the cabin pressure schedule every 100 flight hours.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 50 flight hours.",
+   "Every transit.",
+   "Every 100 flight hours."
+  ],
+  "zh": "每 100 飞行小时检查座舱压力计划。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 222,
+  "audio": "audio/L222.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the cabin door warning light every preflight.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every preflight.",
+   "Every 500 flight hours.",
+   "Every 12 months."
+  ],
+  "zh": "每个航前检查客舱门警告灯。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 0,
+  "id": 223,
+  "audio": "audio/L223.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the engine inlet every walk-around.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 12 months.",
+   "Every walk-around.",
+   "Every 500 flight hours."
+  ],
+  "zh": "每次绕机检查发动机进气道。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 1,
+  "id": 224,
+  "audio": "audio/L224.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you install the access panel, check the seal groove.",
+  "q": "What do you do first?",
+  "opts": [
+   "Check the seal groove.",
+   "Do both at the same time.",
+   "Install the access panel."
+  ],
+  "zh": "装盖板之前，先检查密封槽。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 225,
+  "audio": "audio/L225.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the apu oil level every daily check.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 500 flight hours.",
+   "Every daily check.",
+   "Every 12 months."
+  ],
+  "zh": "每个日检检查APU 滑油液位。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 1,
+  "id": 226,
+  "audio": "audio/L226.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you pressurize the hydraulic system, fill the reservoir.",
+  "q": "What do you do first?",
+  "opts": [
+   "Fill the reservoir.",
+   "Do both at the same time.",
+   "Pressurize the hydraulic system."
+  ],
+  "zh": "给液压系统增压之前，先加满油箱。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 227,
+  "audio": "audio/L227.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The cabin door seal gap is 2.5 mm. The limit is 2 mm. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is above the limit.",
+   "It is below the limit.",
+   "It is within the limit."
+  ],
+  "zh": "客舱门封严间隙为 2.5 mm，限制值 2 mm。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 0,
+  "id": 228,
+  "audio": "audio/L228.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you sign the job card, do the final inspection.",
+  "q": "What do you do first?",
+  "opts": [
+   "Do the final inspection.",
+   "Sign the job card.",
+   "Do both at the same time."
+  ],
+  "zh": "签署工卡之前，先做最终检查。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 229,
+  "audio": "audio/L229.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the static port every preflight.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every preflight.",
+   "Every 12 months.",
+   "Every 500 flight hours."
+  ],
+  "zh": "每个航前检查静压孔。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 0,
+  "id": 230,
+  "audio": "audio/L230.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the brake wear indicator every 50 flight hours.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 24 hours.",
+   "Every transit.",
+   "Every 50 flight hours."
+  ],
+  "zh": "每 50 飞行小时检查刹车磨损指示。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 231,
+  "audio": "audio/L231.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the cargo net condition every transit.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 50 flight hours.",
+   "Every transit.",
+   "Every 24 hours."
+  ],
+  "zh": "每个过站检查货舱网状态。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 1,
+  "id": 232,
+  "audio": "audio/L232.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "The engine oil consumption is 0.62 liters per hour. The limit is 0.5 liters per hour. Write a defect in the log.",
+  "q": "What is wrong with the reading?",
+  "opts": [
+   "It is within the limit.",
+   "It is above the limit.",
+   "It is below the limit."
+  ],
+  "zh": "发动机滑油消耗为 0.62 liters per hour，限制值 0.5 liters per hour。在记录本上填写缺陷。",
+  "zhq": "这个读数有什么问题？",
+  "ans": 1,
+  "id": 233,
+  "audio": "audio/L233.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you refuel the aircraft, bond the fuel truck.",
+  "q": "What do you do first?",
+  "opts": [
+   "Bond the fuel truck.",
+   "Refuel the aircraft.",
+   "Do both at the same time."
+  ],
+  "zh": "给飞机加油之前，先给油车接地。",
+  "zhq": "先做什么？",
+  "ans": 0,
+  "id": 234,
+  "audio": "audio/L234.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Before you charge the accumulator, check the nitrogen pressure.",
+  "q": "What do you do first?",
+  "opts": [
+   "Do both at the same time.",
+   "Charge the accumulator.",
+   "Check the nitrogen pressure."
+  ],
+  "zh": "给蓄压器充气之前，先检查氮气压力。",
+  "zhq": "先做什么？",
+  "ans": 2,
+  "id": 235,
+  "audio": "audio/L235.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the fire bottle pressure every monthly check.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every transit.",
+   "Every 50 flight hours.",
+   "Every monthly check."
+  ],
+  "zh": "每月检查检查灭火瓶压力。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 236,
+  "audio": "audio/L236.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the cargo fire detector every monthly check.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 12 months.",
+   "Every 500 flight hours.",
+   "Every monthly check."
+  ],
+  "zh": "每月检查检查货舱火警探测器。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 237,
+  "audio": "audio/L237.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the shock strut extension every weekly check.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 50 flight hours.",
+   "Every transit.",
+   "Every weekly check."
+  ],
+  "zh": "每周检查检查减震支柱伸出量。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 2,
+  "id": 238,
+  "audio": "audio/L238.mp3"
+ },
+ {
+  "topic": "procedure",
+  "script": "Check the emergency exit light every preflight.",
+  "q": "When do you do this check?",
+  "opts": [
+   "Every 500 flight hours.",
+   "Every preflight.",
+   "Every 12 months."
+  ],
+  "zh": "每个航前检查应急出口灯。",
+  "zhq": "这个检查什么时候做？",
+  "ans": 1,
+  "id": 239,
+  "audio": "audio/L239.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The static inverter has no output. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The SRM."
+  ],
+  "zh": "静变流机无输出，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 240,
+  "audio": "audio/L240.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The outflow valve is stuck open. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "外流活门卡在开位，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 241,
+  "audio": "audio/L241.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The air conditioning pack makes an abnormal noise. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "空调组件有异常噪音，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 242,
+  "audio": "audio/L242.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The elevator control cable makes an abnormal noise. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "升降舵操纵钢索有异常噪音，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 243,
+  "audio": "audio/L243.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fire bottle has an external leak. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "灭火瓶外部渗漏，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 244,
+  "audio": "audio/L244.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The circuit breaker has a short circuit. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "断路器短路，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 245,
+  "audio": "audio/L245.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The potable water tank has an external leak. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "饮用水箱外部渗漏，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 246,
+  "audio": "audio/L246.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The flap actuator makes an abnormal noise. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "襟翼作动筒有异常噪音，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 247,
+  "audio": "audio/L247.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The static inverter operates intermittently. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "静变流机工作时断时续，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 248,
+  "audio": "audio/L248.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The hydraulic accumulator has low pressure. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The SRM.",
+   "The IPC."
+  ],
+  "zh": "液压蓄压器压力低，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 249,
+  "audio": "audio/L249.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The aileron shows corrosion. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "副翼有腐蚀，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 250,
+  "audio": "audio/L250.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The oil cooler has an external leak. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "滑油冷却器外部渗漏，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 251,
+  "audio": "audio/L251.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The landing gear actuator responds too slowly. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "起落架作动筒响应过慢，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 252,
+  "audio": "audio/L252.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The cargo door seal is deformed. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "货舱门封严变形，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 253,
+  "audio": "audio/L253.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The pressurization sensor is out of calibration. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "增压传感器校准失效，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 254,
+  "audio": "audio/L254.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The anti-ice valve responds too slowly. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "防冰活门响应过慢，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 255,
+  "audio": "audio/L255.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine-driven pump has low pressure. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "发动机驱动泵压力低，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 256,
+  "audio": "audio/L256.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The windshield wiper binds during travel. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The MPD."
+  ],
+  "zh": "风挡雨刷运动卡滞，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 257,
+  "audio": "audio/L257.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel shutoff valve is stuck open. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "燃油关断活门卡在开位，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 258,
+  "audio": "audio/L258.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The oil filter is contaminated. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "滑油滤污染，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 259,
+  "audio": "audio/L259.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine oil pump has an external leak. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "发动机滑油泵外部渗漏，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 260,
+  "audio": "audio/L260.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The bleed valve is stuck open. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "引气活门卡在开位，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 261,
+  "audio": "audio/L261.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The aileron has a crack. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "副翼有裂纹，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 262,
+  "audio": "audio/L262.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The flap actuator has an external leak. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The SRM.",
+   "The AMM."
+  ],
+  "zh": "襟翼作动筒外部渗漏，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 263,
+  "audio": "audio/L263.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The nose wheel steering servo has no output. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "前轮转弯伺服无输出，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 264,
+  "audio": "audio/L264.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel quantity indicator shows a wrong level indication. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "燃油量指示器液位指示错误，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 265,
+  "audio": "audio/L265.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The circuit breaker has a loose connector. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The SRM.",
+   "The AMM."
+  ],
+  "zh": "断路器插头松动，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 266,
+  "audio": "audio/L266.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The thrust reverser is stuck open. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "反推装置卡在开位，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 267,
+  "audio": "audio/L267.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The cargo door seal has an external leak. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "货舱门封严外部渗漏，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 268,
+  "audio": "audio/L268.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine-driven pump makes an abnormal noise. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "发动机驱动泵有异常噪音，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 269,
+  "audio": "audio/L269.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The smoke detector operates intermittently. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "烟雾探测器工作时断时续，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 270,
+  "audio": "audio/L270.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel quantity indicator operates intermittently. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "燃油量指示器工作时断时续，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 271,
+  "audio": "audio/L271.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The oil pressure sensor operates intermittently. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The MPD."
+  ],
+  "zh": "滑油压力传感器工作时断时续，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 272,
+  "audio": "audio/L272.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The cabin pressure controller is out of calibration. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The SRM.",
+   "The IPC."
+  ],
+  "zh": "座舱压力控制器校准失效，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 273,
+  "audio": "audio/L273.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The integrated drive generator overheats. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The SRM.",
+   "The IPC."
+  ],
+  "zh": "整体驱动发电机过热，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 274,
+  "audio": "audio/L274.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The rudder pedal is worn beyond limits. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "方向舵脚蹬磨损超限，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 275,
+  "audio": "audio/L275.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel shutoff valve responds too slowly. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "燃油关断活门响应过慢，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 276,
+  "audio": "audio/L276.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine-driven pump is worn beyond limits. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The SRM."
+  ],
+  "zh": "发动机驱动泵磨损超限，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 277,
+  "audio": "audio/L277.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fire bottle is worn beyond limits. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "灭火瓶磨损超限，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 278,
+  "audio": "audio/L278.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The cabin pressure controller has no output. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "座舱压力控制器无输出，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 279,
+  "audio": "audio/L279.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The nose wheel steering servo is seized. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The MPD."
+  ],
+  "zh": "前轮转弯伺服卡死，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 280,
+  "audio": "audio/L280.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The nose wheel steering servo binds during travel. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "前轮转弯伺服运动卡滞，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 281,
+  "audio": "audio/L281.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The integrated drive generator is worn beyond limits. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "整体驱动发电机磨损超限，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 282,
+  "audio": "audio/L282.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The main landing gear tire has low pressure. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "主起落架轮胎压力低，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 283,
+  "audio": "audio/L283.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine fan blade has excessive vibration. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "发动机风扇叶片振动过大，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 284,
+  "audio": "audio/L284.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The main landing gear tire is worn beyond limits. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "主起落架轮胎磨损超限，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 285,
+  "audio": "audio/L285.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine oil pump makes an abnormal noise. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "发动机滑油泵有异常噪音，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 286,
+  "audio": "audio/L286.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The outflow valve responds too slowly. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "外流活门响应过慢，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 287,
+  "audio": "audio/L287.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The flap actuator responds too slowly. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "襟翼作动筒响应过慢，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 288,
+  "audio": "audio/L288.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The bus bar shows corrosion. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "汇流条有腐蚀，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 289,
+  "audio": "audio/L289.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The hydraulic filter is very dirty. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "液压滤很脏，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 290,
+  "audio": "audio/L290.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The oil cooler is contaminated. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "滑油冷却器污染，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 291,
+  "audio": "audio/L291.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The transponder has a short circuit. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "应答机短路，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 292,
+  "audio": "audio/L292.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The oil pressure sensor has no output. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "滑油压力传感器无输出，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 293,
+  "audio": "audio/L293.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The static inverter has a short circuit. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "静变流机短路，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 294,
+  "audio": "audio/L294.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The hydraulic accumulator has no output. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "液压蓄压器无输出，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 295,
+  "audio": "audio/L295.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The integrated drive generator has excessive vibration. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "整体驱动发电机振动过大，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 296,
+  "audio": "audio/L296.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The electric hydraulic pump overheats. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "电动液压泵过热，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 297,
+  "audio": "audio/L297.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The oil cooler is too hot. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "滑油冷却器温度过高，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 298,
+  "audio": "audio/L298.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The cargo restraint net is worn beyond limits. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The SRM.",
+   "The IPC."
+  ],
+  "zh": "货舱固定网磨损超限，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 299,
+  "audio": "audio/L299.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The turbine blade has a crack. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The MPD."
+  ],
+  "zh": "涡轮叶片有裂纹，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 300,
+  "audio": "audio/L300.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The electric hydraulic pump has no output. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "电动液压泵无输出，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 301,
+  "audio": "audio/L301.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The brake unit has a crack. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "刹车组件有裂纹，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 302,
+  "audio": "audio/L302.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The compressor blade is deformed. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "压气机叶片变形，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 303,
+  "audio": "audio/L303.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel quantity indicator is out of calibration. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "燃油量指示器校准失效，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 304,
+  "audio": "audio/L304.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The landing gear actuator has an internal leak. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The MPD.",
+   "The AMM."
+  ],
+  "zh": "起落架作动筒内漏，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 305,
+  "audio": "audio/L305.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The hydraulic reservoir has a low fluid level. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The MPD.",
+   "The AMM."
+  ],
+  "zh": "液压油箱液位低，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 306,
+  "audio": "audio/L306.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The brake unit has excessive vibration. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The MPD."
+  ],
+  "zh": "刹车组件振动过大，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 307,
+  "audio": "audio/L307.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine fan blade has a crack. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The SRM."
+  ],
+  "zh": "发动机风扇叶片有裂纹，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 308,
+  "audio": "audio/L308.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel shutoff valve has an internal leak. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The MPD.",
+   "The AMM."
+  ],
+  "zh": "燃油关断活门内漏，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 309,
+  "audio": "audio/L309.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine-driven pump has an external leak. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The SRM."
+  ],
+  "zh": "发动机驱动泵外部渗漏，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 310,
+  "audio": "audio/L310.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The electric hydraulic pump has a short circuit. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "电动液压泵短路，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 311,
+  "audio": "audio/L311.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The accessory gearbox is worn beyond limits. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "附件齿轮箱磨损超限，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 312,
+  "audio": "audio/L312.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The circuit breaker operates intermittently. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "断路器工作时断时续，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 313,
+  "audio": "audio/L313.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The battery overheats. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "电瓶过热，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 314,
+  "audio": "audio/L314.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The windshield wiper has no output. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "风挡雨刷无输出，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 315,
+  "audio": "audio/L315.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The elevator control cable is worn beyond limits. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "升降舵操纵钢索磨损超限，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 316,
+  "audio": "audio/L316.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The avionics fan has excessive vibration. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "电子设备风扇振动过大，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 317,
+  "audio": "audio/L317.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The outflow valve binds during travel. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "外流活门运动卡滞，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 318,
+  "audio": "audio/L318.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The integrated drive generator has a short circuit. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "整体驱动发电机短路，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 319,
+  "audio": "audio/L319.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The shock strut has a low fluid level. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "减震支柱液位低，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 320,
+  "audio": "audio/L320.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine fan blade is deformed. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "发动机风扇叶片变形，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 321,
+  "audio": "audio/L321.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The flap actuator is seized. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "襟翼作动筒卡死，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 322,
+  "audio": "audio/L322.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The potable water tank is contaminated. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "饮用水箱污染，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 323,
+  "audio": "audio/L323.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel nozzle is worn beyond limits. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "燃油喷嘴磨损超限，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 324,
+  "audio": "audio/L324.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The integrated drive generator makes an abnormal noise. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The SRM.",
+   "The AMM."
+  ],
+  "zh": "整体驱动发电机有异常噪音，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 325,
+  "audio": "audio/L325.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The rudder pedal has loose mountings. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "方向舵脚蹬固定松动，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 326,
+  "audio": "audio/L326.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The transponder is out of calibration. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "应答机校准失效，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 327,
+  "audio": "audio/L327.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The hydraulic reservoir shows a wrong level indication. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "液压油箱液位指示错误，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 328,
+  "audio": "audio/L328.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine oil pump is seized. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The MPD."
+  ],
+  "zh": "发动机滑油泵卡死，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 329,
+  "audio": "audio/L329.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The cabin pressure controller operates intermittently. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The SRM.",
+   "The AMM."
+  ],
+  "zh": "座舱压力控制器工作时断时续，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 330,
+  "audio": "audio/L330.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The shock strut is misaligned. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The MPD."
+  ],
+  "zh": "减震支柱对不正，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 331,
+  "audio": "audio/L331.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel shutoff valve binds during travel. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "燃油关断活门运动卡滞，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 332,
+  "audio": "audio/L332.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The turbine blade is deformed. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "涡轮叶片变形，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 333,
+  "audio": "audio/L333.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The wing spar is deformed. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "机翼大梁变形，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 334,
+  "audio": "audio/L334.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The integrated drive generator operates intermittently. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "整体驱动发电机工作时断时续，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 335,
+  "audio": "audio/L335.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fire bottle has low pressure. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "灭火瓶压力低，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 336,
+  "audio": "audio/L336.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The smoke detector is out of calibration. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "烟雾探测器校准失效，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 337,
+  "audio": "audio/L337.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The battery shows corrosion. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "电瓶有腐蚀，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 338,
+  "audio": "audio/L338.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The electric hydraulic pump makes an abnormal noise. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "电动液压泵有异常噪音，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 339,
+  "audio": "audio/L339.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The passenger door has a crack. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "客舱门有裂纹，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 340,
+  "audio": "audio/L340.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The hydraulic reservoir is very dirty. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The SRM.",
+   "The AMM."
+  ],
+  "zh": "液压油箱很脏，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 341,
+  "audio": "audio/L341.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine fan blade shows corrosion. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The MPD."
+  ],
+  "zh": "发动机风扇叶片有腐蚀，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 342,
+  "audio": "audio/L342.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel filter is blocked. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The SRM.",
+   "The AMM."
+  ],
+  "zh": "燃油滤堵塞，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 343,
+  "audio": "audio/L343.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The hydraulic accumulator is contaminated. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "液压蓄压器污染，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 344,
+  "audio": "audio/L344.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine mount has loose mountings. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The SRM."
+  ],
+  "zh": "发动机安装座固定松动，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 345,
+  "audio": "audio/L345.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The transformer rectifier has no output. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "变压整流器无输出，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 346,
+  "audio": "audio/L346.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The oxygen bottle has low pressure. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "氧气瓶压力低，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 347,
+  "audio": "audio/L347.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The electric hydraulic pump operates intermittently. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The WDM."
+  ],
+  "zh": "电动液压泵工作时断时续，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 348,
+  "audio": "audio/L348.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuselage skin has a crack. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "机身蒙皮有裂纹，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 349,
+  "audio": "audio/L349.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuselage skin is deformed. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "机身蒙皮变形，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 350,
+  "audio": "audio/L350.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The main landing gear tire has excessive vibration. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The SRM.",
+   "The IPC."
+  ],
+  "zh": "主起落架轮胎振动过大，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 351,
+  "audio": "audio/L351.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The landing gear actuator is seized. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The SRM.",
+   "The IPC."
+  ],
+  "zh": "起落架作动筒卡死，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 352,
+  "audio": "audio/L352.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The bus bar has a loose connector. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "汇流条插头松动，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 353,
+  "audio": "audio/L353.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The transponder has an open circuit. Where do you find the rigging procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The IPC.",
+   "The SRM."
+  ],
+  "zh": "应答机断路，校装程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 354,
+  "audio": "audio/L354.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The transformer rectifier overheats. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "变压整流器过热，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 355,
+  "audio": "audio/L355.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine-driven pump is seized. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "发动机驱动泵卡死，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 356,
+  "audio": "audio/L356.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The engine-driven pump has excessive vibration. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The SRM."
+  ],
+  "zh": "发动机驱动泵振动过大，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 357,
+  "audio": "audio/L357.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The bus bar has a short circuit. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "汇流条短路，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 358,
+  "audio": "audio/L358.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The spoiler actuator makes an abnormal noise. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The SRM."
+  ],
+  "zh": "扰流板作动筒有异常噪音，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 359,
+  "audio": "audio/L359.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The turbine blade overheats. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The SRM.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "涡轮叶片过热，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 360,
+  "audio": "audio/L360.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuel boost pump is very dirty. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The WDM.",
+   "The IPC."
+  ],
+  "zh": "燃油增压泵很脏，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 361,
+  "audio": "audio/L361.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The accessory gearbox overheats. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "附件齿轮箱过热，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 362,
+  "audio": "audio/L362.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The cabin pressure controller shows a wrong level indication. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "座舱压力控制器液位指示错误，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 363,
+  "audio": "audio/L363.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The fuselage skin shows corrosion. Where do you find the removal procedure?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The WDM.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "机身蒙皮有腐蚀，拆卸程序在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 1,
+  "id": 364,
+  "audio": "audio/L364.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The transformer rectifier operates intermittently. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The AMM.",
+   "The IPC."
+  ],
+  "zh": "变压整流器工作时断时续，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 365,
+  "audio": "audio/L365.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The transponder has no output. Where do you find the inspection interval?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The MPD.",
+   "The IPC.",
+   "The AMM."
+  ],
+  "zh": "应答机无输出，检查间隔在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 366,
+  "audio": "audio/L366.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The smoke detector has no output. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "烟雾探测器无输出，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 367,
+  "audio": "audio/L367.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The landing gear actuator binds during travel. Where do you find the part number?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The WDM.",
+   "The AMM."
+  ],
+  "zh": "起落架作动筒运动卡滞，件号在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 368,
+  "audio": "audio/L368.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The thrust reverser binds during travel. Where do you find the wiring diagram?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The AMM.",
+   "The WDM."
+  ],
+  "zh": "反推装置运动卡滞，线路图在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 369,
+  "audio": "audio/L369.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The wing spar shows corrosion. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The IPC.",
+   "The SRM.",
+   "The AMM."
+  ],
+  "zh": "机翼大梁有腐蚀，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 2,
+  "id": 370,
+  "audio": "audio/L370.mp3"
+ },
+ {
+  "topic": "document",
+  "script": "The air conditioning pack is too hot. Where do you find the torque value?",
+  "q": "Which document do you use?",
+  "opts": [
+   "The AMM.",
+   "The SRM.",
+   "The IPC."
+  ],
+  "zh": "空调组件温度过高，力矩值在哪里查？",
+  "zhq": "用哪本手册？",
+  "ans": 0,
+  "id": 371,
+  "audio": "audio/L371.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not start the engine with the cowling open.",
+  "q": "When must you not start?",
+  "opts": [
+   "With the fuel low.",
+   "At night.",
+   "With the cowling open."
+  ],
+  "zh": "整流罩打开时不要起动发动机。",
+  "zhq": "什么时候不能起动？",
+  "ans": 2,
+  "id": 372,
+  "audio": "audio/L372.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not mix different types of hydraulic fluid.",
+  "q": "What must you not do?",
+  "opts": [
+   "Mix fluid types.",
+   "Clean the filter.",
+   "Check the level."
+  ],
+  "zh": "不要混用不同型号液压油。",
+  "zhq": "不能做什么？",
+  "ans": 0,
+  "id": 373,
+  "audio": "audio/L373.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "The oxygen bottle shows corrosion, and the crew found it late. The reading was outside the limit in the test. Clean the area and do a corrosion inspection. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "Corrosion",
+   "A calibration error",
+   "Low fluid level"
+  ],
+  "zh": "氧气瓶有腐蚀，机组发现得较晚。测试中读数超出限制。清洁该区域并做腐蚀检查，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 374,
+  "audio": "audio/L374.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Wear ear protection near the running engine.",
+  "q": "What must you wear?",
+  "opts": [
+   "Gloves.",
+   "A harness.",
+   "Ear protection."
+  ],
+  "zh": "发动机运转时戴护耳。",
+  "zhq": "必须穿戴什么？",
+  "ans": 2,
+  "id": 375,
+  "audio": "audio/L375.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Bond the aircraft before you connect the fuel hose.",
+  "q": "What do you do before the hose?",
+  "opts": [
+   "Start the pump.",
+   "Open the valve.",
+   "Bond the aircraft."
+  ],
+  "zh": "接油管前给飞机接地。",
+  "zhq": "接油管前做什么？",
+  "ans": 2,
+  "id": 376,
+  "audio": "audio/L376.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "The smoke detector is out of calibration, and the crew found it late. The reading was outside the limit in the test. Remove it and send it to the shop for calibration. Record the result in the technical log.",
+  "q": "What is the problem?",
+  "opts": [
+   "A calibration error",
+   "An abnormal noise",
+   "A valve stuck open"
+  ],
+  "zh": "烟雾探测器校准失效，机组发现得较晚。测试中读数超出限制。拆下送车间校准，并把结果记入技术记录本。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 377,
+  "audio": "audio/L377.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "The oxygen bottle has low pressure. It was found during the daily inspection. Service the system and do a pressure check.",
+  "q": "What is the problem?",
+  "opts": [
+   "Loose mountings",
+   "An internal leak",
+   "Low pressure"
+  ],
+  "zh": "氧气瓶压力低。每日检查时发现。补加并做压力检查。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 378,
+  "audio": "audio/L378.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Check the fire extinguisher date before use.",
+  "q": "What do you check first?",
+  "opts": [
+   "The hose.",
+   "The weight.",
+   "The date."
+  ],
+  "zh": "使用前检查灭火瓶有效期。",
+  "zhq": "先检查什么？",
+  "ans": 2,
+  "id": 379,
+  "audio": "audio/L379.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "The smoke detector is very dirty. The crew wrote it up on arrival. Clean it and replace the filter. Record the result in the technical log.",
+  "q": "What should the mechanic do?",
+  "opts": [
+   "Clean it and replace the filter.",
+   "Check continuity across the connector.",
+   "Check the power supply and the connector pins."
+  ],
+  "zh": "烟雾探测器很脏。机组落地后填写了报告。清洁并更换滤芯，并把结果记入技术记录本。",
+  "zhq": "机务应该怎么做？",
+  "ans": 0,
+  "id": 380,
+  "audio": "audio/L380.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not leave tools inside the engine inlet.",
+  "q": "Where must tools not be left?",
+  "opts": [
+   "Inside the engine inlet.",
+   "On the ground.",
+   "In the tool box."
+  ],
+  "zh": "不要把工具留在进气道里。",
+  "zhq": "工具不能留在哪里？",
+  "ans": 0,
+  "id": 381,
+  "audio": "audio/L381.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Put the wheel chocks in place before you release the brakes.",
+  "q": "What do you put in place?",
+  "opts": [
+   "The wheel chocks.",
+   "The tow bar.",
+   "The jacks."
+  ],
+  "zh": "松刹车前放轮挡。",
+  "zhq": "要放好什么？",
+  "ans": 0,
+  "id": 382,
+  "audio": "audio/L382.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not use a damaged sling.",
+  "q": "What is not allowed?",
+  "opts": [
+   "A damaged sling.",
+   "A new sling.",
+   "A rated sling."
+  ],
+  "zh": "不要使用损坏的吊带。",
+  "zhq": "不允许什么？",
+  "ans": 0,
+  "id": 383,
+  "audio": "audio/L383.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not use compressed air to clean your hands.",
+  "q": "What must you not use?",
+  "opts": [
+   "A cloth.",
+   "Compressed air.",
+   "A brush."
+  ],
+  "zh": "不要用压缩空气吹手。",
+  "zhq": "不能使用什么？",
+  "ans": 1,
+  "id": 384,
+  "audio": "audio/L384.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "The crew found that the oxygen bottle has an external leak. The crew reported it after the last flight. Find the leak and repair the connection.",
+  "q": "What is the problem?",
+  "opts": [
+   "Corrosion",
+   "Excessive vibration",
+   "An external leak"
+  ],
+  "zh": "机组发现氧气瓶外部渗漏。机组在上一班后报告。找到渗漏并修理接头。",
+  "zhq": "问题是什么？",
+  "ans": 2,
+  "id": 385,
+  "audio": "audio/L385.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not operate the cargo door in strong wind.",
+  "q": "When must you not operate the door?",
+  "opts": [
+   "When cold.",
+   "At night.",
+   "In strong wind."
+  ],
+  "zh": "大风时不要操作货舱门。",
+  "zhq": "什么时候不能操作舱门？",
+  "ans": 2,
+  "id": 386,
+  "audio": "audio/L386.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not touch the hot engine parts after shutdown.",
+  "q": "What must you not touch?",
+  "opts": [
+   "The tire.",
+   "Hot engine parts.",
+   "The battery."
+  ],
+  "zh": "停车后不要触摸发动机热部件。",
+  "zhq": "不能触摸什么？",
+  "ans": 1,
+  "id": 387,
+  "audio": "audio/L387.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not open the APU cowling until the APU has stopped.",
+  "q": "What must you wait for?",
+  "opts": [
+   "The battery to charge.",
+   "The fuel to drain.",
+   "The APU to stop."
+  ],
+  "zh": "APU 停车前不要打开 APU 整流罩。",
+  "zhq": "要等什么？",
+  "ans": 2,
+  "id": 388,
+  "audio": "audio/L388.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Use a respirator when you spray the paint.",
+  "q": "What must you use?",
+  "opts": [
+   "Safety shoes.",
+   "A respirator.",
+   "A cap."
+  ],
+  "zh": "喷漆时戴呼吸器。",
+  "zhq": "必须使用什么？",
+  "ans": 1,
+  "id": 389,
+  "audio": "audio/L389.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Use a face shield when you use the grinder.",
+  "q": "What must you wear?",
+  "opts": [
+   "Cotton gloves.",
+   "A face shield.",
+   "A cap."
+  ],
+  "zh": "用角磨机时戴面罩。",
+  "zhq": "必须穿戴什么？",
+  "ans": 1,
+  "id": 390,
+  "audio": "audio/L390.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Use a ladder with a safety rail to reach the wing.",
+  "q": "What kind of ladder?",
+  "opts": [
+   "Any short ladder.",
+   "A step stool.",
+   "One with a safety rail."
+  ],
+  "zh": "上翼要用带护栏的梯子。",
+  "zhq": "用什么样的梯子？",
+  "ans": 2,
+  "id": 391,
+  "audio": "audio/L391.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Wear a safety harness on the wing.",
+  "q": "What must you wear?",
+  "opts": [
+   "Sunglasses.",
+   "A rain coat.",
+   "A safety harness."
+  ],
+  "zh": "在机翼上要系安全带。",
+  "zhq": "必须穿戴什么？",
+  "ans": 2,
+  "id": 392,
+  "audio": "audio/L392.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Keep a fire watch during the fuel tank repair.",
+  "q": "What must you keep?",
+  "opts": [
+   "A camera.",
+   "A tester.",
+   "A fire watch."
+  ],
+  "zh": "油箱修理时要看火。",
+  "zhq": "要保持什么？",
+  "ans": 2,
+  "id": 393,
+  "audio": "audio/L393.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "The fire bottle on the No. 1 side has an external leak. The problem appeared during the engine run. Find the leak and repair the connection. Refer to the AMM for the procedure.",
+  "q": "What is the problem?",
+  "opts": [
+   "An external leak",
+   "A calibration error",
+   "Excessive vibration"
+  ],
+  "zh": "1 号侧灭火瓶外部渗漏。试车时出现问题。找到渗漏并修理接头，程序见 AMM。",
+  "zhq": "问题是什么？",
+  "ans": 0,
+  "id": 394,
+  "audio": "audio/L394.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not walk under a jacked aircraft without locks.",
+  "q": "What must you do first?",
+  "opts": [
+   "Lower the aircraft.",
+   "Install the locks.",
+   "Start the APU."
+  ],
+  "zh": "没有安全锁不要走到顶升的飞机下面。",
+  "zhq": "这道题问什么？",
+  "ans": 1,
+  "id": 395,
+  "audio": "audio/L395.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Keep the work area clean and free of oil.",
+  "q": "How must the work area be?",
+  "opts": [
+   "Locked and empty.",
+   "Clean and free of oil.",
+   "Warm and dry only."
+  ],
+  "zh": "工作区保持清洁无油。",
+  "zhq": "工作区应该怎样？",
+  "ans": 1,
+  "id": 396,
+  "audio": "audio/L396.mp3"
+ },
+ {
+  "topic": "safety",
+  "script": "Do not use the mobile phone near the fuel vent.",
+  "q": "What must you not use?",
+  "opts": [
+   "A torch.",
+   "A mobile phone.",
+   "Gloves."
+  ],
+  "zh": "燃油通气口附近不要用手机。",
+  "zhq": "不能使用什么？",
+  "ans": 1,
+  "id": 397,
+  "audio": "audio/L397.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a pressure regulator to set the test pressure.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A multimeter",
+   "A pressure regulator",
+   "A torque wrench"
+  ],
+  "zh": "机务用调压器设定测试压力。",
+  "zhq": "这是什么工具？",
+  "ans": 1,
+  "id": 398,
+  "audio": "audio/L398.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a safety wire pliers to twist the lock wire.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A multimeter",
+   "A safety wire pliers",
+   "A torque wrench"
+  ],
+  "zh": "机务用保险丝钳绞保险丝。",
+  "zhq": "这是什么工具？",
+  "ans": 1,
+  "id": 399,
+  "audio": "audio/L399.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a torque multiplier to apply a high torque.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A torque wrench",
+   "A torque multiplier",
+   "A multimeter"
+  ],
+  "zh": "机务用力矩倍增器施加大力矩。",
+  "zhq": "这是什么工具？",
+  "ans": 1,
+  "id": 400,
+  "audio": "audio/L400.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a borescope to look into the combustion chamber.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A multimeter",
+   "A torque wrench",
+   "A borescope"
+  ],
+  "zh": "机务用内窥镜观察燃烧室。",
+  "zhq": "这是什么工具？",
+  "ans": 2,
+  "id": 401,
+  "audio": "audio/L401.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a safety walk boot to protect the feet.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A safety walk boot",
+   "A torque wrench",
+   "A multimeter"
+  ],
+  "zh": "机务用钢头工作鞋保护脚。",
+  "zhq": "这是什么工具？",
+  "ans": 0,
+  "id": 402,
+  "audio": "audio/L402.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a hacksaw to cut the tube.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A hacksaw",
+   "A torque wrench",
+   "A multimeter"
+  ],
+  "zh": "机务用钢锯切割管子。",
+  "zhq": "这是什么工具？",
+  "ans": 0,
+  "id": 403,
+  "audio": "audio/L403.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a measuring tape to measure the length.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A measuring tape",
+   "A multimeter",
+   "A torque wrench"
+  ],
+  "zh": "机务用卷尺测量长度。",
+  "zhq": "这是什么工具？",
+  "ans": 0,
+  "id": 404,
+  "audio": "audio/L404.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a leak detector to find the gas leak.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A torque wrench",
+   "A multimeter",
+   "A leak detector"
+  ],
+  "zh": "机务用检漏仪找气体渗漏。",
+  "zhq": "这是什么工具？",
+  "ans": 2,
+  "id": 405,
+  "audio": "audio/L405.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a crimping tool to crimp the contacts.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A torque wrench",
+   "A crimping tool",
+   "A multimeter"
+  ],
+  "zh": "机务用压接钳压接插钉。",
+  "zhq": "这是什么工具？",
+  "ans": 1,
+  "id": 406,
+  "audio": "audio/L406.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a vacuum cleaner to clean the avionics racks.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A multimeter",
+   "A vacuum cleaner",
+   "A torque wrench"
+  ],
+  "zh": "机务用吸尘器清洁电子设备架。",
+  "zhq": "这是什么工具？",
+  "ans": 1,
+  "id": 407,
+  "audio": "audio/L407.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a torque wrench to tighten the bolts.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A multimeter",
+   "A torque wrench",
+   "A borescope"
+  ],
+  "zh": "机务用力矩扳手拧紧螺栓。",
+  "zhq": "这是什么工具？",
+  "ans": 1,
+  "id": 408,
+  "audio": "audio/L408.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a heat gun to shrink the sleeving.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A torque wrench",
+   "A multimeter",
+   "A heat gun"
+  ],
+  "zh": "机务用热风枪缩紧套管。",
+  "zhq": "这是什么工具？",
+  "ans": 2,
+  "id": 409,
+  "audio": "audio/L409.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a multimeter to check the resistance.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A multimeter",
+   "A borescope",
+   "A torque wrench"
+  ],
+  "zh": "机务用万用表测量电阻。",
+  "zhq": "这是什么工具？",
+  "ans": 0,
+  "id": 410,
+  "audio": "audio/L410.mp3"
+ },
+ {
+  "topic": "tool",
+  "script": "The mechanic uses a tube bender to bend the rigid line.",
+  "q": "Which tool is this?",
+  "opts": [
+   "A tube bender",
+   "A multimeter",
+   "A torque wrench"
+  ],
+  "zh": "机务用弯管器弯硬管。",
+  "zhq": "这是什么工具？",
+  "ans": 0,
+  "id": 411,
+  "audio": "audio/L411.mp3"
+ }
+]

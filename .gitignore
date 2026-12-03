@@ -1,0 +1,32 @@
+# 音频与 App 体积过大，不进仓库（见 README「快速开始」）
+audio/
+*.mp3
+*.m4a
+*.wav
+*.apk
+*.aab
+*.apks
+
+# 构建/调试产物
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.bak_*
+*.tmp
+*.dmp
+
+# 打包与签名
+*.jks
+*.keystore
+*.p12
+release/
+dist/
+build/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
