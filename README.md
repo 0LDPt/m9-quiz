@@ -36,15 +36,7 @@
 
 直接用浏览器打开 `刷题.html` 即可；网页会尝试加载同目录 `audio/` 下的 MP3 来播放听力。
 
-> 本仓库**不包含音频文件**（共 293MB，超出 GitHub 限制）。缺少 `audio/` 时文字功能全部可用，只是听力无声音。需要音频可运行 `scripts/synth_all_audio.py` 等脚本自行用 edge-tts 生成，或使用带内置音频的安卓 App。
-
-### 局域网分发（可选）
-
-```powershell
-python scripts/recv_server.py    # 在项目根目录运行，默认监听 8080
-```
-
-手机与电脑同一 Wi-Fi 后访问 `http://<电脑IP>:8080/`。
+> 本仓库**不包含音频文件**（共 293MB，超出 GitHub 限制）。缺少 `audio/` 时文字功能全部可用，只是听力无声音。需要音频请使用带内置音频的安卓 App。
 
 ## 目录结构
 
@@ -62,20 +54,8 @@ python scripts/recv_server.py    # 在项目根目录运行，默认监听 8080
 ├─ 刷题工具使用说明.md        # 功能与使用详细说明
 ├─ 安卓App安装说明.md         # 安卓 App 安装与重打包说明
 ├─ DISCLAIMER.md             # 完整免责声明
-├─ LICENSE                   # 代码 MIT 协议
-└─ scripts/                  # 题库构建、听力合成、页面打包脚本
+└─ LICENSE                   # 代码 MIT 协议
 ```
-
-## 从源码构建
-
-```powershell
-python scripts/build_quiz.py          # 由 questions.jsonl 生成题库数据
-python scripts/build_listening*.py    # 生成听力题目数据
-python scripts/synth_all_audio.py     # 用 edge-tts 合成音频到 audio/（需联网、较慢）
-python scripts/patch_v29.py           # 将数据注入网页模板，产出 刷题.html
-```
-
-安卓 App 的打包流程见 `安卓App安装说明.md`（需要 Android SDK + apktool + 签名工具，音频需一并打包）。
 
 ## 数据来源与版权
 
@@ -89,5 +69,5 @@ python scripts/patch_v29.py           # 将数据注入网页模板，产出 刷
 
 ## License
 
-- 代码（`scripts/` 等）：[MIT](LICENSE)
+- 代码（`刷题.html` 内的 HTML/JS/CSS）：[MIT](LICENSE)
 - 题库、解析、单词、听力文本等内容：版权归原权利人，**不适用 MIT 协议**，仅限个人学习使用。
