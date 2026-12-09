@@ -3844,7 +3844,7 @@ renderHome();
   try{
     var d=document.createElement("div");
     d.setAttribute("id","dsClause");
-    d.textContent="免责声明：本工具仅供个人学习使用，非官方，与 CAAC / 考试宝 无关；题库与解析版权归原作者，禁止商用。";
+    d.textContent="免责声明：本工具仅供个人学习使用，非官方，与 CAAC 及任何官方机构无关；题库与解析版权归原作者，禁止商用。";
     d.style.cssText="position:fixed;left:0;right:0;bottom:0;z-index:2147483000;pointer-events:none;font:12px/1.5 -apple-system,'Segoe UI','Microsoft YaHei',sans-serif;color:#7a5c1e;background:rgba(255,247,224,.95);border-top:1px solid #e6d4a3;padding:3px 10px;text-align:center;";
     var add=function(){ if(document.body && !document.getElementById("dsClause")){ document.body.appendChild(d); } };
     if(document.readyState==="loading"){ document.addEventListener("DOMContentLoaded",add); } else { add(); }
